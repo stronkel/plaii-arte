@@ -1,4 +1,16 @@
 {
+ "banners": {
+  "Air Zonk.jpg": "459a514ec31c46e8e415e7aec1666ff1c0783d973ac95c9d5d0c85ea1d04987d",
+  "Battle Lode Runner.jpg": "0b5657b656edb877ca962470ea32446dd0ba28ed9c1ec695c2a56fa9fa4a922b",
+  "Bomberman '93.png": "a9cfe743936ff3429d09ebefda1c45fada25fd83108628563bc589898e865ec3",
+  "Bomberman '94.jpg": "97dfc83716623db618ce19ab63dbd7a0b448d59fa1d6f0d3cfc78ce4b05e2298",
+  "Bomberman (1990).jpg": "2b56d2f5f7864bbd137249de7af1a63410dbdfcbcf097210afffdba724748e2e",
+  "Coryoon.jpg": "97caad59fecd36bedfccc2d001a3c91d7bfe76867639f8d03451ff015c929442",
+  "Ninja Gaiden (NES).jpg": "e20668ab7ba71a85fdf8310e3e72700c837305f556dfd93152084026159f966f",
+  "OutRun.jpg": "69651c9d27699582824072beaa832c226eaf581b646797de88717420dbcc3959",
+  "Parodius! From Myth to Laughter.jpg": "75dc147f4d744e48ac99df4e31b7af9b6fd07879c575dfb898fdab7f72a1ce0b",
+  "Power Drift.jpg": "a6ebffcda0b135c9bc0f8aeaa37882c43d05e88606cdefd9b183604bc3159cd3"
+ },
  "cajas": {
   "Air Zonk (USA).jpg": "86128ae17b8ab22aaf8479deb0af3a0bd9204878f421142d2af86979dfd8651b",
   "Battle Lode Runner (World).jpg": "d7e0a01fefe9dfad50d9e7645a1c28f784981f893cbda2c2d4a3fe4822fed17a",

@@ -1,4 +1,14 @@
 {
+ "banners": {
+  "Advanced V.G.jpg": "e2909fdad52e72e9f35a89e2aefc48442de36ff41b4ac984fe2f1716e7e95224",
+  "Bomberman '94.jpg": "97dfc83716623db618ce19ab63dbd7a0b448d59fa1d6f0d3cfc78ce4b05e2298",
+  "Brandish.jpg": "3e57f60dcaebe83d2f26daff22e7326b1ba1e99d986dadf001278015792457e3",
+  "Castlevania - Rondo of Blood.jpg": "f769e359c3b5b354c440ef21ffaa546415e0b690e441b85ca048f1d9664308de",
+  "Cotton_ Fantastic Night Dreams.jpg": "4f612d6ab8bae2d2bcc0f31d6393c0a089702ce5261e59590bf8341dae7375f1",
+  "Prince of Persia.jpg": "95ea61906693360aea192cbca5a09243fb5cbba4f58ef0004b0fda1e0948e4ee",
+  "Shin Megami Tensei.jpg": "4d804acad6660cfd6a262bddb8536e725d6fabb2225a97ffb14bb9a3d0faaa0a",
+  "Ys III - Wanderers from Ys.jpg": "cb7ba903e28311912e10416d09bfeff4ebf41fe3442924b7a67e0a35a9d13f15"
+ },
  "cajas": {
   "Advanced V.G (World).jpg": "68b2d6a9eb8c6a64466c0d1355f98067e8c2aee1550677274c638df6b2b52272",
   "Bomberman '94 (Japan).jpg": "cccfae72e59dd9a75c1c902c83c5d7e61339e85c928c9021835588fc000c1685",
