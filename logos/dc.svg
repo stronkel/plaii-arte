@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="dc-grad" gradientUnits="userSpaceOnUse" x1="70" y1="80" x2="530" y2="520">
+      <stop offset="0%" stop-color="#ff6d00" />
+      <stop offset="100%" stop-color="#ff5100" />
+    </linearGradient>
+  </defs>
+
+  <path fill="none" stroke="url(#dc-grad)" stroke-width="38" stroke-linecap="round" stroke-linejoin="round" d="
+      M 298 344
+      C 264 344, 238 330, 238 300
+      C 238 270, 264 250, 296 250
+      C 336 250, 368 278, 368 318
+      C 368 378, 336 424, 286 424
+      C 220 424, 160 372, 160 304
+      C 160 232, 218 172, 296 172
+      C 384 172, 448 240, 448 328
+      C 448 428, 376 506, 282 506
+      C 172 506, 76 418, 76 306
+      C 76 190, 176 92, 296 92
+      C 424 92, 508 178, 526 294
+    " />
+</svg>

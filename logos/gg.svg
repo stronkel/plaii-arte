@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="gg-grad" gradientUnits="userSpaceOnUse" x1="100" y1="150" x2="500" y2="450">
+      <stop offset="0%" stop-color="#e0516a" />
+      <stop offset="50%" stop-color="#b39b88" />
+      <stop offset="100%" stop-color="#7ad99f" />
+    </linearGradient>
+
+    <mask id="gg-cutout">
+      
+      <ellipse cx="427" cy="300" rx="71" ry="180" transform="rotate(38 427 300)" fill="white" />
+
+      
+      <ellipse cx="300" cy="300" rx="71" ry="180" transform="rotate(38 300 300)" fill="black" stroke="black" stroke-width="24" />
+      
+      <ellipse cx="300" cy="300" rx="71" ry="180" transform="rotate(38 300 300)" fill="white" />
+
+      
+      <ellipse cx="173" cy="300" rx="71" ry="180" transform="rotate(38 173 300)" fill="black" stroke="black" stroke-width="24" />
+      
+      <ellipse cx="173" cy="300" rx="71" ry="180" transform="rotate(38 173 300)" fill="white" />
+    </mask>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#gg-grad)" mask="url(#gg-cutout)" />
+</svg>

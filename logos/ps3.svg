@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="ps3-grad" gradientUnits="userSpaceOnUse" x1="40" y1="124" x2="560" y2="476">
+      <stop offset="0%" stop-color="#6fc9c3" />
+      <stop offset="48%" stop-color="#3294e8" />
+      <stop offset="100%" stop-color="#0564f7" />
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#ps3-grad)" d="
+    M 40 124
+    L 452 124
+    C 522 124, 560 162, 560 218
+    C 560 256, 542 282, 514 295
+    C 544 309, 560 338, 560 378
+    C 560 438, 520 476, 452 476
+    L 40 476
+    L 40 438
+    L 442 438
+    C 478 438, 498 414, 498 376
+    C 498 338, 478 314, 442 314
+    L 40 314
+    L 40 276
+    L 442 276
+    C 478 276, 498 254, 498 219
+    C 498 184, 478 162, 442 162
+    L 40 162
+    Z
+  " />
+</svg>

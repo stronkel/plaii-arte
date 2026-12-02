@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="xbox-grad" gradientUnits="userSpaceOnUse" x1="125" y1="125" x2="475" y2="475">
+      <stop offset="0%" stop-color="#86cf17" />
+      <stop offset="50%" stop-color="#6ca30a" />
+      <stop offset="100%" stop-color="#537803" />
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#xbox-grad)" d="
+    M 300 264
+    C 252 214, 192 164, 127 127
+    C 178 192, 226 252, 264 300
+    C 226 348, 178 408, 127 473
+    C 192 436, 252 386, 300 336
+    C 348 386, 408 436, 473 473
+    C 422 408, 374 348, 336 300
+    C 374 252, 422 192, 473 127
+    C 408 164, 348 214, 300 264
+    Z
+  " />
+</svg>

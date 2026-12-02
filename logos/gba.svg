@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <defs>
+    <linearGradient id="deltaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7163d4" />
+      <stop offset="100%" stop-color="#9ea9e3" />
+    </linearGradient>
+  </defs>
+  <path d="M 289 72 L 351 72 L 599 568 L 504 568 L 320 200 L 182 476 L 323 476 L 369 568 L 41 568 Z" fill="url(#deltaGrad)" />
+</svg>

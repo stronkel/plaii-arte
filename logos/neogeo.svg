@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="neogeo-grad" gradientUnits="userSpaceOnUse" x1="70" y1="70" x2="530" y2="530">
+      <stop offset="0%" stop-color="#e8b214" />
+      <stop offset="50%" stop-color="#7ba864" />
+      <stop offset="100%" stop-color="#2c92b8" />
+    </linearGradient>
+  </defs>
+
+  <g fill="url(#neogeo-grad)" fill-rule="evenodd">
+    
+    <path d="
+      M 123 58
+      L 239 89
+      L 320 202
+      L 335 299
+      L 252 398
+      L 187 376
+      L 103 265
+      L 54 158
+      Z
+
+      M 132 187 L 148 189 L 153 201 L 138 211 L 126 200 Z
+
+      M 197 147 L 214 148 L 224 163 L 213 181 L 195 181 L 187 165 Z
+
+      M 182 305
+      L 212 313
+      L 238 308
+      L 263 287
+      L 274 260
+      L 278 238
+      L 284 268
+      L 277 296
+      L 246 325
+      L 210 323
+      Z
+    " />
+
+    
+    <path d="
+      M 395 258
+      L 548 260
+      L 538 409
+      L 409 525
+      L 323 543
+      L 279 504
+      L 284 395
+      Z
+
+      M 414 306 L 441 304 L 447 327 L 434 344 L 412 346 L 402 325 Z
+
+      M 479 358 L 496 363 L 496 378 L 481 386 L 471 375 Z
+
+      M 333 423
+      L 358 412
+      L 377 439
+      L 395 438
+      L 417 431
+      L 434 469
+      L 386 487
+      L 372 487
+      L 361 471
+      L 333 470
+      L 324 438
+      Z
+    " />
+  </g>
+</svg>

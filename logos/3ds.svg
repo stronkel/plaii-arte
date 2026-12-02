@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <defs>
+    <linearGradient id="n3dsGrad" gradientUnits="userSpaceOnUse" x1="113" y1="45" x2="527" y2="595">
+      <stop offset="0%" stop-color="#ffa931" />
+      <stop offset="50%" stop-color="#ff9666" />
+      <stop offset="100%" stop-color="#ff839b" />
+    </linearGradient>
+  </defs>
+  <rect x="136" y="68" width="368" height="214" rx="35" ry="35" fill="none" stroke="url(#n3dsGrad)" stroke-width="46" />
+  <rect x="184" y="358" width="272" height="214" rx="35" ry="35" fill="none" stroke="url(#n3dsGrad)" stroke-width="46" />
+</svg>

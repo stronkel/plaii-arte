@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <defs>
+    <linearGradient id="snesGrad" gradientUnits="userSpaceOnUse" x1="48" y1="125" x2="592" y2="515">
+      <stop offset="0%" stop-color="#d83568" />
+      <stop offset="50%" stop-color="#c04d8c" />
+      <stop offset="100%" stop-color="#9f6ec0" />
+    </linearGradient>
+  </defs>
+  <g fill="url(#snesGrad)">
+    <ellipse cx="156" cy="356" rx="108" ry="55" />
+    <ellipse cx="363" cy="458" rx="114" ry="57" />
+    <path d="M 188 228 A 103 103 0 1 1 291 331 A 103 103 0 0 0 188 228 Z" />
+    <path d="M 390 332 A 101 101 0 1 1 491 433 A 101 101 0 0 0 390 332 Z" />
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="amiga-grad" gradientUnits="userSpaceOnUse" x1="40" y1="180" x2="460" y2="500">
+      <stop offset="0%" stop-color="#e3c336" />
+      <stop offset="50%" stop-color="#ea9538" />
+      <stop offset="100%" stop-color="#f06834" />
+    </linearGradient>
+  </defs>
+
+  <g fill="url(#amiga-grad)">
+    
+    <path d="
+      M 40 339
+      L 102 339
+      L 182 454.2
+      L 426 101
+      L 488 101
+      L 213 499
+      L 151 499
+      Z
+    " />
+
+    
+    <path d="
+      M 112 339
+      L 174 339
+      L 254 454.2
+      L 498 101
+      L 560 101
+      L 285 499
+      L 223 499
+      Z
+    " />
+  </g>
+</svg>

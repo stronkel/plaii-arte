@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <defs>
+    <linearGradient id="dsGrad" gradientUnits="userSpaceOnUse" x1="160" y1="45" x2="480" y2="595">
+      <stop offset="0%" stop-color="#e593b3" />
+      <stop offset="50%" stop-color="#c5b2cc" />
+      <stop offset="100%" stop-color="#a5d3e8" />
+    </linearGradient>
+  </defs>
+  <rect x="183" y="68" width="274" height="214" rx="35" ry="35" fill="none" stroke="url(#dsGrad)" stroke-width="46" />
+  <rect x="183" y="358" width="274" height="214" rx="35" ry="35" fill="none" stroke="url(#dsGrad)" stroke-width="46" />
+</svg>

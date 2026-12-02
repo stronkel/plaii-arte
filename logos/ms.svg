@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    
+    <linearGradient id="g-grad" gradientUnits="userSpaceOnUse" x1="150" y1="200" x2="450" y2="500">
+      <stop offset="0%" stop-color="#e21d26" />
+      <stop offset="100%" stop-color="#db5080" />
+    </linearGradient>
+
+    
+    <mask id="cutout">
+      
+      <rect x="133.5" y="133.5" width="333" height="333" rx="100" fill="white" />
+      
+      
+      <circle cx="300" cy="300" r="51" fill="black" />
+      
+      
+      <rect x="290" y="172" width="20" height="54" rx="10" fill="black" />
+      <rect x="290" y="374" width="20" height="54" rx="10" fill="black" />
+      <rect x="172.5" y="290" width="54" height="20" rx="10" fill="black" />
+      <rect x="374.5" y="290" width="54" height="20" rx="10" fill="black" />
+      
+      
+      
+      <path d="M 214.3 210.3 L 241 221.4 L 225.4 242.4 Z" fill="black" />
+      
+      <path d="M 385.7 210.3 L 374.6 241 L 359.5 219 Z" fill="black" />
+      
+      <path d="M 214.3 389.7 L 225.4 359 L 241.4 380 Z" fill="black" />
+      
+      <path d="M 385.7 389.7 L 359 378.6 L 374.6 357.6 Z" fill="black" />
+    </mask>
+  </defs>
+
+  
+  <rect x="133.5" y="133.5" width="333" height="333" rx="100" fill="url(#g-grad)" mask="url(#cutout)" />
+</svg>

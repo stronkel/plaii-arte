@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="vb-grad" gradientUnits="userSpaceOnUse" x1="90" y1="35" x2="505" y2="565">
+      <stop offset="0%" stop-color="#f20519" />
+      <stop offset="50%" stop-color="#c90c2e" />
+      <stop offset="100%" stop-color="#8b1448" />
+    </linearGradient>
+  </defs>
+
+  
+  <path fill="url(#vb-grad)" d="
+    M 90 37
+    L 143 37
+    L 197.5 315
+    L 252 37
+    L 305 37
+    L 197.5 563
+    Z
+  " />
+
+  
+  <path fill="url(#vb-grad)" fill-rule="evenodd" d="
+    M 331 37
+    L 418 37
+    C 472 37, 502 68, 502 124
+    L 502 232
+    C 502 262, 490 282, 474 294
+    C 492 306, 502 326, 502 358
+    L 502 466
+    C 502 522, 472 553, 418 553
+    L 331 553
+    Z
+
+    M 386 90
+    L 432 90
+    C 441 90, 446 96, 446 106
+    L 446 252
+    C 446 262, 441 268, 432 268
+    L 386 268
+    Z
+
+    M 386 320
+    L 432 320
+    C 441 320, 446 326, 446 336
+    L 446 484
+    C 446 494, 441 500, 432 500
+    L 386 500
+    Z
+  " />
+</svg>

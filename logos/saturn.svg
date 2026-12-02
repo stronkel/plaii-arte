@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="saturn-grad" gradientUnits="userSpaceOnUse" x1="60" y1="140" x2="540" y2="460">
+      <stop offset="0%" stop-color="#646b9c" />
+      <stop offset="50%" stop-color="#956282" />
+      <stop offset="100%" stop-color="#cf6570" />
+    </linearGradient>
+
+    <mask id="saturn-mask">
+      
+      <path d="M 488 176 C 340 176, 63 236, 63 326" fill="none" stroke="white" stroke-width="46" stroke-linecap="round" />
+      <path d="M 537 274 C 537 364, 260 424, 112 424" fill="none" stroke="white" stroke-width="46" stroke-linecap="round" />
+
+      
+      <circle cx="300" cy="300" r="154" fill="black" />
+
+      
+      <circle cx="300" cy="300" r="154" fill="none" stroke="white" stroke-width="12" />
+
+      
+      <path d="M 63 326 C 63 382, 145 352, 300 300 C 455 248, 537 218, 537 274" fill="none" stroke="white" stroke-width="46" stroke-linecap="round" />
+    </mask>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#saturn-grad)" mask="url(#saturn-mask)" />
+</svg>

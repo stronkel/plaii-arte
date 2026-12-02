@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="arcade-grad" gradientUnits="userSpaceOnUse" x1="120" y1="60" x2="480" y2="540">
+      <stop offset="0%" stop-color="#c365de" />
+      <stop offset="50%" stop-color="#c8388d" />
+      <stop offset="100%" stop-color="#cc1247" />
+    </linearGradient>
+
+    <mask id="arcade-cutout">
+      
+      <path fill="white" d="
+        M 128 113
+        L 177 71
+        L 392 58
+        Q 398 58 399 64
+        L 402 110
+        Q 402 115 398 119
+        L 372 142
+        L 407 302
+        L 470 338
+        Q 474 340 474 346
+        L 474 398
+        Q 474 403 469 405
+        L 448 412
+        L 448 474
+        Q 448 479 443 481
+        L 243 542
+        Q 237 544 233 540
+        L 145 454
+        Q 142 451 142 446
+        L 126 119
+        Q 126 115 128 113
+        Z
+      " />
+
+      
+      <path fill="black" d="
+        M 191 137
+        L 383 121
+        L 362 140
+        L 398 308
+        L 454 340
+        L 258 386
+        L 201 337
+        L 170 177
+        Z
+      " />
+
+      
+      <polygon points="195,182 349,163 372,281 219,309" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round" />
+
+      
+      <g fill="white">
+        <ellipse cx="281" cy="356" rx="23" ry="11" />
+        <rect x="271" y="330" width="20" height="26" />
+        <circle cx="281" cy="321" r="28" />
+      </g>
+
+      
+      <g fill="white">
+        
+        <ellipse cx="335" cy="323" rx="14" ry="7" transform="rotate(-11 335 323)" />
+        <ellipse cx="370" cy="315" rx="14" ry="7" transform="rotate(-11 370 315)" />
+        
+        <ellipse cx="337" cy="348" rx="14" ry="7" transform="rotate(-11 337 348)" />
+        <ellipse cx="371" cy="340" rx="14" ry="7" transform="rotate(-11 371 340)" />
+        <ellipse cx="404" cy="332" rx="14" ry="7" transform="rotate(-11 404 332)" />
+      </g>
+
+      
+      <polygon fill="black" points="249,464 437,415 437,472 249,528" />
+    </mask>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#arcade-grad)" mask="url(#arcade-cutout)" />
+</svg>

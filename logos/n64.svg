@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="200 200 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="n64-gradient" x1="230" y1="260" x2="770" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#45D64B" />
+      <stop offset="35%" stop-color="#D4C71F" />
+      <stop offset="68%" stop-color="#FA8B17" />
+      <stop offset="100%" stop-color="#F22949" />
+    </linearGradient>
+  </defs>
+
+  
+  <g fill="none" stroke="url(#n64-gradient)" stroke-width="12" stroke-linejoin="miter" stroke-linecap="butt">
+    
+    <path d="M 306,686 L 234,656 L 234,340 L 306,310 L 382,342 L 426,261 L 500,230 L 575,261" />
+    
+    <path d="M 380,658 L 426,735 L 503,767" />
+    
+    <path d="M 575,386 L 618,342 L 694,310 L 766,340" />
+    
+    <path d="M 575,622 L 612,654 L 697,687" />
+  </g>
+
+  
+  <g fill="url(#n64-gradient)">
+    
+    <polygon points="500,448 578,416 694,566 694,368 772,336 772,660 694,692 578,542 578,740 500,772" />
+    
+    <polygon points="306,368 384,336 422,408 422,578" />
+    
+    <polygon points="306,494 306,692 384,660" />
+    
+    <polygon points="500,288 578,256 578,384 562,404 500,384 422,414" />
+  </g>
+</svg>

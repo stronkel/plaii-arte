@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="steam-grad" gradientUnits="userSpaceOnUse" x1="40" y1="40" x2="560" y2="560">
+      <stop offset="0%" stop-color="#0066b3" />
+      <stop offset="100%" stop-color="#005596" />
+    </linearGradient>
+
+    <mask id="steam-cutout">
+      
+      <circle cx="300" cy="300" r="260" fill="white" />
+
+      
+      <circle cx="388" cy="235" r="96" fill="black" />
+      <circle cx="220" cy="396" r="73" fill="black" />
+      <polygon points="322,166 169,343 271,449 454,304" fill="black" />
+
+      
+      <circle cx="388" cy="235" r="65" fill="white" />
+      <circle cx="220" cy="396" r="55" fill="white" />
+
+      
+      <circle cx="388" cy="235" r="49" fill="black" />
+      <line x1="0" y1="305" x2="220" y2="396" stroke="black" stroke-width="84" stroke-linecap="round" />
+    </mask>
+  </defs>
+
+  <circle cx="300" cy="300" r="260" fill="url(#steam-grad)" mask="url(#steam-cutout)" />
+</svg>

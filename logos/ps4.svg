@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="ps4-grad" gradientUnits="userSpaceOnUse" x1="40" y1="145" x2="560" y2="455">
+      <stop offset="0%" stop-color="#357abd" />
+      <stop offset="50%" stop-color="#225b99" />
+      <stop offset="100%" stop-color="#143e72" />
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#ps4-grad)" fill-rule="evenodd" d="
+    M 491 182
+    L 491 388
+    L 560 388
+    L 560 424
+    L 491 424
+    L 491 457
+    L 424 457
+    L 424 424
+    L 64 424
+    C 38 424, 34 402, 56 388
+    L 442 156
+    C 470 139, 491 151, 491 182
+    Z
+
+    M 424 210
+    L 128 388
+    L 424 388
+    Z
+  " />
+</svg>

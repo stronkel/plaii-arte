@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="psvita-grad" gradientUnits="userSpaceOnUse" x1="48" y1="93" x2="552" y2="507">
+      <stop offset="0%" stop-color="#7c3de8" />
+      <stop offset="50%" stop-color="#5d64e6" />
+      <stop offset="100%" stop-color="#408ce8" />
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#psvita-grad)" d="
+    M 48 93
+    L 141 93
+    L 304 397
+    C 311 410, 323 410, 330 397
+    L 495 93
+    L 552 93
+    L 348 474
+    C 326 514, 274 514, 252 474
+    Z
+  " />
+</svg>

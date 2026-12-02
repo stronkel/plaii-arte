@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="ps2-grad" gradientUnits="userSpaceOnUse" x1="40" y1="156" x2="560" y2="444">
+      <stop offset="0%" stop-color="#5848ec" />
+      <stop offset="50%" stop-color="#7447ef" />
+      <stop offset="100%" stop-color="#8e4af3" />
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#ps2-grad)" d="
+    M 40 156
+    L 560 156
+    L 560 310
+    L 60 310
+    L 60 424
+    L 560 424
+    L 560 444
+    L 40 444
+    L 40 290
+    L 540 290
+    L 540 176
+    L 40 176
+    Z
+  " />
+</svg>

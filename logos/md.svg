@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="megadriveGrad" gradientUnits="userSpaceOnUse" x1="197.85" y1="197.85" x2="559.25" y2="559.25">
+      <stop offset="0%" stop-color="#514B88" />
+      <stop offset="100%" stop-color="#BE2E5C" />
+    </linearGradient>
+  </defs>
+  <path fill="url(#megadriveGrad)" d="M 14.27,533.91 L 329.75,64.15 L 329.75,444.79 L 585.21,64.63 L 585.21,533.91 Z" />
+</svg>

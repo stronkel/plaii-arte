@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <defs>
+    <linearGradient id="nesGrad" gradientUnits="userSpaceOnUse" x1="50" y1="110" x2="590" y2="530">
+      <stop offset="0%" stop-color="#c81d25" />
+      <stop offset="100%" stop-color="#c9185b" />
+    </linearGradient>
+  </defs>
+  <rect x="76" y="136" width="488" height="368" rx="184" ry="184" fill="none" stroke="url(#nesGrad)" stroke-width="52" />
+  <path d="M 216 221 L 276 221 L 364 353 L 364 221 L 424 221 L 424 419 L 364 419 L 276 287 L 276 419 L 216 419 Z" fill="url(#nesGrad)" />
+</svg>

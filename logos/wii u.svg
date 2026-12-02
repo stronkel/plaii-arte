@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <defs>
+    <linearGradient id="wiiuGrad" gradientUnits="userSpaceOnUse" x1="70" y1="141" x2="570" y2="499">
+      <stop offset="0%" stop-color="#1db2f2" />
+      <stop offset="50%" stop-color="#60d2d6" />
+      <stop offset="100%" stop-color="#c4f3b8" />
+    </linearGradient>
+  </defs>
+
+  <g fill="url(#wiiuGrad)">
+    
+    <path d="M 200 141 L 200 305 A 120 120 0 0 0 440 305 L 440 141 L 480 141 A 90 90 0 0 1 570 231 L 570 409 A 90 90 0 0 1 480 499 L 160 499 A 90 90 0 0 1 70 409 L 70 231 A 90 90 0 0 1 160 141 Z" />
+    
+    <path d="M 260 141 L 380 141 L 380 305 A 60 60 0 0 1 260 305 Z" />
+  </g>
+</svg>

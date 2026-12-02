@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <defs>
+    <linearGradient id="gcGrad" gradientUnits="userSpaceOnUse" x1="99" y1="60" x2="541" y2="573">
+      <stop offset="0%" stop-color="#846ef5" />
+      <stop offset="100%" stop-color="#9394f7" />
+    </linearGradient>
+  </defs>
+
+  <g fill="url(#gcGrad)">
+    
+    <path d="M 320 60 L 534 185 L 466 225 L 320 140 L 174 225 L 106 185 Z" />
+    
+    <path d="M 320 188 L 424 249 L 320 310 L 216 249 Z" />
+    
+    <path d="M 204 266 L 308 327 L 308 449 L 204 388 Z" />
+    
+    <path d="M 99 205 L 167 245 L 167 410 L 308 493 L 308 573 L 99 450 Z" />
+    
+    <path d="M 541 205 L 541 450 L 332 573 L 332 493 L 473 410 L 473 326 L 431 351 L 431 392 L 332 450 L 332 327 Z" />
+  </g>
+</svg>

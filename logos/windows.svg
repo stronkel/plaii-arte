@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="pc-grad" gradientUnits="userSpaceOnUse" x1="78" y1="210" x2="522" y2="390">
+      <stop offset="0%" stop-color="#17b4f7" />
+      <stop offset="50%" stop-color="#0b86e6" />
+      <stop offset="100%" stop-color="#0a56c7" />
+    </linearGradient>
+  </defs>
+
+  <g fill="url(#pc-grad)">
+    
+    <path fill-rule="evenodd" d="
+      M 78 228
+      L 206 228
+      C 264 228, 298 258, 298 304
+      C 298 350, 264 380, 206 380
+      L 142 380
+      L 142 448
+      L 78 448
+      Z
+
+      M 142 276
+      L 142 332
+      L 200 332
+      C 222 332, 234 320, 234 304
+      C 234 288, 222 276, 200 276
+      Z
+    " />
+
+    
+    <path d="
+      M 522 260
+      L 474 286
+      C 461 275, 444 270, 426 270
+      C 386 270, 358 300, 358 340
+      C 358 380, 386 410, 426 410
+      C 446 410, 464 403, 478 390
+      L 516 426
+      C 492 448, 460 460, 424 460
+      C 352 460, 302 410, 302 340
+      C 302 270, 352 220, 424 220
+      C 464 220, 498 235, 522 260
+      Z
+    " />
+  </g>
+</svg>

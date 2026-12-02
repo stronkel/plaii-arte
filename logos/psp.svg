@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="psp-grad" gradientUnits="userSpaceOnUse" x1="40" y1="156" x2="560" y2="444">
+      <stop offset="0%" stop-color="#d82bc4" />
+      <stop offset="50%" stop-color="#b132de" />
+      <stop offset="100%" stop-color="#853cf0" />
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#psp-grad)" d="
+    M 40 156
+    L 560 156
+    L 560 310
+    L 60 310
+    L 60 444
+    L 40 444
+    L 40 290
+    L 540 290
+    L 540 176
+    L 40 176
+    Z
+  " />
+</svg>

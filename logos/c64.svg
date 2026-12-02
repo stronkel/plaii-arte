@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="c64-grad" gradientUnits="userSpaceOnUse" x1="100" y1="100" x2="500" y2="500">
+      <stop offset="0%" stop-color="#1164d8" />
+      <stop offset="50%" stop-color="#70235e" />
+      <stop offset="100%" stop-color="#b40a20" />
+    </linearGradient>
+  </defs>
+
+  <g fill="url(#c64-grad)">
+    
+    <path d="
+      M 364 70
+      A 241 241 0 1 0 364 530
+      L 364 401
+      A 124 124 0 1 1 364 199
+      Z
+    " />
+
+    
+    <path d="
+      M 362 205
+      L 546 205
+      Q 552 205 548 210
+      L 468 293
+      Q 465 296 461 296
+      L 362 296
+      Q 358 296 358 292
+      L 358 209
+      Q 358 205 362 205
+      Z
+    " />
+
+    
+    <path d="
+      M 362 304
+      L 461 304
+      Q 465 304 468 307
+      L 548 390
+      Q 552 395 546 395
+      L 362 395
+      Q 358 395 358 391
+      L 358 308
+      Q 358 304 362 304
+      Z
+    " />
+  </g>
+</svg>
