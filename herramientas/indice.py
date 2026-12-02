@@ -25,7 +25,7 @@ ID = re.compile(r"^[a-z0-9_-]+$")
 CONOCIDOS = {
     "3ds", "arcade", "dc", "epic", "gb", "gba", "gbc", "gc", "gg", "gog", "md", "ms", "n64", "nds",
     "neogeo", "nes", "pce", "pcecd", "ps1", "ps2", "ps3", "psp", "saturn", "snes", "steam", "switch",
-    "wii", "wiiu", "windows",
+    "wii", "wiiu", "windows", "switch2", "ps4", "ps5", "xbox", "xbox360", "xboxone", "xboxseries",
 }
 
 
