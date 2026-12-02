@@ -24,6 +24,8 @@ indice.json, juegos/<consola>/lista.json    huellas; las rehace la acción «Ín
 
 `<consola>` es el identificador de Plaii en minúsculas: `gba`, `snes`, `ps2`, `switch`, `3ds`, `dc`, `md`, `n64`… (lista en `herramientas/indice.py`). Las imágenes de juego pueden ser `.png` o `.jpg`.
 
+Cada plataforma de iiDB tiene su carpeta, también las que Plaii aún no emula (`ps4`, `ps5`, `psvita`, `xbox`, `xbox360`, `xboxone`, `xboxseries`, `switch2`, `android`, `ios`, `mac`, `amiga`, `c64`…; la tabla completa está en `preparar-plaii-arte.ps1`). **`pc`** reúne todos los juegos de PC: Plaii debe buscar ahí para Steam, Epic, GOG y Windows. `todas` queda solo para juegos sin ninguna plataforma en iiDB.
+
 Si un juego está en la carpeta de su consola y en `todas`, manda el de su consola. En `todas` dos juegos de consolas distintas con el mismo nombre (Tetris de Game Boy y de NES) comparten imagen; para separarlos, pon el de una consola en su carpeta.
 
 ## Colecciones (sagas)
