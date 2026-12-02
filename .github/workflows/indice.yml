@@ -3,7 +3,7 @@ name: Índice
 on:
   push:
     branches: [main]
-    paths: ["sistemas/**", "marcos/**", "heroes/**", "logos/**", "juegos/**", "herramientas/indice.py", "!juegos/*/lista.json"]
+    paths: ["sistemas/**", "marcos/**", "heroes/**", "logos/**", "colecciones/**", "juegos/**", "herramientas/indice.py", "!juegos/*/lista.json"]
   workflow_dispatch:
 
 permissions:

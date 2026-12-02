@@ -70,6 +70,30 @@ def main() -> int:
             if f.stem not in CONOCIDOS:
                 avisos.add(f.stem)
             archivos[f"{tipo}/{f.name}"] = huella(f)
+    # --- Colecciones (sagas): colecciones/colecciones.json + colecciones/<slug>.png|jpg ---
+    carpeta = RAIZ / "colecciones"
+    if carpeta.is_dir():
+        vistos = {}
+        for f in sorted(carpeta.iterdir()):
+            if f.name.startswith(".") or f.is_dir():
+                continue
+            if f.name == "colecciones.json":
+                try:
+                    datos = json.loads(f.read_text(encoding="utf-8"))
+                    assert isinstance(datos.get("colecciones"), list)
+                except Exception as e:  # noqa: BLE001
+                    errores.append(f"colecciones/colecciones.json: no es válido ({e})")
+                    continue
+                archivos["colecciones/colecciones.json"] = huella(f)
+                continue
+            if not ID.match(f.stem) or f.suffix not in (".png", ".jpg"):
+                errores.append(f"colecciones/{f.name}: debe llamarse <slug>.png o .jpg, en minúsculas y sin espacios")
+                continue
+            if f.stem in vistos:
+                errores.append(f"colecciones/{f.name}: ya está colecciones/{vistos[f.stem]} (deja solo uno)")
+                continue
+            vistos[f.stem] = f.name
+            archivos[f"colecciones/{f.name}"] = huella(f)
     # --- Juegos ---
     total_juegos = 0
     raiz_j = RAIZ / "juegos"
@@ -118,7 +142,8 @@ def main() -> int:
     if errores:
         print(f"{len(errores)} error(es): corrígelos y vuelve a subir.")
         return 1
-    resumen = f"{sum(1 for k in archivos if not k.startswith('juegos/'))} de consola, {total_juegos} de juegos"
+    n_col = sum(1 for k in archivos if k.startswith("colecciones/"))
+    resumen = f"{sum(1 for k in archivos if not k.startswith(('juegos/', 'colecciones/')))} de consola, {n_col} de colecciones, {total_juegos} de juegos"
     if solo_comprobar:
         print(f"OK: {resumen}.")
         return 0
