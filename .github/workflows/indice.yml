@@ -9,6 +9,11 @@ on:
 permissions:
   contents: write
 
+# Si llegan varias subidas seguidas, solo cuenta la última (la anterior ya no podría guardar su índice).
+concurrency:
+  group: indice
+  cancel-in-progress: true
+
 jobs:
   indice:
     runs-on: ubuntu-latest

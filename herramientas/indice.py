@@ -18,7 +18,8 @@ RAIZ = Path(__file__).resolve().parent.parent
 # Arte de consola: carpeta → extensiones admitidas.
 CONSOLA = {"sistemas": ("png", "jpg"), "marcos": ("png",), "heroes": ("png", "jpg"), "logos": ("svg",)}
 # Arte de juego: juegos/<consola>/<carpeta>/<Nombre>.png|jpg
-JUEGO = ("cajas", "iconos", "logos")
+# (juegos/todas/<carpeta>/: sin separar por consola; Plaii lo busca por nombre si la consola no lo tiene)
+JUEGO = ("cajas", "iconos", "logos", "banners")
 ID = re.compile(r"^[a-z0-9_-]+$")
 # Identificadores que Plaii conoce hoy (los demás se aceptan, pero se avisa).
 CONOCIDOS = {
@@ -79,7 +80,7 @@ def main() -> int:
             if not ID.match(sis.name):
                 errores.append(f"juegos/{sis.name}: la carpeta debe ser el identificador de la consola (gba, snes…)")
                 continue
-            if sis.name not in CONOCIDOS:
+            if sis.name not in CONOCIDOS and sis.name != "todas":
                 avisos.add(sis.name)
             lista = {}
             for c in JUEGO:

@@ -13,11 +13,15 @@ marcos/<consola>.png          marco sobre los iconos de juego, 1024×1024, con t
 juegos/<consola>/cajas/<Juego>.png    carátula (caja)
 juegos/<consola>/iconos/<Juego>.png   icono cuadrado del juego (sirve también de foto de perfil)
 juegos/<consola>/logos/<Juego>.png    logo del juego, fondo transparente
+juegos/<consola>/banners/<Juego>.jpg  fondo ancho del juego (16:9)
+juegos/todas/cajas|iconos|logos|banners/   lo mismo sin separar por consola (se busca por nombre)
 
 indice.json, juegos/<consola>/lista.json    huellas; las rehace la acción «Índice», no tocar a mano
 ```
 
 `<consola>` es el identificador de Plaii en minúsculas: `gba`, `snes`, `ps2`, `switch`, `3ds`, `dc`, `md`, `n64`… (lista en `herramientas/indice.py`). Las imágenes de juego pueden ser `.png` o `.jpg`.
+
+Si un juego está en la carpeta de su consola y en `todas`, manda el de su consola. En `todas` dos juegos de consolas distintas con el mismo nombre (Tetris de Game Boy y de NES) comparten imagen; para separarlos, pon el de una consola en su carpeta.
 
 ## Cómo se llaman los juegos
 
