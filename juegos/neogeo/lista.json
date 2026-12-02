@@ -1,4 +1,8 @@
 {
+ "banners": {
+  "Fatal Fury.jpg": "6d0c8c1da993d60772d3234b38f13928c251bc330eba3e7cc91b7f92d68b5c32",
+  "Metal Slug.jpg": "b45f9acff12e800e97860680e710c3148439c6da8980c59ae160008f3241feed"
+ },
  "cajas": {
   "Fatal Fury (World).jpg": "3c59d5cdabbb2813999bcf152b4490b6c3df253a58b6509f4c6dc37309f9648d",
   "Fatal Fury 3 - Road to the Final Victory (World).jpg": "186bfdabba9587135f9f82b3fec9360d04b347e33c86a20c66aed81ea4f5b421",
