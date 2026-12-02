@@ -80,5 +80,21 @@
   "Rhythm Heaven (World).png": "b1e40824665603e6d011a003aa3c11eba0e78d854fddb8c26f41593dbcd88007",
   "Super Monkey Ball (World).png": "906f44834be766c59b5df7e05e448451df253282c796e8e028ec4e44abcc66f3",
   "Under Defeat (World).png": "67f5cf649d8afe7fb93a24ba7cd9c0b3a2ab0a44a2efbb29929ff1f8652cd2c3"
+ },
+ "sonidos": {
+  "Capcom vs. SNK 2 - Millionaire Fighting 2001.ogg": "f0fde09eaa22eda327d9cf9166b3ea2e122378c8ef71ff1ae4d4ee77d79366c2",
+  "Confidential Mission.ogg": "16f33ad5b6763d94e1d14b6ebf2150e2ba9fcfe84cad7e3d2de065e4d6952e2e",
+  "Crazy Taxi.ogg": "08cc14ceb8cbe3d64963344b5d3eb35582a017937d9b0f3eb7a1814f02da43ab",
+  "Guilty Gear X2.ogg": "f35ea2f74fb1bcbd9a0dd0dcac1b78a3ebcd4ec33a3a2ccf8b666f9ac5c08795",
+  "Illvelo.ogg": "db14dcaa07be3ff576d831de8a926a4afb2172fe8afef14ef090733b832cfb1b",
+  "Mamorukun Curse!.ogg": "526ffc56224cdd1839ddbd21b3931eef3ed455e8404edd334753ca3f3acc36dd",
+  "Marvel vs. Capcom 2_ New Age of Heroes.ogg": "4129d9225fd9df5dadd79e825ff11a082ddbdd779ec1f63c44025f6d938bd9c2",
+  "Power Stone.ogg": "143cd0dd81b1382f37e403c9f8ae5ab7c4f9f2847287dbc62bd513b5177607d0",
+  "Puyo Pop Fever.ogg": "e61446247cb8060c5f5ea1a6cf3fb94603803194eeab1f82170adde9425214a2",
+  "Radirgy.ogg": "e50bdc36870e1605b421127f8ccd4c3f2f4e296c95335499c8006bf724a9873e",
+  "Resident Evil Survivor 2 - Code_ Veronica.ogg": "b29a622e6a511c65e77debcab9c5b13eedeff2cddef51674290eabe277e0c831",
+  "Rhythm Heaven.ogg": "8ac7450d495c865cab5db62936110a51a7ae0e262b833e01ad97e0651cbea696",
+  "Super Monkey Ball.ogg": "ff70f4754e5680228c4b9f0fcd79b24bf53b0a622372b9499f7ad938522b366c",
+  "Under Defeat.ogg": "10c9012b0606130162b1473ad7c44544ff3c12ab1f3480228976a2609f4b5ee5"
  }
 }

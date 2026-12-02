@@ -26,5 +26,13 @@
   "Disney-Pixar Up (World).png": "1e4d06dd197ab8127ba7552ab409ccd98262a6dbf32e3791e7abd4b5d124fce7",
   "Finding Nemo (World).png": "804f7bbda29d0743da62094492f3ecd79ece1419c73de8442fafc828e512b025",
   "Sonic X (World).png": "575e911fec63a65ebc72d1cd238b4a9dbb6f284ca966ac19023c008d0fe90997"
+ },
+ "sonidos": {
+  "Cars 2.ogg": "48676925024add4dee5bed54b2566e17986bafbb7958585c78004756d4e2423b",
+  "Cars.ogg": "b2e51b0195147156124b9783140a5ca4027b7c0cdcdb381fc8916f92444eabd2",
+  "Disney Princess.ogg": "8551e379b5e47c09dda289e2d8f2bbd01a093faf6541f0ee648b98b425321f37",
+  "Disney-Pixar Up.ogg": "5dad6ba20cabb9a01ded8c8f96ab27a204948030c9c731b8aa7d5e1b540b7087",
+  "Finding Nemo.ogg": "1201442305f6246521547e3bcc65fe851458db5c2e5af59fdb18c164068307e3",
+  "Madagascar.ogg": "6bc908a1cb5112872ab91d5ef95d9d8824cacd557add75f9617a777b6473da24"
  }
 }

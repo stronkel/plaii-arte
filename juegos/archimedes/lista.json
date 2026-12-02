@@ -24,5 +24,12 @@
   "Pac-Mania (World).png": "554f4796f03a1e2199384aef0c172e8959139a73725b5b777f50ca95945cd6c2",
   "SimCity (World).png": "31654eb33e5137efcc907973bcc64693ceebc4d1a73b74e5b140b94f7dc80d53",
   "Wolfenstein 3D (World).png": "037995aa551aa361cc0554f4002b8ac0785b52bd0bef9662f3d49539e2b37b06"
+ },
+ "sonidos": {
+  "Cannon Fodder.ogg": "57dc445c1b1e912ce353b2e2420bca7c798fedb047df72cd39ff62c07eb49d91",
+  "Lemmings.ogg": "c0823bea90a41ab1fee554560f36ff598d699ecb43e537e5d6da17150894aa91",
+  "Pac-Mania.ogg": "fa6c264c86e81612706f5371c896ed074593b9a44504f1ad44b351e2fad1e0e5",
+  "Repton 3.ogg": "ee911e24e47bd36868d7853c045d56169eb3973f6415ef9c3e73560374477ae3",
+  "SimCity.ogg": "785dc50bdd2d1aaf3d322180bed30e5853e0c28dc00885ff3c906a9019c831ab"
  }
 }

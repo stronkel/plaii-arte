@@ -15,5 +15,8 @@
  "logos": {
   "Defender (World).png": "bbe7973dabf2be4cd80394e3f7df8bc3e101348aad846a840699bee597d4cff5",
   "Frogger (World).png": "76336f2d2eb4e5f8554269911489a50923e5f7d64d219a3600bf4e01d13b595e"
+ },
+ "sonidos": {
+  "Frogger.ogg": "f6b4b7117271718ea06f2d71865ffc45fb0ceb6e4a89f5f23507b7cd428ffa2b"
  }
 }

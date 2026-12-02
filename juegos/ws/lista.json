@@ -21,5 +21,10 @@
   "Puyo Puyo Tsuu (Japan).png": "7581bc9e757c68fa1d688bd6c616a6d957b9ce60ea3ba9e8b3c4360a7a6472f0",
   "Puyo Puyo Tsuu (World).png": "35f45b91cefff3aaf5b0162fda14a64ad805f95479f772a8f79c6cf4bfa3b7b9",
   "Space Invaders (World).png": "faa1911ebdf9595c508861411e85db5cb04c91aaea0def08cef503961914872a"
+ },
+ "sonidos": {
+  "Pocket Fighter.ogg": "b137bf70aabf94e991a0061fefe6f6ec31665f73d5a9d4fadc59adda1eedbd8d",
+  "Puyo Puyo Tsuu.ogg": "48de48c8722b15583fe0a48ddef336f7f3d37286569946a3f17fae8d002c7efc",
+  "Space Invaders.ogg": "ba00d48d70064ec5e2a5fa619f2267768665371af885948cb10ae6ea6e976b83"
  }
 }

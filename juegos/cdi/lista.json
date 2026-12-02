@@ -66,5 +66,13 @@
   "Tetris (1991) (World).png": "8775d99e3542cb2a883fef0280d56842f88bb10cc189b21e48dc3b033f50e75c",
   "The 7th Guest (World).png": "cf8e27fc09430094d6962a82a35e2ce14d8e3d7c4230eb090860fe8c99c3f139",
   "Zelda - The Wand of Gamelon (World).png": "f3f5ba3bd34b3039212c0db268b17fb7004075833142750c893997b761ce47e8"
+ },
+ "sonidos": {
+  "Battleship.ogg": "9b31cb5fe89f59f306ca3136747b8c7e490c55861cf613cedea6538d59388594",
+  "Hotel Mario.ogg": "4908e0a3fcf584ecd09a57aa5182c4b941e2bca034dbdf970e5072317544b3d3",
+  "Jeopardy!.ogg": "35d7f5df5e497631a844a9ab3578a8fa89bd96b3164814e5ea9902f00c5c2724",
+  "Lemmings.ogg": "c0823bea90a41ab1fee554560f36ff598d699ecb43e537e5d6da17150894aa91",
+  "Othello.ogg": "2a3765b39fb0ad3deed362dcf389f44a311c110c8b82009ad0f804d75c634848",
+  "Tetris (1991).ogg": "95e941d5b0cd49fc74151a77bc203dc7cec349f220023835f7fe349c7e062798"
  }
 }

@@ -113,5 +113,16 @@
   "Sonic CD (World).png": "4d76f38baf6de59c120579be36782c4456663f993427dc7f5319572fa1d5a44b",
   "Space Ace (World).png": "31d9f871a6d3e1d00f7cf913362ab3d9322098936bda2324c8390e16d7e31df8",
   "Wheel of Fortune (World).png": "656a0992f04e6efb42bfe83d376188eabf8d26d6a8bbe6b29c0d758fd4007491"
+ },
+ "sonidos": {
+  "Ecco the Dolphin.ogg": "fa146b3965dc0f4432cf8e6214af0183168670b432d5b32f3713bc17b56b197b",
+  "Final Fight CD.ogg": "da9d39ef46d78163f3d9f9dfbf1ab3be1df4914a030a22ffdad68429ae5ccc21",
+  "Jeopardy!.ogg": "35d7f5df5e497631a844a9ab3578a8fa89bd96b3164814e5ea9902f00c5c2724",
+  "Jurassic Park.ogg": "8e33c255fcc150a58ce52311b092a46a052649d5d361c0f4b94e43f78536db41",
+  "Mickey Mania_ The Timeless Adventures of Mickey Mouse.ogg": "700075010937cada11d837716e9953ad0980bf071dc900c2cba72e539d40d1d5",
+  "Mortal Kombat.ogg": "b866b8cf732a67a89f76dc50755d443344b2d5e22dcc15f2a2b881180a49e4ef",
+  "NBA Jam.ogg": "4cbaced06224d904acc498a7b2a6461cf545100ebd4f7add781cea8ae3e29880",
+  "Prince of Persia.ogg": "d0ddb9f6c5029c5662677cc6e740b4391c1516fbeee6c44cb113fd872311f552",
+  "Sonic CD.ogg": "4ced9e532183beba7bbd49fbc3849bda1e5f7cda867b84b0f5c335a706388ec5"
  }
 }

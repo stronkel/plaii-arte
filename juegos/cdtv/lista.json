@@ -16,5 +16,9 @@
   "Log!cal (World).png": "853e378f61da73ac6a3b35b07bd415ca977fa5c2ca6bf185d2c85aba0402f165",
   "SimCity (World).png": "31654eb33e5137efcc907973bcc64693ceebc4d1a73b74e5b140b94f7dc80d53",
   "Snoopy - The Case of the Missing Blanket (World).png": "38548a8c9407a2f09a45d25fa4945a6276af32025899c29f4d96a78718a42fed"
+ },
+ "sonidos": {
+  "Lemmings.ogg": "c0823bea90a41ab1fee554560f36ff598d699ecb43e537e5d6da17150894aa91",
+  "SimCity.ogg": "785dc50bdd2d1aaf3d322180bed30e5853e0c28dc00885ff3c906a9019c831ab"
  }
 }

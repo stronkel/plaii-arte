@@ -34,5 +34,11 @@
   "Spot Goes to Hollywood (World).png": "3eb5b9b52096e6d94fce55375a97e451b0dc1b7f2533e73090916a8845339913",
   "Tempo (World).png": "c7463f5c53e90c802f749b786c42bb7f2d5c282c6e720024942eb0b899f9ce0f",
   "Virtua Fighter (World).png": "d595db14c3b07fe93f896faabdf7f1979722b42a641b4b320bfe4feb87d7f651"
+ },
+ "sonidos": {
+  "Doom.ogg": "3f2d10b3e5cb11acfd80f3c34dcf6be2c7f726f6764ba5ca1e4c8b117f5faaf5",
+  "Knuckles' Chaotix.ogg": "0e52e7498ff2a528397e902412dbc29152fdb76299a5e539dc4c7d19d79db4d7",
+  "Mortal Kombat II.ogg": "2adf460c46788f88600f77941a687fadc23f638b4b007c3c3dcea088748462c9",
+  "NBA Jam - Tournament Edition.ogg": "b49008d64cf190bcaea0f370069062d97c3896ad2575f553703bcf80c9c814b2"
  }
 }

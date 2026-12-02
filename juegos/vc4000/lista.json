@@ -9,5 +9,9 @@
  "logos": {
   "Golf (World).png": "ee70c822852e6d64de14d2012ce3561f0cf7766f34d9368534954ee82e2ac83c",
   "Pinball (World).png": "0fd90ac2cad2479780ea371343064110bd1368678b8c1a0939aa1694a20d909c"
+ },
+ "sonidos": {
+  "Golf.ogg": "c032bba806eaf5e2875ea775d6782a1c1df73f55608fd94e1be1f301b92ce661",
+  "Soccer.ogg": "62dec4ebfcf73779de208e99c2e9e86a280343c57d8e38bcea533c014e3a5249"
  }
 }

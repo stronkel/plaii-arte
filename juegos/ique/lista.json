@@ -73,5 +73,20 @@
   "Wave Race 64 (World).png": "1015ba38931ccfde8e266c1ff83e930f80a129f583026ca4a078932cd1089f0a",
   "Yoshi's Story (Japan).png": "96dd3a53b86aa9caa2690bc31d6e04668367aee0ae1411833827ebf219a8e9e9",
   "Yoshi's Story (World).png": "6ab453ebdeaa1fbf0a20129497558b3dd9ca1bfc67e80fdb7303b97f6ad6b471"
+ },
+ "sonidos": {
+  "Animal Crossing.ogg": "ecd00d7541d6fe0ab29027edc44a589ae035e94089a85d24e75136e28050c21b",
+  "Custom Robo.ogg": "5180f1c657e49eee3e6ad8aba4a1d5a7c77a9d99cc9cb66870d97cd7e8dfd470",
+  "Dr. Mario 64.ogg": "ef4d2ee5fe32c59b8ba87f2efe7186a325c1e81c1d24b2ca14bf6a5ea3d847f6",
+  "Excitebike 64.ogg": "01383f417560ce9bc3d0fe60d944548e852be1b28126e2068c30c19d6f083dce",
+  "F-Zero X.ogg": "e91bf95073687c8aff697b7ffaed57010851a082fbb5592466ed3adb811bdc22",
+  "Mario Kart 64.ogg": "36c0f13e687ea3193042fba25dbc45bc80eb54488043cc6f8b948aa8f19988a0",
+  "Paper Mario.ogg": "145fa8352196cdbeaa04aad9ab1ba7ff90e47a310f1cbc96617e15998547a04f",
+  "Star Fox 64.ogg": "f4a32613003d86dd025fd612d9a7013441608548d2b767d5af1502b9d46c848a",
+  "Super Mario 64.ogg": "829382e49497983edad0ac6485c5fa82e6be830b5282880c19e17b777b0e3147",
+  "Super Smash Bros.ogg": "dea7fa7dd8be22af6cd36d7603a5a413859d492a52c8f668f42f180d6006b7ed",
+  "The Legend of Zelda_ Ocarina of Time.ogg": "b4b8809f7e8fe7098182c6589073fff59f570b043ff0d002c65f1bd939e4663e",
+  "Wave Race 64.ogg": "520bca754950ff43025d64805f1a17278d0de81b0b5ee9406378cfd28a5f4e93",
+  "Yoshi's Story.ogg": "74a850416268b0bb0256eaf693d40e6c0c50167bc2d93d908409515ec6fe13e2"
  }
 }

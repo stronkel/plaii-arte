@@ -82,5 +82,20 @@
   "Timeball (World).png": "206d43a4455fedecc83bb7e1ca01ce75b585f5811b1dacc374c1b571a6881b79",
   "Wonder Boy III_ The Dragon's Trap (World).png": "c5f34df99e0854f55666c8a2d07fcc1c6504fe4d553214f1effaf6da8daeef3d",
   "Wonder Boy in Monster Land (World).png": "f2ed10cd416ed8e3ecc6d9ab8e2990ff73c74063db2e57f57c3922ca5d6d0efa"
+ },
+ "sonidos": {
+  "Air Zonk.ogg": "18b4fd744271aaada25e7ab016a88114fe0d54f1a5225a8c3dcae8cb33d9831a",
+  "Battle Lode Runner.ogg": "a7a0cafe411f545ce4a68352668e03acb6479af4561ffb42b6a8cffaacdcabe4",
+  "Bomberman '94.ogg": "15437221be10e80336a5db241d1f4c6ce32472db23a1c05cc6fc17e71686351c",
+  "Coryoon.ogg": "cd9d49bf56bb282f4dd9e4873ec11ccb9e3a1e4d2912dbc1a3146ca19a97a7af",
+  "Darkwing Duck.ogg": "54137d158573d7d94dbfbb064e0ddc90624f82f9cfb555ac367e954d46812006",
+  "Nectaris.ogg": "96002abc8a9101335a77ebf300d96988161b7e85c1538e4f938492efdf34c42f",
+  "Ninja Gaiden (NES).ogg": "1b44432279128ff02ccbdc15e795e2812c96ef5ec6cddd0d2c7484d53c8a0dc4",
+  "Pac-Land.ogg": "e217e49635130c3db119718a879a4a9cb5797f9fbbab77d0617807edba2e2442",
+  "R-Type.ogg": "39b84537084e9f5dd9ede7291d6595d26b17640f0009a2d8a6d5aafc9001f9a5",
+  "Splatterhouse.ogg": "c91c4741da6ce18f0297447407f0d088c2464d9eba0f315795755e6a464c6f1d",
+  "Street Fighter II - Champion Edition.ogg": "231369321d82f791d3553027e4bb0b30c2753eeedb0ffd587e9d23083e333a44",
+  "Wonder Boy III_ The Dragon's Trap.ogg": "3610e8544c3dca1e07c1f04fae46ab25f59caa269aeb5d2ae96e33ece809d937",
+  "Wonder Boy in Monster Land.ogg": "03e8206a0588700b85bedbe3d6ce0b5804007430a9ec12dd9b4ef9b3c777b484"
  }
 }

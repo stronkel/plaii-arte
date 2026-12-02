@@ -128,5 +128,31 @@
   "Xevious (World).png": "cf43726c6575f39f29acc08cff7704950bbb08d4f0038fa84bddfbc7c394b249",
   "Yume Koujou - Doki Doki Panic (World).png": "4ac24e409f92996107a2c63d03a0c948406f0ed005159955e031b2410d8e2bc6",
   "Zelda II - The Adventure of Link (World).png": "02b701903300afb399e65b83675333169abbe922953992f5291b70d2b84072db"
+ },
+ "sonidos": {
+  "All Night Nippon Super Mario Bros.ogg": "90d62d87ee80847dd648bc5df9a8919133ad1eeedc0ef153b6afba9b53023ddd",
+  "Balloon Fight.ogg": "21e5c484427e704477b7635c2e5c8daecea1d421d8d5452fe371feda97ff28fd",
+  "Bubble Bobble.ogg": "95479d60ab7d4061d8192c3305795fe9efaef198bdd866a0ee1c098124fbb321",
+  "Castlevania.ogg": "98eead604a0db4e658d2a1ab4680b6d1e39cbea16199c5a3f036e950bcf40188",
+  "Clu Clu Land.ogg": "d404e4d1c574bf3061fbf1ae243c68e2c80ffd5a422a1d39fe117f03f13b1fdb",
+  "Dig Dug II.ogg": "c05e29e5d744fe5b6cada2671fc7f89827a1843594b08c6c558332953210cebe",
+  "Dig Dug.ogg": "c33a677173b7e93b1b53aa6ad3f45908bc419d9f37e834f06f3bcd061b77ec61",
+  "Donkey Kong Jr.ogg": "ba47dcd6f5adfb52e27b8a65affe57536deff18856a638a327a671985c8f5b88",
+  "Donkey Kong.ogg": "5bc844df450487f8491dc7a467a57f26d3615916d8918c968d2fface904514bd",
+  "Galaga.ogg": "eebf46116abf132c0d3bdf900af2e68546e348ccc21787375943f7722f77dcce",
+  "Golf.ogg": "c032bba806eaf5e2875ea775d6782a1c1df73f55608fd94e1be1f301b92ce661",
+  "Ice Climber.ogg": "ddd1fd859557e0790add8d09e50e3d56648fab1d17435ec2ce535d0c04fbcde5",
+  "Kid Icarus.ogg": "84619f37baf08e742ce6d5aa9aeeaed78b70ba06a5a7bf7ce64b0ff7a1269f06",
+  "Mario Bros. Returns.ogg": "585ab2ad5ceb9fb449a0ca6ccb42816d1b6dfbef8b4a4ba94f0f8fd49983b6d6",
+  "Mario Bros.ogg": "90054bf7d7ff9614b370c2fed5cbd6673bdc938a89f0eaed774792b5d4647d9a",
+  "Metroid.ogg": "da7fc26ea39bf2701f80540031f0579cf137938f2695718ed06213913f664171",
+  "Othello.ogg": "2a3765b39fb0ad3deed362dcf389f44a311c110c8b82009ad0f804d75c634848",
+  "Pac-Man.ogg": "a9c64cd77074ddc66ff6f9d2e27313147ca7f093f074d1f938acc1d4e48b6939",
+  "Puyo Puyo.ogg": "daf51a321ad7b3bb254654a491c545d29496ba760382c64dcdb9031fec555ea7",
+  "Soccer.ogg": "62dec4ebfcf73779de208e99c2e9e86a280343c57d8e38bcea533c014e3a5249",
+  "Super Mario Bros.ogg": "5274b5032665065ee3f9b8c9a371a133312726e542489089813256049029123b",
+  "The Legend of Zelda.ogg": "7f4da913db284e85984aa92bfb0fc70b01ef8a7c0a436cdb077b3186058e333d",
+  "Yume Koujou - Doki Doki Panic.ogg": "877f31a4839539e54eb2783e10cff64e6686b683439e70c67e00e365722a22a4",
+  "Zelda II - The Adventure of Link.ogg": "5f5ee2d1a2a4b6f82ff507c9e2f1aa5f211598efa3751e23eea077333e3d8934"
  }
 }

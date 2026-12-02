@@ -13,5 +13,8 @@
  "logos": {
   "Ollie King (World).png": "1604a83c094d6a559ba5e1b16bbf052658d38f5399077a117aebc40f061e4911",
   "OutRun 2 (World).png": "e09fbb8d871647a842db31b57b2b03aea1d685c863538daa8504dc1fd9c96abd"
+ },
+ "sonidos": {
+  "Ollie King.ogg": "1753612f1d859f1c6e60eff71a3b2d4afbd9807984b1808c600802738071b5ab"
  }
 }

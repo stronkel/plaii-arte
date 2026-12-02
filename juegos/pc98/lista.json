@@ -65,5 +65,16 @@
   "Puyo Puyo Tsuu (Japan).png": "7581bc9e757c68fa1d688bd6c616a6d957b9ce60ea3ba9e8b3c4360a7a6472f0",
   "Puyo Puyo Tsuu (World).png": "35f45b91cefff3aaf5b0162fda14a64ad805f95479f772a8f79c6cf4bfa3b7b9",
   "Tetris (1988 Bullet-Proof Software) (Japan).png": "bab66070e8d921efa7e5b98fc37971d6db87d84f6982aee4967729f571a17940"
+ },
+ "sonidos": {
+  "Brandish.ogg": "767d678cefe9cc6f160f4a76d4a980b1ef4f07ab8ea43e5feaf735ce4473be0b",
+  "Doom.ogg": "3f2d10b3e5cb11acfd80f3c34dcf6be2c7f726f6764ba5ca1e4c8b117f5faaf5",
+  "Grounseed.ogg": "58be49e2aaafe7d90d667c07157bbb8b2a55110fac16b0c2e5e3526e39de8f7f",
+  "Jurassic Park.ogg": "8e33c255fcc150a58ce52311b092a46a052649d5d361c0f4b94e43f78536db41",
+  "Kono Yo no Hate de Koi wo Utau Shoujo YU-NO.ogg": "f0441113473264fccb51d6a0aaeabfd45da6742421250c4614bf06f52c3b8f93",
+  "Policenauts.ogg": "1a1d59787729ffdf641ac91849f738ea51fb6235f819f6ea04147a0e005ec00b",
+  "Puyo Puyo Tsuu.ogg": "48de48c8722b15583fe0a48ddef336f7f3d37286569946a3f17fae8d002c7efc",
+  "Puyo Puyo.ogg": "daf51a321ad7b3bb254654a491c545d29496ba760382c64dcdb9031fec555ea7",
+  "Touhou Reiiden - The Highly Responsive to Prayers.ogg": "c7382e1322a70a09de2e0d501f304adf669c2788517137cdaf04113e82242bd3"
  }
 }

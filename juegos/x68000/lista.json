@@ -15,5 +15,8 @@
   "Puyo Puyo (Japan).png": "445fc83caef20461c9fed313f8a8b39e32e9dcaf2fac0e5d403d4374e212b059",
   "Puyo Puyo (World).png": "789e9fc8d12bebf848f52f18e1afbf2b3ebe848b6b9279efca9892e5860e081d",
   "Tetris (1988 Bullet-Proof Software) (Japan).png": "bab66070e8d921efa7e5b98fc37971d6db87d84f6982aee4967729f571a17940"
+ },
+ "sonidos": {
+  "Puyo Puyo.ogg": "daf51a321ad7b3bb254654a491c545d29496ba760382c64dcdb9031fec555ea7"
  }
 }

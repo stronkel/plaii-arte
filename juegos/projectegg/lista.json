@@ -43,5 +43,14 @@
   "Spelunker (World).png": "01aad10fba3cabf63b925a8f4eada2506d8324b29e7a8c5ae0e6a72601c7658f",
   "Waku Waku 7 (Japan).png": "a79bb4825278c0af6690c2805c2cec9180df983736f0f88dca9eb9da735bd998",
   "Waku Waku 7 (World).png": "4a174feb01880a15997d884c82210f123a1da33abbc93c9f39f31157bebb2444"
+ },
+ "sonidos": {
+  "Brandish.ogg": "767d678cefe9cc6f160f4a76d4a980b1ef4f07ab8ea43e5feaf735ce4473be0b",
+  "Cotton_ Fantastic Night Dreams.ogg": "3233703c272aa1360369709772c713fb42e32b40a3ea8ec10ffba7a7c7ffd94a",
+  "Edge.ogg": "4d84b241551484c297a2b723e70913c00dc47b032c796c9af1f907282cc80069",
+  "Gimmick!.ogg": "457932b4c8220296323cd937e2cc940b236cbef356cbe49272c4ba989ce2383f",
+  "Journey to Silius.ogg": "59a945c00f3a07991b2d32bd28ac50798d7a7f38270068e51f98ca4cf75e074a",
+  "Pac-Land.ogg": "e217e49635130c3db119718a879a4a9cb5797f9fbbab77d0617807edba2e2442",
+  "Spelunker.ogg": "1a09d7bcd5130bc60691045d88697131292b167c056d1277c5e837fcaca540a1"
  }
 }

@@ -45,5 +45,14 @@
   "Pac-Man (World).png": "0d94420b53686c4fc95f4ec880ad2d490fe37325df2d11538505f6c42dc0b4a8",
   "Pinball (World).png": "0fd90ac2cad2479780ea371343064110bd1368678b8c1a0939aa1694a20d909c",
   "Q_bert (World).png": "f3c271ed71f29ccb6ab6a9587a6af3e497cc66d0a1cec6af00e9342fa54e20d4"
+ },
+ "sonidos": {
+  "Centipede.ogg": "39d90e64fcdeb565d215913e94861236c02578acb377a08af024654722af5be4",
+  "Dig Dug.ogg": "c33a677173b7e93b1b53aa6ad3f45908bc419d9f37e834f06f3bcd061b77ec61",
+  "Donkey Kong.ogg": "5bc844df450487f8491dc7a467a57f26d3615916d8918c968d2fface904514bd",
+  "E.T. - The Extra-Terrestrial.ogg": "9778fbaebad3049e5959f87dd4b5edba15f40a9462c7cf2442f63140ce1addc0",
+  "Frogger.ogg": "f6b4b7117271718ea06f2d71865ffc45fb0ceb6e4a89f5f23507b7cd428ffa2b",
+  "Ms. Pac-Man.ogg": "219e9108760690a05d4e3cdee1013bde797419fa411d1b2a598213495d81dbd4",
+  "Pac-Man.ogg": "a9c64cd77074ddc66ff6f9d2e27313147ca7f093f074d1f938acc1d4e48b6939"
  }
 }

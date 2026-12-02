@@ -35,5 +35,11 @@
   "Puyo Puyo (Japan).png": "445fc83caef20461c9fed313f8a8b39e32e9dcaf2fac0e5d403d4374e212b059",
   "Puyo Puyo (World).png": "789e9fc8d12bebf848f52f18e1afbf2b3ebe848b6b9279efca9892e5860e081d",
   "Tetris (1988 Bullet-Proof Software) (Japan).png": "bab66070e8d921efa7e5b98fc37971d6db87d84f6982aee4967729f571a17940"
+ },
+ "sonidos": {
+  "Bubble Bobble.ogg": "95479d60ab7d4061d8192c3305795fe9efaef198bdd866a0ee1c098124fbb321",
+  "Contra.ogg": "6181659a3bb1dddce2e133e71b68234b1f57d4ab71d5c8b2761a46b1098c49c0",
+  "Pac-Mania.ogg": "fa6c264c86e81612706f5371c896ed074593b9a44504f1ad44b351e2fad1e0e5",
+  "Puyo Puyo.ogg": "daf51a321ad7b3bb254654a491c545d29496ba760382c64dcdb9031fec555ea7"
  }
 }

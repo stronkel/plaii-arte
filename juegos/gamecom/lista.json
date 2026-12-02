@@ -44,5 +44,15 @@
   "Resident Evil 2 (World).png": "14eba690b90c9d35aa2c8354a4add59677b2d843ef9d5d7438bb4b4e17e681f4",
   "Sonic Jam (World).png": "d0fad719cf6735589de7e0f49d28812ae3af62671f9a31f671a617034b8dcc15",
   "Wheel of Fortune (World).png": "656a0992f04e6efb42bfe83d376188eabf8d26d6a8bbe6b29c0d758fd4007491"
+ },
+ "sonidos": {
+  "Castlevania - Symphony of the Night.ogg": "fe6414f27249c99b4a5a91ee390648c9753d90f1b30c1b3a51a7d109bc514504",
+  "Centipede.ogg": "39d90e64fcdeb565d215913e94861236c02578acb377a08af024654722af5be4",
+  "Duke Nukem 3D.ogg": "823f5de3db058cc8ec3c45cec2f54c8c32721fe10f46e62a30dc4dbf06a22558",
+  "Frogger.ogg": "f6b4b7117271718ea06f2d71865ffc45fb0ceb6e4a89f5f23507b7cd428ffa2b",
+  "Jeopardy!.ogg": "35d7f5df5e497631a844a9ab3578a8fa89bd96b3164814e5ea9902f00c5c2724",
+  "Monopoly.ogg": "b92bc8c170afbcb6108bc08014bdb4091e27b30c7e3ff145256d80cff8c60939",
+  "Mortal Kombat Trilogy.ogg": "4245621f86e61aae356ebbfde05efe85278092f54ec2105d26a70f1930ca8778",
+  "Resident Evil 2.ogg": "a72ea689593784126e62997a9f29b8ac9a1d11c753ec7c3aa5e7f7a6860a0e40"
  }
 }

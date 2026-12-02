@@ -20,5 +20,9 @@
   "Mr. Driller (Japan).png": "3b35c7e278a840d17286de5651f5b53c81f6530bb46592e6ec61869af0f8c8a8",
   "Mr. Driller (World).png": "870ab4d4c73b0cc991c70e0bff1c525374e23ec2fe2b4be8979e93d09f3bcfc0",
   "Shadow Shoot (World).png": "615c2398b328bcf685a93ba0283d1c994c4b98eceac859e675861198ce6f19ef"
+ },
+ "sonidos": {
+  "Bounce Evolution.ogg": "b10e1690df70f55ca6f6b293a9ec34eb69e65057f079959c5d50b4ff8c4c7a4d",
+  "Shadow Shoot.ogg": "7068ed3900f0f6dc3c717ffa609c7fcdd65098db5ac02b7f2fdb840cb3925ebe"
  }
 }

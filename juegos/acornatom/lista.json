@@ -14,5 +14,9 @@
   "Defender (World).png": "bbe7973dabf2be4cd80394e3f7df8bc3e101348aad846a840699bee597d4cff5",
   "Pinball (World).png": "0fd90ac2cad2479780ea371343064110bd1368678b8c1a0939aa1694a20d909c",
   "Tangled (World).png": "e1a9ec58941262eadb03774a5a32a5a2913f8f635705c087cb95769d6b33782a"
+ },
+ "sonidos": {
+  "Adventure.ogg": "69f5cdbae59d7ebee2a36ced441c07e2cf29cc75071975a135d50217df151736",
+  "Centipede.ogg": "39d90e64fcdeb565d215913e94861236c02578acb377a08af024654722af5be4"
  }
 }

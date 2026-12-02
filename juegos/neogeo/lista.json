@@ -16,5 +16,8 @@
   "Fatal Fury (World).png": "01b9b5ec15ee89e737cbfeba6a307bd8f235e659274cb0ff8eae76915659a453",
   "Metal Slug (World).png": "9df1feea8bee3cda93ffaea894fa34975934ec814f2eeae451789d87a7ce81fd",
   "The Last Blade (USA).png": "b6c6c110816b90970d303ae81958b026d98685ba89f8f44a11b93e3a54326db6"
+ },
+ "sonidos": {
+  "Metal Slug.ogg": "9b04501c458368ea032c636dca6d61ef3a34b294f82eaa5d24058cbb722bf52a"
  }
 }

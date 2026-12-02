@@ -49,5 +49,16 @@
   "Ms. Pac-Man (World).png": "9197579428ab3ea402a4fd9e99e16ffe89f5129bd8858513f958787ccfcc7c0f",
   "Rampart (World).png": "36a83464c1ad4619173b549520237a3a18c37239900635188459ffa5cafa2ffb",
   "Xevious (World).png": "cf43726c6575f39f29acc08cff7704950bbb08d4f0038fa84bddfbc7c394b249"
+ },
+ "sonidos": {
+  "Centipede.ogg": "39d90e64fcdeb565d215913e94861236c02578acb377a08af024654722af5be4",
+  "Dig Dug.ogg": "c33a677173b7e93b1b53aa6ad3f45908bc419d9f37e834f06f3bcd061b77ec61",
+  "Donkey Kong Jr.ogg": "ba47dcd6f5adfb52e27b8a65affe57536deff18856a638a327a671985c8f5b88",
+  "Donkey Kong.ogg": "5bc844df450487f8491dc7a467a57f26d3615916d8918c968d2fface904514bd",
+  "Double Dragon.ogg": "393b671ddccd89ea15b99e1adcebef508ae70f7cb05f42bf7d40dc844b3d892f",
+  "Galaga.ogg": "eebf46116abf132c0d3bdf900af2e68546e348ccc21787375943f7722f77dcce",
+  "Mario Bros.ogg": "90054bf7d7ff9614b370c2fed5cbd6673bdc938a89f0eaed774792b5d4647d9a",
+  "Ms. Pac-Man.ogg": "219e9108760690a05d4e3cdee1013bde797419fa411d1b2a598213495d81dbd4",
+  "Robotron 2084.ogg": "6806123a1113d360c4cebdaf717ff63b62948179b3f42601d7b7c7f5ce5924d5"
  }
 }

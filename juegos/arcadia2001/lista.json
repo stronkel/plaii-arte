@@ -11,5 +11,9 @@
  "logos": {
   "Golf (World).png": "ee70c822852e6d64de14d2012ce3561f0cf7766f34d9368534954ee82e2ac83c",
   "Tanks a Lot (World).png": "11c02d1363ee5c03ae4139b5b92f95e3d39c0cbbef106ae0e494ea98ccce8815"
+ },
+ "sonidos": {
+  "Golf.ogg": "c032bba806eaf5e2875ea775d6782a1c1df73f55608fd94e1be1f301b92ce661",
+  "Soccer.ogg": "62dec4ebfcf73779de208e99c2e9e86a280343c57d8e38bcea533c014e3a5249"
  }
 }

@@ -72,5 +72,21 @@
   "Shadow Shoot (World).png": "615c2398b328bcf685a93ba0283d1c994c4b98eceac859e675861198ce6f19ef",
   "Sonic Advance (World).png": "9e8693356f5f703acd04250606eca82fc1ff2206fb3a8750d749c179f7a5c943",
   "Worms (World).png": "96819f18cd68cb8dfe59bb3bf827124c9ac6325ad99250bad01d315e5f618aed"
+ },
+ "sonidos": {
+  "007 - Quantum of Solace.ogg": "a5acbbfb6dcca238570e6712c9455b9a0f84abac267f45e8c0fe58988725b4fa",
+  "Angry Birds Seasons.ogg": "58c1ec97e7d8228cafc3a20da2f86d440e4cc90cf948c9383c229293fc227a82",
+  "Angry Birds.ogg": "247e79ba5c6a56285a68d7157a4bf407a117bcfd616fb0c667d73e0fac5ed04d",
+  "Bounce Tales.ogg": "bc64a7236921fb26f36ac7af52d312390e2c16a6cf0aa279f6c6c639237a1fc6",
+  "Diamond Rush.ogg": "b229fd09d6083f3c094983718572b286639ac193b519963fba94d5eb99bf0670",
+  "Luxor 2.ogg": "2910f4ea0a8b4d933b0ff1f1a0cde00fd8af9e1554d85bbfd81e87af18c109e6",
+  "Luxor.ogg": "fea0026f41be43d2c0be3bd9b98af27a09889203b7a760c8a6525039a02c0e6b",
+  "Need for Speed - Most Wanted.ogg": "a327f9e7003d85702783b2a5881fc05ce001d5c0ded36948359c7dd41ac2dab5",
+  "Peggle.ogg": "f194e90c50ccf0a1554a3737ad5be5af2271ce0a09964d7d3012bded57e252d1",
+  "Plants vs. Zombies.ogg": "28b2655b6cfde0195fb5576e418596d93b0b00c320b08d3240bb2ef7644845b7",
+  "Shadow Shoot.ogg": "7068ed3900f0f6dc3c717ffa609c7fcdd65098db5ac02b7f2fdb840cb3925ebe",
+  "Sonic Advance.ogg": "5aa4d8f418884ae069977af9d31d70d47d8061fdec433c8a123a732dfec1a19e",
+  "Taiko no Tatsujin.ogg": "6a6c86d6e644dc2820d81efa5436cc2f56ea4c1e1a4ab8311bbea867ba3ce359",
+  "Worms.ogg": "105ea32a4c2f79826429676e52b051ed605f8fa838db20c12622a16731605067"
  }
 }

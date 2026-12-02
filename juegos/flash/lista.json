@@ -72,5 +72,15 @@
   "The Fancy Pants Adventures World 1 (World).png": "e4dccd763ac2c9cc2fa565e28cb05cc6ffa2ec4f13cc5d791de9de1b6ce26584",
   "Tower of Heaven (World).png": "711eeea2ae8538b30fe184c23964d790391e68f79d0f32c0479b82fe52ddf9b5",
   "Windosill (World).png": "d5a37fde1e93ea0187511446edc2d034ce916bab90e1b440e18a83018fe58e5e"
+ },
+ "sonidos": {
+  "Awexome Cross 98.ogg": "7f4ce96250f7ff33201aca79e4b91793b3b77762c060b0110c222eed1cb4d60d",
+  "Blym.ogg": "343d674b5156967ea8a9d2e1e01f8e855918f987b6473170be290c0f26335b49",
+  "Bunny Bon Bon.ogg": "bf47aa3f066a4562a3bca2a6cf8f021d24b5ec318870ed5c073eceeeef631046",
+  "Papaâs Pizzeria.ogg": "017be2fccebdc961728a25975bf589b2162426b793db694c872e7eb9d4046c75",
+  "Scooby-Doo! Creepy Run.ogg": "a0a8624d93f05aa9c8b5dcbdc8cf2d0e7c959e8942c7aa62d9ee76a778afc3bc",
+  "Super Smash Flash 2.ogg": "2931ef0cdf59ef9a71808f9b2224794695c88b06eda64becbed7028da3325e31",
+  "The Fancy Pants Adventures World 1.ogg": "2e71c95e3ad31698d901a796cbd76d2b9f292f107959c720e095c322cbb96d66",
+  "Tower of Heaven.ogg": "8e7a6108238a39a77014456fac7e767fdf6807404d69cd71735ceacd37bb38a9"
  }
 }

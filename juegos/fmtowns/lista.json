@@ -59,5 +59,13 @@
   "SimCity 2000 (World).png": "e4ad1d65d1819f8053193a7b29cbbca804abe35f3b7e65aae98dd8a9bc9ea14f",
   "SimEarth - The Living Planet (World).png": "61c524330669f889d9cd5d24acb7b305aae6be10daf8af03921ced7750ef3b15",
   "Splatterhouse (World).png": "b2421075c12e1ae8d8108d9b0c767ba11a6ff2858b704519c5ed57173ee77c33"
+ },
+ "sonidos": {
+  "Bubble Bobble.ogg": "95479d60ab7d4061d8192c3305795fe9efaef198bdd866a0ee1c098124fbb321",
+  "Lemmings.ogg": "c0823bea90a41ab1fee554560f36ff598d699ecb43e537e5d6da17150894aa91",
+  "Prince of Persia.ogg": "d0ddb9f6c5029c5662677cc6e740b4391c1516fbeee6c44cb113fd872311f552",
+  "Puyo Puyo.ogg": "daf51a321ad7b3bb254654a491c545d29496ba760382c64dcdb9031fec555ea7",
+  "SimCity.ogg": "785dc50bdd2d1aaf3d322180bed30e5853e0c28dc00885ff3c906a9019c831ab",
+  "Splatterhouse.ogg": "c91c4741da6ce18f0297447407f0d088c2464d9eba0f315795755e6a464c6f1d"
  }
 }

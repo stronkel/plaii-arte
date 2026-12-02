@@ -62,5 +62,19 @@
   "Tetris Attack (World).png": "388499f4cee7012bda7029a661adc6511475164f72c23dee223e8680a8bd9938",
   "The Legend of Zelda_ A Link to the Past (World).png": "b14d8b0daffe711e211457dd42cff80dfae51eb682e4b6b1c6735b18256aec83",
   "Wild Guns (World).png": "07f80c269d2cecf7b668eb6582d3573dccc446e4eaa2eab31e118a139d5d3023"
+ },
+ "sonidos": {
+  "BS Fire Emblem_ Archanea War Chronicles.ogg": "244435c74d090e6cdc8d039cc313f910c049b332eaa21f708a021eb2c03e4e5d",
+  "BS Super Mario Collection.ogg": "cdb043ae3a655cedaeb7624d9aaf8f47f38f5f5010a6d4af6164846ffd26f60a",
+  "Dr. Mario.ogg": "a5dde89b6201c5ba4dd8cffcfba83c7abc54480c7fa1ede087a36e7a7da8901b",
+  "F-Zero.ogg": "e082f7a0abc5759948599fd2df7f7dcd378ff25a18302e1418816398ed2bf6a0",
+  "Lemmings.ogg": "c0823bea90a41ab1fee554560f36ff598d699ecb43e537e5d6da17150894aa91",
+  "Madou Monogatari - Hanamaru Daiyouchienji.ogg": "9cc277e014df67f06d1c4a8e6ddd2abc452bec40e813c9f39f9e0e76c6e0e6c6",
+  "Mario Paint.ogg": "d019d149aa67fd4b10360315fc75e1cdd854ef21d8a9f208512ddf4527f56786",
+  "Super Bomberman 2.ogg": "1dc9806596c0a0e6889dd0e3a32dd6e409e1685e4a8b476cc82bd8cfa265e8ee",
+  "Super Bomberman.ogg": "c3633a178227a71bbf48eb48a6aa5a2530148a45dacbbc67aa9728b330ba8779",
+  "Tetris Attack.ogg": "6f73d37f21edde87a3cd3016a0fe5a17b031ae4d09896f8f76286b76c16b3ed9",
+  "The Legend of Zelda_ A Link to the Past.ogg": "de5ab2b495646e8c603bef3ffb8896e8d52286e5f87252d25c82b6a82575adc3",
+  "Wild Guns.ogg": "ecc8a69b01638dda01f9b896c1b97cec4acb71aadb6fc75d0edbfa3eb58e6c77"
  }
 }

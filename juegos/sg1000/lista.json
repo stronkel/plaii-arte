@@ -22,5 +22,9 @@
   "Space Invaders (World).png": "faa1911ebdf9595c508861411e85db5cb04c91aaea0def08cef503961914872a",
   "Wonder Boy (World).png": "c05c569e66a994371919f81408889a058cb65dad52ecf3c033c7c7a35c1841e9",
   "Zaxxon (World).png": "dfae35eb7f2337b2ace0d320c993dc3f6dcf7463c09f8cd0ddb0f0c4ecd83ef2"
+ },
+ "sonidos": {
+  "Othello.ogg": "2a3765b39fb0ad3deed362dcf389f44a311c110c8b82009ad0f804d75c634848",
+  "Space Invaders.ogg": "ba00d48d70064ec5e2a5fa619f2267768665371af885948cb10ae6ea6e976b83"
  }
 }

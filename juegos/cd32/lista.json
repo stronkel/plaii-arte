@@ -32,5 +32,11 @@
   "Super Street Fighter II Turbo (World).png": "0d96c2693053d59151c0f071197293fc5f3252ece0bc51e988b831df2848571a",
   "The Lost Vikings (World).png": "db9b685db677f34efe6c0b207d36890d8cd6d3926269fe7890ec0f8a9d1fb988",
   "Worms (World).png": "96819f18cd68cb8dfe59bb3bf827124c9ac6325ad99250bad01d315e5f618aed"
+ },
+ "sonidos": {
+  "Battletoads (NES).ogg": "45626828db5c9121c1834565fdec4547790f4ab6ae2f4693c48886a1b6115c44",
+  "Cannon Fodder.ogg": "57dc445c1b1e912ce353b2e2420bca7c798fedb047df72cd39ff62c07eb49d91",
+  "Super Street Fighter II Turbo.ogg": "4325f12975e4181f5407ad35eeb99c93e73a0585c7fca3f6a6792b384ee89079",
+  "Worms.ogg": "105ea32a4c2f79826429676e52b051ed605f8fa838db20c12622a16731605067"
  }
 }

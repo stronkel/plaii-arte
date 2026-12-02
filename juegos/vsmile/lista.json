@@ -21,5 +21,10 @@
   "Disney-Pixar Up (World).png": "1e4d06dd197ab8127ba7552ab409ccd98262a6dbf32e3791e7abd4b5d124fce7",
   "Disney-Pixar WALL-E (World).png": "10a75c5bde9f0b56e9232bb02896ae602a15b00f3f44054a12b7b796e4605aa3",
   "Toy Story 3 (World).png": "4df412db6409f8aeed87b321096a7b44ded683dd963445c649fb3183a2f7217d"
+ },
+ "sonidos": {
+  "Cars 2.ogg": "48676925024add4dee5bed54b2566e17986bafbb7958585c78004756d4e2423b",
+  "Disney-Pixar Up.ogg": "5dad6ba20cabb9a01ded8c8f96ab27a204948030c9c731b8aa7d5e1b540b7087",
+  "Disney-Pixar WALL-E.ogg": "8f18030d357ab782cd49f7f89816aff861735fbeafb07ae75d500d79792885fa"
  }
 }

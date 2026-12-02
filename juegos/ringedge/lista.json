@@ -15,5 +15,9 @@
  "logos": {
   "Hatsune Miku_ Project Diva Arcade (Japan).png": "5def0d89636c67902390fa5e18102cb1544a9a9bd4556ef76fc0606730189f1d",
   "Melty Blood Actress Again Current Code (World).png": "bf1c5774f6bb9a3c0f3fbed1b3315bc455a324c1b14ddc790cbc9e276a5f9081"
+ },
+ "sonidos": {
+  "Hatsune Miku_ Project Diva Arcade.ogg": "c56a48073d5c536e57f788dbd36015fa56e59e1b179e20ed34fb5109ef4e9d00",
+  "Virtua Tennis 4.ogg": "5000ef657285fa9442522bf75176964e4f5498ca1c352dfab568e5448293a614"
  }
 }

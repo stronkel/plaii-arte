@@ -14,5 +14,9 @@
  "logos": {
   "Banjo-Kazooie (World).png": "aa0426966d7410903b05521307c5d5d9fddfccea2830e244bbca9ec3db2a2f90",
   "Banjo-Tooie (World).png": "cec02a2c21de293797108b0ebf02d81b31ccd6bc4a5b70bc695d9b9ddba84adc"
+ },
+ "sonidos": {
+  "Banjo-Kazooie.ogg": "95107856a1b037f73374f4f481f4283fb14e6db6eb4a7c1dd99ecacdd59a0ca4",
+  "Banjo-Tooie.ogg": "bb778cf2df95b34df7ffd131d4b09387bd8238286076e0759997b283123a66b9"
  }
 }

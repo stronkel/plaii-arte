@@ -53,5 +53,16 @@
   "Tapper (World).png": "4a2fbcf0300ba44932aead1e60761506100653caf50a4507adc91a0f706dcdfe",
   "Tarzan (World).png": "13929ed0b445770e218f37f285dc2e567eebce92e94d8427bd3ce4fe42c5bad4",
   "Zaxxon (World).png": "dfae35eb7f2337b2ace0d320c993dc3f6dcf7463c09f8cd0ddb0f0c4ecd83ef2"
+ },
+ "sonidos": {
+  "Centipede.ogg": "39d90e64fcdeb565d215913e94861236c02578acb377a08af024654722af5be4",
+  "Dig Dug.ogg": "c33a677173b7e93b1b53aa6ad3f45908bc419d9f37e834f06f3bcd061b77ec61",
+  "Donkey Kong Jr.ogg": "ba47dcd6f5adfb52e27b8a65affe57536deff18856a638a327a671985c8f5b88",
+  "Donkey Kong.ogg": "5bc844df450487f8491dc7a467a57f26d3615916d8918c968d2fface904514bd",
+  "Frogger.ogg": "f6b4b7117271718ea06f2d71865ffc45fb0ceb6e4a89f5f23507b7cd428ffa2b",
+  "Pac-Man.ogg": "a9c64cd77074ddc66ff6f9d2e27313147ca7f093f074d1f938acc1d4e48b6939",
+  "Popeye.ogg": "b8ef1c0d8dbd861611a35d3a56459e54b0df79928dc5cfffa7263536d44067d7",
+  "Spy Hunter.ogg": "8a9ebb97a935b074e90343d9a66e098bd22d27a14f56d46fdf59429fe5880e01",
+  "Tarzan.ogg": "7d9e6f437f69ec9d7aaf61785bf5d62167e41b3b59389efe369e1d9a1a481299"
  }
 }

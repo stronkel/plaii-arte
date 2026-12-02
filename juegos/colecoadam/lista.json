@@ -10,5 +10,8 @@
  },
  "logos": {
   "Donkey Kong (World).png": "2680f25020c76a5bcd9761dd7e834411aea29c420ca68b150e6bfcdaa72b46ab"
+ },
+ "sonidos": {
+  "Donkey Kong.ogg": "5bc844df450487f8491dc7a467a57f26d3615916d8918c968d2fface904514bd"
  }
 }

@@ -86,5 +86,24 @@
   "VVVVVV (World).png": "7bf5958118e03a10e6ed61ebc43b896cb48c4c3467bf0b928567fc87daf8475d",
   "Vector (World).png": "43190e7b386f0397baf041af83a4632b60a7c69d488f1c18ca15b8bde593c99e",
   "Vimeo (World).png": "82fe458cf50682e0f737795c8bff7b4bfa761d3f29f859886c82b004ea3bfc7e"
+ },
+ "sonidos": {
+  "Broken Age.ogg": "5d49342e0bc28848b64ec286908408113fdc62626005a8eff6de8e65bd7b5a9d",
+  "Crunchyroll.ogg": "eda25a9cabd6b7e302ac9d902c8ab80154822a2bd4c3b35665e1d1ee403b719f",
+  "Elliot Quest.ogg": "af9e9f5369848d0c254a8dd522f6c6585f6d60b58a495d152c88418f0b6fbd6e",
+  "Final Fantasy III.ogg": "78fe10e2c72ca19ffc8d59d09ce435a75a1bbb7e0deeb2d95254b7e0a16f6eed",
+  "FullBlast.ogg": "21da8ae2d92b762b9e87ef1030826dbe49c6c8171c85a453e26b402f40763015",
+  "Google Play Store.ogg": "565d769dec229605911f0ac65a6a9287ff1e1d91d7ef67b25a3fba117333ea42",
+  "LEGO Batman 2 - DC Super Heroes.ogg": "2f93deae58536a2f671e65967063282d587f0f5a2a469993fe35b7b82856baf7",
+  "Oneshot.ogg": "90cc8dba5994b398bc087588f7cfa2181f1a23a3f8935741f372928c9547d08d",
+  "Pier Solar and the Great Architects.ogg": "abb9dbc154180a8b47b0b701edb8bc20da95c8d4ca86747e79ed772d0f2a9de3",
+  "Puddle.ogg": "ea1880d6fd07afa96d014ee754fd01f71b66b5605ac29f000109fc61d1281fb4",
+  "RetroArch.ogg": "2c3b29a2b8d9c96d810675617d247538776009b03af9d27bea0b0af7c409f44e",
+  "Shuttle Rush.ogg": "c5efaffe0e2aabe823e4a4b0525483d612847452e039c2a926524714aec59c42",
+  "Sonic CD.ogg": "4ced9e532183beba7bbd49fbc3849bda1e5f7cda867b84b0f5c335a706388ec5",
+  "Sonic The Hedgehog 4_ Episode I.ogg": "0288335207accb7490961125c4b53459e24d1fda50aa75ab494e041dddb551e7",
+  "Sonic the Hedgehog 4_ Episode II.ogg": "535eac8a7da62c326ad95aec7d6562c3dc658a3b86499252ba37e88e2d84b646",
+  "The Cave.ogg": "81c5153255e13c4c9c84ef4795b82d78650fa45795f8242e4add15153957aa12",
+  "Vector.ogg": "cab90ae804c4395a2b48617d1d0e4ea6f4271f32bff63022909ec63942411d5a"
  }
 }

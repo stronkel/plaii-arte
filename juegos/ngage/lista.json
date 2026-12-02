@@ -47,5 +47,11 @@
   "Tom Clancy's Splinter Cell (World).png": "6ce9f8355ffc0ac80e8160244cdf3fd493fac4266e689df52866672075de3420",
   "Tomb Raider (World).png": "900ebf522c07ed64b2e53df614c528340db5b89af6e646b043f128df1e30076d",
   "Tony Hawk's Pro Skater (World).png": "db56ab5308e14494629ebf12c82f9faa9e85c8bd8d4b88079d88e4a1a278a154"
+ },
+ "sonidos": {
+  "Red Faction.ogg": "3da8c49d91a35155b2656fdc0ace608cb1796548c9b79ac5175d157edea54bd5",
+  "Sonic Advance.ogg": "5aa4d8f418884ae069977af9d31d70d47d8061fdec433c8a123a732dfec1a19e",
+  "The Sims - Bustin' Out.ogg": "e5335c606453f94cf087f4db509a07c3006d82d79e540195bb5b241bfb3f7629",
+  "Tony Hawk's Pro Skater.ogg": "eecd65eea7ffe837df8b7cd9874b8c8a4fba465684fb033e800044cd1ec3b2ca"
  }
 }

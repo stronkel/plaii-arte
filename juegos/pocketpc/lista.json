@@ -53,5 +53,15 @@
   "SimCity 2000 (World).png": "e4ad1d65d1819f8053193a7b29cbbca804abe35f3b7e65aae98dd8a9bc9ea14f",
   "Tomb Raider (World).png": "900ebf522c07ed64b2e53df614c528340db5b89af6e646b043f128df1e30076d",
   "Tony Hawk's Pro Skater 2 (World).png": "2c33d83b3d2e320a5b2d87552d137327dbf117ca7f060cb40911ec49cd7bb9d7"
+ },
+ "sonidos": {
+  "Battleship.ogg": "9b31cb5fe89f59f306ca3136747b8c7e490c55861cf613cedea6538d59388594",
+  "Centipede.ogg": "39d90e64fcdeb565d215913e94861236c02578acb377a08af024654722af5be4",
+  "Monopoly.ogg": "b92bc8c170afbcb6108bc08014bdb4091e27b30c7e3ff145256d80cff8c60939",
+  "Pac-Man.ogg": "a9c64cd77074ddc66ff6f9d2e27313147ca7f093f074d1f938acc1d4e48b6939",
+  "Puyo Pop Fever.ogg": "e61446247cb8060c5f5ea1a6cf3fb94603803194eeab1f82170adde9425214a2",
+  "Rayman.ogg": "be53909f8bd130f214de9b01520a4d03b2d315cbf5becab07c3228414d02b0d4",
+  "Robotron 2084.ogg": "6806123a1113d360c4cebdaf717ff63b62948179b3f42601d7b7c7f5ce5924d5",
+  "Tony Hawk's Pro Skater 2.ogg": "47a67b635ad34a022b1f9f3d0661e0c7cd2482babf730815db890912372a74c4"
  }
 }

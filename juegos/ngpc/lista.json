@@ -30,5 +30,12 @@
   "Pac-Man (Japan).png": "8a38ef198b913ae09bafc6746dbcd4940611550dbd4e7a598a7f0a554a4c0fb0",
   "Pac-Man (World).png": "0d94420b53686c4fc95f4ec880ad2d490fe37325df2d11538505f6c42dc0b4a8",
   "Sonic The Hedgehog - Pocket Adventure (World).png": "4ee853c5d81ac806025a8d3d331277ff574f7f1ccca0b6899d4cb143cf1ee53e"
+ },
+ "sonidos": {
+  "Cotton_ Fantastic Night Dreams.ogg": "3233703c272aa1360369709772c713fb42e32b40a3ea8ec10ffba7a7c7ffd94a",
+  "Mega Man_ Battle _ Fighters.ogg": "1bf824c308b1f51fbdfb87286314935f39106adfeb67f31ae00d6f919d2da439",
+  "Neo Turf Masters.ogg": "8ce0feccd569ebfda6c2ced6d41f5c0605e0a3f7f9673c04913efd194412b56e",
+  "Pac-Man.ogg": "a9c64cd77074ddc66ff6f9d2e27313147ca7f093f074d1f938acc1d4e48b6939",
+  "Sonic The Hedgehog - Pocket Adventure.ogg": "a8bafee1d0a423715a202940e8c719cf5b8a6c35dd3d72e19f054b04ab52b578"
  }
 }

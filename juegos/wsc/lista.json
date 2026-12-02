@@ -40,5 +40,12 @@
   "Tetris (2002) (Japan).png": "1dcc39a31bdcb85ff03dc041c8f119da80f4057424dedb0d7bbbcf4d41edcd80",
   "Wonder Classic (Japan).png": "44fdddfda6db8fe72bc827781bef61c8e802ce19846cae32af8f0c5cde7acfbb",
   "XI Little (Japan).png": "64add4d8599a6b045881aef56c7e7c27c8686861c0984a075d77de1c188a1772"
+ },
+ "sonidos": {
+  "Dragon Ball.ogg": "1c770a3ef2daf40fce72d1fd6bb498ff308e0ccd7ba6f556519a96173b1f25c1",
+  "Final Fantasy II.ogg": "e87d0710a6c74b6c6736c4e1b54d495b86095647ad0c529fa865403b8d19f84f",
+  "Final Fantasy IV.ogg": "1897b7d8c232de37637759a12198f44e9cac196027e46f32ff231863df508ea2",
+  "Final Fantasy.ogg": "54e981af3df5c25d7ee13ddf751a5fd2922a47b46657624491f3f7d98de2b700",
+  "Mega Man Battle Network WS.ogg": "aabbd6646ce10310ddcc4ea54a51f65ed2f2bae7dc9ad90a4dd2f7e2dd9c5112"
  }
 }

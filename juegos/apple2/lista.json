@@ -28,5 +28,10 @@
   "Tapper (World).png": "4a2fbcf0300ba44932aead1e60761506100653caf50a4507adc91a0f706dcdfe",
   "Tetris (1988 Spectrum HoloByte) (World).png": "11a5cc5c02b6d421c79a78fe07ffe46bad34dd5e27ed2304d0d2e44afe770120",
   "Zaxxon (World).png": "dfae35eb7f2337b2ace0d320c993dc3f6dcf7463c09f8cd0ddb0f0c4ecd83ef2"
+ },
+ "sonidos": {
+  "Dig Dug.ogg": "c33a677173b7e93b1b53aa6ad3f45908bc419d9f37e834f06f3bcd061b77ec61",
+  "Jeopardy!.ogg": "35d7f5df5e497631a844a9ab3578a8fa89bd96b3164814e5ea9902f00c5c2724",
+  "Pac-Man.ogg": "a9c64cd77074ddc66ff6f9d2e27313147ca7f093f074d1f938acc1d4e48b6939"
  }
 }

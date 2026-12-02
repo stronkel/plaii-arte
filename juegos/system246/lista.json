@@ -17,5 +17,9 @@
  "logos": {
   "Soulcalibur II (World).png": "d3d3c6df0f9757f6230a135c8cf24ec334e97734876cf24635f6f56914260988",
   "Tekken 5 (World).png": "f9f553167fe7284b35d4980d4bc241bf63acaee8b6592780d0764e37b71eb17f"
+ },
+ "sonidos": {
+  "Soulcalibur II.ogg": "4f1ebb1371773539b94736e8faa58828f25d87d2ef08338c4fff34a4a28b2176",
+  "Tekken 5.ogg": "d7d77bef0a605b183efdc197f8dc2953d13fa544fcc393fbee72770be8ba574e"
  }
 }

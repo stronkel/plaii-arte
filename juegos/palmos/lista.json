@@ -88,5 +88,25 @@
   "Tapper (World).png": "4a2fbcf0300ba44932aead1e60761506100653caf50a4507adc91a0f706dcdfe",
   "The Sims 2 (World).png": "6e4812399c2f54eecea1ac8bc24472be142f3cef9d89d5b89867a14e2dfde9bb",
   "Tony Hawk's Pro Skater 4 (World).png": "d5e360b978d88fd1c4562e38f908c7d35fe9fa01aa6c9864db2a841dfc9077fe"
+ },
+ "sonidos": {
+  "Battleship.ogg": "9b31cb5fe89f59f306ca3136747b8c7e490c55861cf613cedea6538d59388594",
+  "Bejeweled 2.ogg": "e44b77084229f16addb864c7ee9f75b6aa646ced713057233ee450b7a2c1e469",
+  "Centipede.ogg": "39d90e64fcdeb565d215913e94861236c02578acb377a08af024654722af5be4",
+  "Dr. Robotnik's Mean Bean Machine.ogg": "b86133ae2ecaa648dcea03892458db7c70864a0909508fd02951420556d66f10",
+  "Lemmings.ogg": "c0823bea90a41ab1fee554560f36ff598d699ecb43e537e5d6da17150894aa91",
+  "Luxor.ogg": "fea0026f41be43d2c0be3bd9b98af27a09889203b7a760c8a6525039a02c0e6b",
+  "Monopoly.ogg": "b92bc8c170afbcb6108bc08014bdb4091e27b30c7e3ff145256d80cff8c60939",
+  "Ms. Pac-Man.ogg": "219e9108760690a05d4e3cdee1013bde797419fa411d1b2a598213495d81dbd4",
+  "Pac-Man.ogg": "a9c64cd77074ddc66ff6f9d2e27313147ca7f093f074d1f938acc1d4e48b6939",
+  "Puyo Pop Fever.ogg": "e61446247cb8060c5f5ea1a6cf3fb94603803194eeab1f82170adde9425214a2",
+  "Rayman.ogg": "be53909f8bd130f214de9b01520a4d03b2d315cbf5becab07c3228414d02b0d4",
+  "SimCity.ogg": "785dc50bdd2d1aaf3d322180bed30e5853e0c28dc00885ff3c906a9019c831ab",
+  "Sonic The Hedgehog.ogg": "b49f34606572d8e91ed5f4dc739c8a3c51f55333f3919f77fa0d1a5db1939e7c",
+  "Space Invaders.ogg": "ba00d48d70064ec5e2a5fa619f2267768665371af885948cb10ae6ea6e976b83",
+  "Spy Hunter.ogg": "8a9ebb97a935b074e90343d9a66e098bd22d27a14f56d46fdf59429fe5880e01",
+  "Super Pac-Man.ogg": "2d01ce48e77314bd26d40645cc778dfb1711c362ed65ba1a162ec066d3b879f5",
+  "The Sims 2.ogg": "a956c440dc2730a36d04a362cd06588ccfac7181365652bb200d3e4305d59507",
+  "Tony Hawk's Pro Skater 4.ogg": "c7f66b1e7db5cbeb8cc389f14d5bedd220b0eb45901b60884beaacd7eb460999"
  }
 }

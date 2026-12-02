@@ -48,5 +48,15 @@
   "Paperboy (World).png": "8002306cf4316a5a760a23a2c8f3c622539ee20dc5d78a5aadc27e15cf6bec2d",
   "QIX (World).png": "a0e5e1bab7d3087fe9fe1103d6702d250bbce9efa5a22dc0178d6df88a613f03",
   "Rampart (World).png": "36a83464c1ad4619173b549520237a3a18c37239900635188459ffa5cafa2ffb"
+ },
+ "sonidos": {
+  "Alien vs Predator.ogg": "3df54c61490ab9e599c9db2f286c809c137c2a4046eb78ea7bad062999d84cc0",
+  "Double Dragon.ogg": "393b671ddccd89ea15b99e1adcebef508ae70f7cb05f42bf7d40dc844b3d892f",
+  "Lemmings.ogg": "c0823bea90a41ab1fee554560f36ff598d699ecb43e537e5d6da17150894aa91",
+  "Ms. Pac-Man.ogg": "219e9108760690a05d4e3cdee1013bde797419fa411d1b2a598213495d81dbd4",
+  "Ninja Gaiden III - The Ancient Ship of Doom.ogg": "cc96df988df03716514b5a66f96489062dba1cdf0871ab059e2c67af33bd7928",
+  "Pac-Land.ogg": "e217e49635130c3db119718a879a4a9cb5797f9fbbab77d0617807edba2e2442",
+  "Robotron 2084.ogg": "6806123a1113d360c4cebdaf717ff63b62948179b3f42601d7b7c7f5ce5924d5",
+  "Vindicators.ogg": "fd2d38dc8af366fae2409a738bee1b8934e0882d20e2632c9910a065759baf61"
  }
 }

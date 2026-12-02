@@ -57,5 +57,10 @@
   "Virtual League Baseball (Japan).png": "c87df6fbf17bd2f649753e15c291c4bb1080964ca92636acb64f17cb9e6a9d4b",
   "Virtual League Baseball (World).png": "ba35ded87a47296ab5c88920b11bde3c571a8cb1dab4c4447b604f313e910ea0",
   "Waterworld (World).png": "2951a320387fee60bf6ab94076cb9322b48b651111ed0440e553c1d819578c51"
+ },
+ "sonidos": {
+  "Jack Bros.ogg": "b83f6d863e8cff9524c504ec7120be89eb1cd51c3fca664713573a519b843911",
+  "Mario Clash.ogg": "01d6daee2f7a92746176c1baffd65e23c9dc5b1c5baf5eddea0c468d484094f1",
+  "Virtual Boy Wario Land.ogg": "5c120d967005320f028cbfb95af97a3e37d32f82486b0044af907e869790d503"
  }
 }

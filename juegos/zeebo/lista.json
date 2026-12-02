@@ -48,5 +48,13 @@
   "Tekken 2 (World).png": "f74c093959b5f0b578d29158b5c3da67593bb209c45dbe934443bfce86a8a639",
   "Turma da Monica em Vamos Brincar Vol. 1 (World).png": "f08a12ce7038d29674544f1fa87c9ddc6d4a75e77f9bf1a250012f4d9a10ef52",
   "Zeebo Extreme Rolima (Brazil).png": "ae52b772815e53574f5a84c13a15b475e559d29999ac752df69713cc835c4aea"
+ },
+ "sonidos": {
+  "Bejeweled Twist.ogg": "19f018046238817104eecd6c0b55fdf616ecbf0e56c9fb0406215321d222ea0c",
+  "Double Dragon.ogg": "393b671ddccd89ea15b99e1adcebef508ae70f7cb05f42bf7d40dc844b3d892f",
+  "Pac-Mania.ogg": "fa6c264c86e81612706f5371c896ed074593b9a44504f1ad44b351e2fad1e0e5",
+  "Peggle.ogg": "f194e90c50ccf0a1554a3737ad5be5af2271ce0a09964d7d3012bded57e252d1",
+  "Resident Evil 4.ogg": "7bd687b4a4c293e61864f82946799f1f67ac89b122f7d977c9dd449d7d6f2ffd",
+  "Tekken 2.ogg": "3f9f4cff9dc8f9f104c51f1443429577daf53e7a6a6490186d3ccc6ab17e78f1"
  }
 }

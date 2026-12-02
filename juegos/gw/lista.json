@@ -45,5 +45,13 @@
   "Mario's Bombs Away (World).png": "20283e3b84e5d52a80330e0465bf09faa0ac7a1f69429908d5f3344884a7361c",
   "Pinball (World).png": "0fd90ac2cad2479780ea371343064110bd1368678b8c1a0939aa1694a20d909c",
   "Popeye (World).png": "7358f04104e02c13efd20406099554a056a2f654e4056079421f50eb2ed497ab"
+ },
+ "sonidos": {
+  "Balloon Fight.ogg": "21e5c484427e704477b7635c2e5c8daecea1d421d8d5452fe371feda97ff28fd",
+  "Donkey Kong 3.ogg": "6a28d7d6d417f420e1dd8f8e0fe707791af02707bb9191747f3217064a72acf2",
+  "Donkey Kong Jr.ogg": "ba47dcd6f5adfb52e27b8a65affe57536deff18856a638a327a671985c8f5b88",
+  "Donkey Kong.ogg": "5bc844df450487f8491dc7a467a57f26d3615916d8918c968d2fface904514bd",
+  "Mario Bros.ogg": "90054bf7d7ff9614b370c2fed5cbd6673bdc938a89f0eaed774792b5d4647d9a",
+  "Popeye.ogg": "b8ef1c0d8dbd861611a35d3a56459e54b0df79928dc5cfffa7263536d44067d7"
  }
 }

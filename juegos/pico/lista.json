@@ -14,5 +14,9 @@
   "Pocahontas (World).png": "247f118b778d2c7d90c965db4dc13276d20d2f338e328520e8d2243ce7b98c13",
   "Sonic the Hedgehog's Gameworld (World).png": "1471eb350f663c85b3caa7c96d977f9b009e08c2ffc4c606f64e6ebaf17bbd27",
   "Tails and the Music Maker (World).png": "f1993eb5b5aa6490c773992bdcdc1454d6af74b49d089108c99ec72e8b578e1e"
+ },
+ "sonidos": {
+  "Sonic the Hedgehog's Gameworld.ogg": "0aa8d4b83c18feb74b8a95be62736901e0c795122580db7f501e73cd48b0b0c5",
+  "Tails and the Music Maker.ogg": "0adf02fae0e09e4db175489a2bb96583ce3763d6c09558bedda8f1d79574051b"
  }
 }

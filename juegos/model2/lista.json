@@ -14,5 +14,9 @@
  "logos": {
   "Daytona USA (World).png": "880a14eeaea4926e33fb07f8ccd5f5ae951fa4b23e4525718bd9378a4f0057cb",
   "Sonic The Fighters (World).png": "5df843888785b318ef631fd8a22a4fb8d578b3467a2d759fb4fb90660ffd10c6"
+ },
+ "sonidos": {
+  "Daytona USA.ogg": "91fc15766f8cf79462b2c209481110ee60e4727f867c905917c32d0a4a4d627a",
+  "Sonic The Fighters.ogg": "8c0bbf51543c45b19896c5978475cf3a71129b09b81695a69751769d63536cf1"
  }
 }

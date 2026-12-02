@@ -26,5 +26,10 @@
   "Q_bert (World).png": "f3c271ed71f29ccb6ab6a9587a6af3e497cc66d0a1cec6af00e9342fa54e20d4",
   "Volleyball (Japan).png": "d83469367195fa348ed8893c9da6b9c717170051f3dd0d32e52106f7c0ab2513",
   "Volleyball (World).png": "4e744ea7bec8dfc3da9d6053f515c0b207c517b145f6f78fcb1e17e1a7cdf6bc"
+ },
+ "sonidos": {
+  "Frogger.ogg": "f6b4b7117271718ea06f2d71865ffc45fb0ceb6e4a89f5f23507b7cd428ffa2b",
+  "Golf.ogg": "c032bba806eaf5e2875ea775d6782a1c1df73f55608fd94e1be1f301b92ce661",
+  "Popeye.ogg": "b8ef1c0d8dbd861611a35d3a56459e54b0df79928dc5cfffa7263536d44067d7"
  }
 }

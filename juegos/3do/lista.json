@@ -100,5 +100,14 @@
   "Super Street Fighter II Turbo (World).png": "0d96c2693053d59151c0f071197293fc5f3252ece0bc51e988b831df2848571a",
   "Way of the Warrior (World).png": "4cb0182e6a25b55d7c02a9f31bfc6e1eb732ee3ddcff2393aec9dfdad3b18a32",
   "Wolfenstein 3D (World).png": "037995aa551aa361cc0554f4002b8ac0785b52bd0bef9662f3d49539e2b37b06"
+ },
+ "sonidos": {
+  "Cannon Fodder.ogg": "57dc445c1b1e912ce353b2e2420bca7c798fedb047df72cd39ff62c07eb49d91",
+  "Doom.ogg": "3f2d10b3e5cb11acfd80f3c34dcf6be2c7f726f6764ba5ca1e4c8b117f5faaf5",
+  "Gex.ogg": "00ad1e11b6c9865f63c9d5ea65d49c2505a432d824927c7eef7208e3611748de",
+  "Lemmings.ogg": "c0823bea90a41ab1fee554560f36ff598d699ecb43e537e5d6da17150894aa91",
+  "Policenauts.ogg": "1a1d59787729ffdf641ac91849f738ea51fb6235f819f6ea04147a0e005ec00b",
+  "Puzzle Bobble - Bust-A-Move.ogg": "0872ddd126c2106cfc99998b0e6da97f0e9db3dafdc5ac418dd8f6a0b4575672",
+  "Super Street Fighter II Turbo.ogg": "4325f12975e4181f5407ad35eeb99c93e73a0585c7fca3f6a6792b384ee89079"
  }
 }

@@ -35,5 +35,10 @@
   "Paperboy (World).png": "8002306cf4316a5a760a23a2c8f3c622539ee20dc5d78a5aadc27e15cf6bec2d",
   "Shinobi (World).png": "3213fb5150b7ca241b57a9cac58a59354de6e0c8f0f3cf387a9b5625f1052ad2",
   "Tetris (1988 Spectrum HoloByte) (World).png": "11a5cc5c02b6d421c79a78fe07ffe46bad34dd5e27ed2304d0d2e44afe770120"
+ },
+ "sonidos": {
+  "Double Dragon.ogg": "393b671ddccd89ea15b99e1adcebef508ae70f7cb05f42bf7d40dc844b3d892f",
+  "Pac-Mania.ogg": "fa6c264c86e81612706f5371c896ed074593b9a44504f1ad44b351e2fad1e0e5",
+  "Vindicators.ogg": "fd2d38dc8af366fae2409a738bee1b8934e0882d20e2632c9910a065759baf61"
  }
 }

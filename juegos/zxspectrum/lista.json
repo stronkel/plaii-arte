@@ -24,5 +24,10 @@
   "SimCity (World).png": "31654eb33e5137efcc907973bcc64693ceebc4d1a73b74e5b140b94f7dc80d53",
   "Snoopy - The Cool Computer Game (World).png": "c7895b34b80155c0f9e93dbfc360ca9b8db0e432231964a88c1dade57d817d0d",
   "Welltris (World).png": "187a35d6cb20c4c9e768c8e2604ad3928ccb8f5dc14b12b0cdfb6eac917c8988"
+ },
+ "sonidos": {
+  "Gauntlet.ogg": "fba0f30ffe4045403c630a5f9970c10c25ee21998e4bce22e9d8bf88919f552f",
+  "Pac-Land.ogg": "e217e49635130c3db119718a879a4a9cb5797f9fbbab77d0617807edba2e2442",
+  "SimCity.ogg": "785dc50bdd2d1aaf3d322180bed30e5853e0c28dc00885ff3c906a9019c831ab"
  }
 }

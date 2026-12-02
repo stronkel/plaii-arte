@@ -21,5 +21,10 @@
   "Pocket Fighter (World).png": "73181b55b93063e1df37701c765c7b4862df0fcc194120793f6b9e764f991194",
   "Space Invaders (World).png": "faa1911ebdf9595c508861411e85db5cb04c91aaea0def08cef503961914872a",
   "Tetris (Arduboy) (World).png": "e1357850af5829a24005889c6c644fcdad7ec59592410c169e37c2f6317f438f"
+ },
+ "sonidos": {
+  "Donkey Kong Jr.ogg": "ba47dcd6f5adfb52e27b8a65affe57536deff18856a638a327a671985c8f5b88",
+  "Pocket Fighter.ogg": "b137bf70aabf94e991a0061fefe6f6ec31665f73d5a9d4fadc59adda1eedbd8d",
+  "Space Invaders.ogg": "ba00d48d70064ec5e2a5fa619f2267768665371af885948cb10ae6ea6e976b83"
  }
 }

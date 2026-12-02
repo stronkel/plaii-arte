@@ -18,5 +18,10 @@
   "Pac-Man (Japan).png": "8a38ef198b913ae09bafc6746dbcd4940611550dbd4e7a598a7f0a554a4c0fb0",
   "Pac-Man (World).png": "0d94420b53686c4fc95f4ec880ad2d490fe37325df2d11538505f6c42dc0b4a8",
   "Space Invaders (World).png": "faa1911ebdf9595c508861411e85db5cb04c91aaea0def08cef503961914872a"
+ },
+ "sonidos": {
+  "Pac-Man.ogg": "a9c64cd77074ddc66ff6f9d2e27313147ca7f093f074d1f938acc1d4e48b6939",
+  "Soccer.ogg": "62dec4ebfcf73779de208e99c2e9e86a280343c57d8e38bcea533c014e3a5249",
+  "Space Invaders.ogg": "ba00d48d70064ec5e2a5fa619f2267768665371af885948cb10ae6ea6e976b83"
  }
 }
