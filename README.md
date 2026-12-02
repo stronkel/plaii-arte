@@ -14,7 +14,8 @@ juegos/<consola>/cajas/<Juego>.png    carátula (caja)
 juegos/<consola>/iconos/<Juego>.png   icono cuadrado del juego (sirve también de foto de perfil)
 juegos/<consola>/logos/<Juego>.png    logo del juego, fondo transparente
 juegos/<consola>/banners/<Juego>.jpg  fondo ancho del juego (16:9)
-juegos/todas/cajas|iconos|logos|banners/   lo mismo sin separar por consola (se busca por nombre)
+juegos/<consola>/sonidos/<Juego>.ogg  clip de audio del juego (hasta 15 s, Ogg Vorbis)
+juegos/todas/cajas|iconos|logos|banners|sonidos/   lo mismo sin separar por consola (se busca por nombre)
 
 colecciones/colecciones.json         sagas: qué juegos van juntos (de las colecciones de iiDB)
 colecciones/<slug>.png               portada de la carpeta de cada saga

@@ -19,7 +19,9 @@ RAIZ = Path(__file__).resolve().parent.parent
 CONSOLA = {"sistemas": ("png", "jpg"), "marcos": ("png",), "heroes": ("png", "jpg"), "logos": ("svg",)}
 # Arte de juego: juegos/<consola>/<carpeta>/<Nombre>.png|jpg
 # (juegos/todas/<carpeta>/: sin separar por consola; Plaii lo busca por nombre si la consola no lo tiene)
-JUEGO = ("cajas", "iconos", "logos", "banners")
+JUEGO = ("cajas", "iconos", "logos", "banners", "sonidos")
+# Extensiones admitidas por carpeta de juego (sonidos: clips de audio en Ogg Vorbis)
+EXT_JUEGO = {"sonidos": (".ogg",)}
 ID = re.compile(r"^[a-z0-9_-]+$")
 # Identificadores que Plaii conoce hoy (los demás se aceptan, pero se avisa).
 CONOCIDOS = {
@@ -115,8 +117,9 @@ def main() -> int:
                 for f in sorted(carpeta.iterdir()):
                     if f.name.startswith(".") or f.is_dir():
                         continue
-                    if f.suffix.lower() not in (".png", ".jpg") or f.suffix not in (".png", ".jpg"):
-                        errores.append(f"juegos/{sis.name}/{c}/{f.name}: solo .png o .jpg (en minúsculas)")
+                    exts = EXT_JUEGO.get(c, (".png", ".jpg"))
+                    if f.suffix not in exts:
+                        errores.append(f"juegos/{sis.name}/{c}/{f.name}: solo {' o '.join(exts)} (en minúsculas)")
                         continue
                     if "\\" in f.name or ".." in f.name:
                         errores.append(f"juegos/{sis.name}/{c}/{f.name}: nombre no válido")
