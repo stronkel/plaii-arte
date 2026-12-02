@@ -1,0 +1,21 @@
+{
+ "banners": {
+  "Metal Slug 6.jpg": "c4e2dd4a8a9c489c7e0501ae1f2dd1b7b30ae33802bfd5e033fec4dec8655ec2",
+  "The Rumble Fish 2.jpg": "5a8b88621ba8b9d068941ab8770c27bb43258746a11bfbdf7e1bde8013d0758f",
+  "The Rumble Fish.jpg": "817a52deec4b548c0ff3499d8c3864bb17f9c8d92d8404be3bd962ec3743d926"
+ },
+ "cajas": {
+  "Metal Slug 6 (World).jpg": "5fd8ce1766ceea38ffec410c6dc46a25e736c9d1c3ee0d9fdc54091b2dfcbc3f",
+  "The Rumble Fish (Japan).jpg": "607b8df56d0bc8186c8464b125cab1785af044519bf69cf3145bcbd28e2eb10c",
+  "The Rumble Fish 2 (World).jpg": "85b25d9d08e2be36b03a0658bca70f6f5c34986632e1e9ad886b1b2e5420b467"
+ },
+ "iconos": {
+  "The Rumble Fish (World).jpg": "c0e80a37fefaa11bcd18239ca002fe75c15f4e8d93478fe7ef8a002bc47c95ba",
+  "The Rumble Fish 2 (World).png": "affc571eda96d09cd0be6fcc2b9b3e9451e7a05d184be9ddabc78e090253937a"
+ },
+ "logos": {
+  "Metal Slug 6 (World).png": "8208021a08444320a93fe9a412ffadce87fd687b3c4247a607f143105674a387",
+  "The Rumble Fish (Japan).png": "67a34f6d425377919cad9c5470d2eda26d73475a9033c3980c26c3329295b2e3",
+  "The Rumble Fish 2 (World).png": "cd86262ba105433994acd337dfdb09198c1389b92344dfe61c8930110bc097fd"
+ }
+}

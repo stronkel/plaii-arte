@@ -1,0 +1,23 @@
+{
+ "banners": {
+  "Quake II.jpg": "0a8b3a6d46e3e1438e15845b89d027eb5c718f32eee60674c63578053a12d27f",
+  "Quake.jpg": "793a3023d2210e2db714b383ce64da5a3dd40bfce1edda3fea14dbba66d7e5aa"
+ },
+ "cajas": {
+  "Blade (World).jpg": "29ec084dc4b51f0ba7f081aa9eec5e3b5bf45d977bcf0c23adc2b825ce108fa2",
+  "Myst.jpg": "0d5ceee35512371dedd44da9b76934fdc9e3821943d8dd62c52bca46b9b074ba",
+  "Quake II (World).jpg": "1169b535ba11b75f71345a475677d71e4e40dda865f80cbf992aadfa012b969e",
+  "Quake.jpg": "ca97201ea0d1e4647f712f3fcee31e12962b5d954ad7b36181686ec3840cf912",
+  "Theme Park (World).jpg": "77fe07a36a527e4244d2d5c2c7d407050efcd305c2a3744d167968d4a7348419"
+ },
+ "iconos": {
+  "Blade (World).jpg": "3a93d44fa0bbe1ed28017516171e484bde3b63c33b45a24e186bec47c717d7aa",
+  "Quake II (World).jpg": "7f037398660fd6993213b8c625badcb368ad2749c5dd312ea8df89f90e1d2bc0",
+  "Quake.jpg": "af4279d46f1179808cfd8f218ffcfef6b0e7c89adbee533732c944b356517c53"
+ },
+ "logos": {
+  "Blade (World).png": "24bcae29d892f0f987af014f527339987c0e37ce39aca152833a248d4a52f5bf",
+  "Quake (World).png": "afb5c94802b7c2839e9329be77869aad61f8c6ca3a4f28e796f7dd16fccc7b0f",
+  "Quake II (World).png": "d68a775755b5c4e7bf04495465045d300ec76be7f22c437ad0bf2db8158649b4"
+ }
+}

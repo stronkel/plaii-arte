@@ -1,0 +1,39 @@
+{
+ "banners": {
+  "Double Dragon.jpg": "c4a9034c41a7233ff6d38acb7208023afb1026751170492ae9312839a97358a5",
+  "Pac-Mania.jpg": "687b5e9183ecd14e3b13518f5f19ccdcab60a0c1015737c90825d0f0cda14feb",
+  "Test Drive.jpg": "0f3d94561d538db413a4c7d7467143579e2f21256b883551d1fd53c97310aefe"
+ },
+ "cajas": {
+  "Bomb Jack (World).jpg": "d2e3f1a022b350628541c91a265d4d61ef8cfcd7ac4b676218ab3ae833ba4d6a",
+  "Double Dragon (World).jpg": "a4272b7df1c171c43d5d6fcccc94bf3822b69838bf4d81b8b228051b6be8d138",
+  "Ghouls 'n Ghosts (World).jpg": "b0e80d2faf1fb82c8627c125d513cfff198b917923c6178439571fef69fca79f",
+  "Marble Madness (World).jpg": "dd54590bcd195bb4fc91a6ec238d9758c7da042bf86f63170883af73c3832e7d",
+  "Pac-Mania (World).jpg": "9ed9b2d55311d572928af2b5692a92b03e77ac3d06239fd069635e4372ae5f1f",
+  "Paperboy (World).jpg": "e8330acd749ad9e2558d1be7a31388a6ca454ba42411b257ebb1a3a71f3cc442",
+  "Shinobi (World).jpg": "b453e343862446ed15820c304695d0fc9d38fb9d6f11b3b4280364f7bae0110e",
+  "Space Harrier (World).jpg": "4f5bfdff6f60d95488b4a34e0621207960e68173eaa1f0d7a79aa43cf68931ef",
+  "Test Drive (World).jpg": "68b926f4d52192a026d4fbac4c6d5b41b410e77aff87c14974b4e626752132ff",
+  "Tetris (1988 Mirrorsoft) (World).jpg": "1044d6f5d8b51cb124c7e8a983fe0e272334706489e8e849c151d629eae1b7c0",
+  "Tetris (1988 Spectrum HoloByte) (World).jpg": "291ab15c4dda6f4157d869aa98cd6513a6649476e0160ea812a5739467aa43dd"
+ },
+ "iconos": {
+  "Double Dragon (World).jpg": "dc112007a4dd917114a5b7be1d9336c079fda48ac5e54f92192e71d0041b4334",
+  "Klax (World).jpg": "6eabb90789496a7f38ca9256dd363af8a65a93a3a8f724e6e343a88c11983e17",
+  "Marble Madness (World).jpg": "5d99794a83b98329d6067ecea4d36759342aba4b7eb155cca9e2c37db20ad6c3",
+  "Metro-Cross (World).jpg": "10104f40ea1340faec26ebaad40cd51f42b32624505def3868bac65287b76579",
+  "Paperboy (World).png": "0961b1af78857c8439ef8bfb3d2097d636b146149e4015dbb2516e9d50f170c2",
+  "Shinobi (World).png": "b262d32f7eba555bec71ad240ec8cd6f272e4a096cea4a8b4664fdfa34267232",
+  "Test Drive (World).png": "32e0a97d2f907c41567bd7ed3a3e34e28069ef69fc5b3c86623effd8df3523c1"
+ },
+ "logos": {
+  "Double Dragon (World).png": "3c3810fb33f4926d508a0d4542e8d955ee754ae66002540b14d3e075c7b42e97",
+  "Ghosts'n Goblins (World).png": "03c834a5a7aa8c8a7d3877fb231b163b825a4d09982be4a1e931207707cf9df7",
+  "Ghouls 'n Ghosts (World).png": "03c834a5a7aa8c8a7d3877fb231b163b825a4d09982be4a1e931207707cf9df7",
+  "Marble Madness (World).png": "48d34d24f781d0269ba2ed465422c18dbf91f6de5abf535d20a4c45db5aa4435",
+  "Pac-Mania (World).png": "554f4796f03a1e2199384aef0c172e8959139a73725b5b777f50ca95945cd6c2",
+  "Paperboy (World).png": "8002306cf4316a5a760a23a2c8f3c622539ee20dc5d78a5aadc27e15cf6bec2d",
+  "Shinobi (World).png": "3213fb5150b7ca241b57a9cac58a59354de6e0c8f0f3cf387a9b5625f1052ad2",
+  "Tetris (1988 Spectrum HoloByte) (World).png": "11a5cc5c02b6d421c79a78fe07ffe46bad34dd5e27ed2304d0d2e44afe770120"
+ }
+}

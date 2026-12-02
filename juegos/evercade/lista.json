@@ -1,0 +1,18 @@
+{
+ "banners": {
+  "Banjo-Kazooie.jpg": "d335a42830d1f94d6887b1a293214d30956d795a617cce4381c136cf8e88e089",
+  "Banjo-Tooie.jpg": "397da3d2500a2e054f4193fee36ea38fc2f44a1a6dba54bcf5123acdeb6a2337"
+ },
+ "cajas": {
+  "Banjo-Kazooie (World).jpg": "46eb72b776fea589a2ef58bbd08fa2ae04ee4c82b029bd29872efbb85d47568c",
+  "Banjo-Tooie.jpg": "536015aaccb2a3e55cf104c862ea4bb6b326cfbf4a259309778afb95f10606c1"
+ },
+ "iconos": {
+  "Banjo-Kazooie.jpg": "e38b94abcc1827881c6c61141a9e722ec9c3f83b246c834828d1a70453999728",
+  "Banjo-Tooie.jpg": "f23b36632ace457d09d6899d432d566309c9c037b9267d31b2a8e83b77c564b8"
+ },
+ "logos": {
+  "Banjo-Kazooie (World).png": "aa0426966d7410903b05521307c5d5d9fddfccea2830e244bbca9ec3db2a2f90",
+  "Banjo-Tooie (World).png": "cec02a2c21de293797108b0ebf02d81b31ccd6bc4a5b70bc695d9b9ddba84adc"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "banners": {
+  "FIFA Football 2005.jpg": "8f71d883d8affff7b5e7d3e7d51548bbcefe73e12b6a88f889d67e3e80eb35ce",
+  "SSX 3.jpg": "fac92a9e37105893c3eb9ac352ffbc79bdfc2b7dc6a887057d64fabbbc3ca017"
+ },
+ "cajas": {
+  "SSX 3 (World).jpg": "4b80ea9aaaca3080be2a4f814c7e846cadb8c2239e06b6a1e822519bf73b9779",
+  "Sticky Balls (World).jpg": "f4386f9d5417d620b51296af7da605613dec8367bd387e2ee79d37388036ad62"
+ },
+ "iconos": {
+  "SSX 3 (World).jpg": "a7cb17cacdc9d131238787f9b16a2c4fb3ba0c3b78f1018a52cffb289fc98666"
+ },
+ "logos": {
+  "SSX 3 (World).png": "b8dd6101eda3a859cb44731a4c5a026160cede0edf9995fd6b56a631b6b31045"
+ }
+}

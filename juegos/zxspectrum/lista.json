@@ -1,0 +1,28 @@
+{
+ "banners": {
+  "SimCity.jpg": "e394fe1956ef46b032a7bdc34a9f14f709b9db47d300fea02b90e38145b9c573",
+  "Snoopy - The Cool Computer Game.jpg": "1f9235bf0e5a570c73441d67cf1d57954a80319d3d867eb5fd607fabf9229d31"
+ },
+ "cajas": {
+  "Gauntlet II (World).jpg": "f52613b721915900a8c929fd947ede5c31d541a2223bf9d5da34a86b5d9f9e83",
+  "Ghouls 'n Ghosts (World).jpg": "b0e80d2faf1fb82c8627c125d513cfff198b917923c6178439571fef69fca79f",
+  "Pac-Land (World).jpg": "b10ffcfd87b8fa40ea1ba8951fb08f51af90a8471ed4d76dbef346f6a6f67d64",
+  "SimCity (World).jpg": "17f70b15e4e1fa91d4d7227ae6da9a03b2a334931c16be88ceb182d6db6a614c",
+  "Snoopy - The Cool Computer Game (World).jpg": "3c65bd866fba7b00e8e45c1cf32a6094986d575e70b0ac82b697d6bd9f7a87bd",
+  "Tetris (1988 Mirrorsoft) (World).jpg": "1044d6f5d8b51cb124c7e8a983fe0e272334706489e8e849c151d629eae1b7c0",
+  "Welltris (World).jpg": "f744a00c1dec743c9c2082c1ce5147842845463e60695461db29dc4cb4423a62"
+ },
+ "iconos": {
+  "Gauntlet (World).jpg": "48f6e2ef729457a423f7bae2feeeb180703ed961bb533d7abc1eae795ac610c4",
+  "Pac-Land (World).png": "b4bead9c4c4c4846fe8060405d1d43b3e969d750017827cf037b1f5c51a867a8"
+ },
+ "logos": {
+  "Gauntlet (World).png": "a1e844d51c59fc288c566d7a1d18f143d66ddca9f26934613fa376b638e3d80a",
+  "Gauntlet II (World).png": "bc871890d8245610585dcb453ade1ad5a55e553ff84b3d01ef11e8fc1fe292fb",
+  "Ghouls 'n Ghosts (World).png": "03c834a5a7aa8c8a7d3877fb231b163b825a4d09982be4a1e931207707cf9df7",
+  "Pac-Land (World).png": "0915838f41e0ac583411ae690ba5feea3e249130ca57c9b6bfd8235b69367413",
+  "SimCity (World).png": "31654eb33e5137efcc907973bcc64693ceebc4d1a73b74e5b140b94f7dc80d53",
+  "Snoopy - The Cool Computer Game (World).png": "c7895b34b80155c0f9e93dbfc360ca9b8db0e432231964a88c1dade57d817d0d",
+  "Welltris (World).png": "187a35d6cb20c4c9e768c8e2604ad3928ccb8f5dc14b12b0cdfb6eac917c8988"
+ }
+}

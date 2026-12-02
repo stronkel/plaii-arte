@@ -1,0 +1,51 @@
+{
+ "banners": {
+  "Red Faction.jpg": "d5753ec935c42aa98d52e55fff105e9e6ee71663ffd5215ef753c42630b288de",
+  "Sonic Advance.jpg": "a841bd30a97da7b1b49ef8426ad5588c723abd90f75642b7ebb5f031768e8ddb",
+  "The Sims - Bustin' Out.jpg": "8e06f2c80ed6943ffadfef0c5328ad2bc4b311ba23476ad4dc8976dd8401e055",
+  "Tom Clancy's Splinter Cell.jpg": "ea09aec2b758db17d25574899d45be4f518c9b9a08e5b98dc8cd1bd24ffd2621",
+  "Tomb Raider.jpg": "a1154c8bbf66e60a38007d1b8c1b1fbdb59018218cf29ee9d449e3f25f7163ad",
+  "Tony Hawk's Pro Skater.jpg": "d7fa160046c40937662b1b031093e6f551862ce51a5a8736c6aa0faee482eaf0",
+  "Worms World Party.png": "74eb54afcee36056dd7ad376105525bc43ec21e78aa9ca3054de67386b870ba1"
+ },
+ "cajas": {
+  "Asphalt_ Urban GT 2 (World).png": "8772b87b06b3cebc836ea2e70693ed894d306a72a017cc0c5d73663b101212e9",
+  "Bomberman (2004) (World).jpg": "8a405fec36e2db70600a7e111c5f4324684b8f6ad1d3adfd52f8be9584ff1705",
+  "Bounce Boing Voyage (World).png": "a88b0abcb9185ea241a7cd894a7772d6b0b846438530193052ef52e5f262491d",
+  "Crash Bandicoot Nitro Kart 3D (World).jpg": "c8a1ceb8270ac5282929ee924c52a09fbe688fc647e3c040ffaca9857a8996c4",
+  "Red Faction (World).jpg": "7bbe748b6e8d57962bf2913db5aeca2d456b4e17a799e4e44ef1a6a61379e80f",
+  "Red Faction.jpg": "9452a2c664a5ab56e56992cc8e550e7801716732d2717287e1fa9206b5d93ceb",
+  "Sonic Advance (World).jpg": "3b5e56a07bb0a72a34e9915afb676f40a429be521328829d195899eb66e60ffc",
+  "Spider-Man 2 (2004) (World).png": "b19b03215b43008c226c868cd94337dcb39b1da44cbf0ad25002a7f91a602177",
+  "The Elder Scrolls Travels_ Shadowkey (World).jpg": "18f66bbf36e8e1208d2f531b681c55c40ee9a187940e6fb6b32bf2b071451454",
+  "The Sims - Bustin' Out (World).jpg": "574a13298df473a233c50b2ace08919aa0e96e14cce2c48b2e776f85d05f6c98",
+  "Tom Clancy's Splinter Cell (World).jpg": "6a14787d008fea0b3432efc62acfe35239880bf301e3ffbcbed14dfd973a38b4",
+  "Tomb Raider (World).jpg": "1b671070e5b4f45e5e7963dd27fdcf17c402fe23e812739a1d0d1cf996be76af",
+  "Tony Hawk's Pro Skater (World).jpg": "3c0bf85c2042fa51e67e0cdfe68394a338ab19a4af8c160ac3e2eb3468c450a4",
+  "X-Men Legends (World).png": "4e02ff86907d0a81b2793d013101b20fc132688afe00263637290dbe58dd599e",
+  "X-Men Legends II_ Rise of Apocalypse (World).jpg": "860b82457b461c6fad1fdbb3e8d78b7fab2807854163cfa0321e3313eacd6b68"
+ },
+ "iconos": {
+  "Asphalt_ Urban GT 2 (World).png": "aaac1adf7231873a7a1a02a6b93c4a7468513941472450337a7d663075c5f7a2",
+  "Bounce Boing Voyage (World).png": "c036ba32fe46258c07332063f1f82d98fe859173c624ccf67aa021ca1bd9623b",
+  "Sonic Advance (World).jpg": "e4d3628f9c0c6314875c2313258419cdc01f51505f0b7820256fd998d398a163",
+  "Spider-Man 2 (2004) (World).jpg": "671e037a8dd9608f14754759534607cd1fe5bca49c22c92d88d5e6bef30feaaa",
+  "The Elder Scrolls Travels_ Shadowkey (World).jpg": "f89c35c24c78a1e2ca2daaf5788cba8db46b92fcfee05334f8cde98dc6c8d2ff",
+  "Tom Clancy's Splinter Cell (World).jpg": "1d3e12c74683b066c21f24a3d41b6e17629c149e0cddcd0558161150d7c8c114",
+  "Tomb Raider (World).png": "487a7cf4bd064af6ec23860be3d58cfa72c869e8b43bd6225865816762f9fef0",
+  "Worms World Party (World).jpg": "08808283104e02c3e9aa6c9aefece0b25d253ace812c1b2825d769bb6a98b7e0",
+  "Xanadu Next (World).jpg": "60c351d42a98efe238c6b4eb9f0f6eae7d5298066bd1b7055dbdab28b9482188"
+ },
+ "logos": {
+  "Asphalt_ Urban GT 2 (World).png": "8317eeec18092d7b44f62887552bbc6b952e08e266ba6dbc061079e2936a6b51",
+  "Puzzle Bobble VS (World).png": "012a826e159df94e4fd9bf772b993b6a4d0300027f3daa35a08c7921ca1602ad",
+  "Red Faction (World).png": "7fb727b62a22478eedef484f29264208a1c4575c42e407d290d5f064eac9ebcd",
+  "Sonic Advance (World).png": "9e8693356f5f703acd04250606eca82fc1ff2206fb3a8750d749c179f7a5c943",
+  "Spider-Man 2 (2004) (World).png": "698bb08c8178d476ec937228e4386e201dc1890775dd0cfba579305d93063649",
+  "The Elder Scrolls Travels_ Shadowkey (World).png": "27aea966de703e1772d954c50f7ebe612b679d2558435503ed810d91b519d5b7",
+  "The Sims - Bustin' Out (World).png": "0f135275b0e01d7148f03735434add8b8ff293f75a8e91d665cd489538013ca5",
+  "Tom Clancy's Splinter Cell (World).png": "6ce9f8355ffc0ac80e8160244cdf3fd493fac4266e689df52866672075de3420",
+  "Tomb Raider (World).png": "900ebf522c07ed64b2e53df614c528340db5b89af6e646b043f128df1e30076d",
+  "Tony Hawk's Pro Skater (World).png": "db56ab5308e14494629ebf12c82f9faa9e85c8bd8d4b88079d88e4a1a278a154"
+ }
+}

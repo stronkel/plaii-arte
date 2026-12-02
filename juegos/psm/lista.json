@@ -1,0 +1,15 @@
+{
+ "banners": {
+  "Cytus.jpg": "7669141fdeba36c1bb6b75db2bfe85347ac65e21566bb392ca3ee9ba28e03970",
+  "Tanks a Lot.jpg": "378754c12c3c1126059b6dfebc43996947ea53dc8959e1d453eefbba4e8bbeef"
+ },
+ "cajas": {
+  "Lemmings (2006) (World).jpg": "d639d2e01776d8e147ad97ed93680e51fcb0d1c6bf91ada0746d440208c79cc0",
+  "Tanks a Lot (World).png": "b49df88e02a9ce248ae7e04868b233cfe105558ef2177d93ba885fa3f98c0f50"
+ },
+ "logos": {
+  "Cytus (World).png": "c0a5bce85ce530e4cfb1b1afb38ab8bff856fa6107706de4e0b84f8321e2f68d",
+  "Lemmings (2006) (World).png": "cea859aec09d992429f7a3b7c2d74f0d2acdc964a0bf5e9880ce3d332946a434",
+  "Tanks a Lot (World).png": "11c02d1363ee5c03ae4139b5b92f95e3d39c0cbbef106ae0e494ea98ccce8815"
+ }
+}

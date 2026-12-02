@@ -1,0 +1,57 @@
+{
+ "banners": {
+  "Call of Duty 2.jpg": "a05ab2224ce998572b318ea5eaa576feb70319ec7bca4819cd8e7173575f48a9",
+  "Monopoly.jpg": "6048db9e7f2bb37cc2c634fb50202a14593ce27e5a8d3e51a379dd04a023f8d0",
+  "Pac-Man.jpg": "3e1e6d091fc71e8d2dee14513a3fa2f5fc9778ab9327074261c1e29a16ad62ce",
+  "Puyo Pop Fever.jpg": "5fd5dc2faa771e880e2265133e4cee8fc9b446e13e99098e7477b0db79e650e9",
+  "Rayman.jpg": "1277890c3559cefa03303afe6b7ced4e456b13aa96690dc710e087d1ab1149a9",
+  "SimCity 2000.jpg": "9585c57a20640bc75548285537bbc527c34aaf9c854db715c8c4c593fbb11e98",
+  "Tomb Raider.jpg": "a1154c8bbf66e60a38007d1b8c1b1fbdb59018218cf29ee9d449e3f25f7163ad",
+  "Tony Hawk's Pro Skater 2.jpg": "e45b22f8f7d43363bcdfbfc748e571a7cc6c31985f7839f8baa8489523a8d1e9",
+  "Worms World Party.png": "74eb54afcee36056dd7ad376105525bc43ec21e78aa9ca3054de67386b870ba1"
+ },
+ "cajas": {
+  "1942 (World).jpg": "582eb140f9fac410180b6047fcdc1664bfb2c0cb68acc2ed5d92e54004ea2683",
+  "Call of Duty 2.jpg": "92dc636fb55c2ce18f042d666e37b78a0d204afac127fa4fb1858a0d4b68fb64",
+  "Centipede (World).jpg": "bf1bf6ac7b5550d6932b4e6ae5301943d35706342ca1874c2861831f2298dd0b",
+  "Defender (Japan).jpg": "726c846ff8757023ac3e3e1d69d744c9c9646977f9b7cdf05938579ffa33bfba",
+  "Marble Madness (World).jpg": "dd54590bcd195bb4fc91a6ec238d9758c7da042bf86f63170883af73c3832e7d",
+  "Monopoly (World).jpg": "ec70beecd7b31a38710c3045d11d011fa4b37b7cb4464c30c4dd5e4d002d66a9",
+  "Pac-Man (Japan).jpg": "81d8ecfb930674db08aae68ed2724a21442b6013f8c488dbb66dd53881fd59f3",
+  "Pac-Man (USA).jpg": "dc08a03264e09ed65d8348d36e8c9ad3d72332f0fb47d14bada8944dc3fd7d59",
+  "Pac-Man (World).jpg": "45a75b5e50c7e33e318064f680165a2262dccfc36c0c2f6ccd87ba1900d1af47",
+  "Puyo Pop Fever (Japan).jpg": "64774753fb8b56768473365dc55fed64daf1dfe5c3729bc279245f11b9b41b3e",
+  "Puyo Pop Fever (World).png": "f9c6ee02680e95b1f8294716f1d206f1773d8dbfee6c3b8d5bfe0335af22dd01",
+  "Rayman (World).jpg": "16f6dab75f483728f732a314c62c901d0da8b5762682a238a654f4f8d16c3d9f",
+  "SimCity 2000.jpg": "7a9f0917f9f067aad796e70b74b0017564ae5f5f7a6be285b1708ad449920c92",
+  "Tomb Raider (World).jpg": "1b671070e5b4f45e5e7963dd27fdcf17c402fe23e812739a1d0d1cf996be76af",
+  "Tony Hawk's Pro Skater 2.jpg": "d517af2052c7fc9b5dd5c8566a44b30d1006638740c2989c71f4838c903863eb"
+ },
+ "iconos": {
+  "Call of Duty 2.jpg": "e2fcdb3c5e35f8f4ed49b99c2238fcd84738973632b12ae0ebae9742b790e4f1",
+  "Marble Madness (World).jpg": "5d99794a83b98329d6067ecea4d36759342aba4b7eb155cca9e2c37db20ad6c3",
+  "Monopoly (World).jpg": "59657ac7d6cdda66238d4c556e95d3ca073f6dde1690962c168cecb94b3ed2f8",
+  "Pac-Man.jpg": "e040ddb82ab7204fe1b1fdb7c702a7d66aae1f781258082209a5fec079a9b499",
+  "Puyo Pop Fever (Japan).jpg": "f3699e4307d42b2d21f5c5196a63f6c2e8bd809508c561280ce9cf0f28187943",
+  "Puyo Pop Fever (World).png": "ca783d077620120b666bf8c56b8b7d33ed8cf517970885f6c3df99d6bb361f21",
+  "Rayman (World).jpg": "6c6d9c250508fe41d0b75be0c9af2d99ebc67bd8651d2c01ed194f3a3cd76d49",
+  "Tomb Raider (World).png": "487a7cf4bd064af6ec23860be3d58cfa72c869e8b43bd6225865816762f9fef0",
+  "Tony Hawk's Pro Skater 2 (World).jpg": "4e5e890e17ebb7bf58eabd4f8d69a8f0bacf67a6618562aa72fb35f5cffd2227",
+  "Worms World Party (World).jpg": "08808283104e02c3e9aa6c9aefece0b25d253ace812c1b2825d769bb6a98b7e0"
+ },
+ "logos": {
+  "1942 (World).png": "746ac15a577d8289531124bfc9d0b70e4e2fe2e9cf2ec5bf31f25255c7453c7d",
+  "Call of Duty 2 (World).png": "792ba792d76bb0a8c156a295397d83b12605e239b3346d3a067893fdd42cc6b0",
+  "Centipede (World).png": "60d6de6df5452f9684e9a62a3d325207f43d4a4d2eb2514d9ba52a6da276df8c",
+  "Defender (World).png": "bbe7973dabf2be4cd80394e3f7df8bc3e101348aad846a840699bee597d4cff5",
+  "Marble Madness (World).png": "48d34d24f781d0269ba2ed465422c18dbf91f6de5abf535d20a4c45db5aa4435",
+  "Monopoly (World).png": "43ebb3392cc75b9665ad224aa92eebad5416800f57ae3b6356ad9ed9168be934",
+  "Pac-Man (Japan).png": "8a38ef198b913ae09bafc6746dbcd4940611550dbd4e7a598a7f0a554a4c0fb0",
+  "Pac-Man (World).png": "0d94420b53686c4fc95f4ec880ad2d490fe37325df2d11538505f6c42dc0b4a8",
+  "Puyo Pop Fever (World).png": "4639e9021078bd9cd265be3da70c14433cdd20a4da11c19be3bc535eae70de7b",
+  "Rayman (World).png": "d7105dd5a93223038bcb85f3800220e44d31594d2b8bf90ecd211f0e04f623b9",
+  "SimCity 2000 (World).png": "e4ad1d65d1819f8053193a7b29cbbca804abe35f3b7e65aae98dd8a9bc9ea14f",
+  "Tomb Raider (World).png": "900ebf522c07ed64b2e53df614c528340db5b89af6e646b043f128df1e30076d",
+  "Tony Hawk's Pro Skater 2 (World).png": "2c33d83b3d2e320a5b2d87552d137327dbf117ca7f060cb40911ec49cd7bb9d7"
+ }
+}

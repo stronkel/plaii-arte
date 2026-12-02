@@ -1,0 +1,19 @@
+{
+ "banners": {
+  "Puyo Puyo.jpg": "574b86e379176d8bf593a380be2f9df7819f581a553527442c820b68150fba67"
+ },
+ "cajas": {
+  "Ghouls 'n Ghosts (World).jpg": "b0e80d2faf1fb82c8627c125d513cfff198b917923c6178439571fef69fca79f",
+  "Tetris (1988 Bullet-Proof Software) (Japan).jpg": "bf71de393e2f60778f0921674bfa1afb978f9aba90ab74856db64eb857b43e3b"
+ },
+ "iconos": {
+  "Puyo Puyo (World).jpg": "9337d56de9480839944fe3fbefd45d2f9367976b0b037cfb73f5b5fd7209c2d5",
+  "Tetris (1988 Bullet-Proof Software) (World).jpg": "1fdfc34075a045a1472e2212f9731446a8c4780d0fd63143ceddfd5eefa087c7"
+ },
+ "logos": {
+  "Ghouls 'n Ghosts (World).png": "03c834a5a7aa8c8a7d3877fb231b163b825a4d09982be4a1e931207707cf9df7",
+  "Puyo Puyo (Japan).png": "445fc83caef20461c9fed313f8a8b39e32e9dcaf2fac0e5d403d4374e212b059",
+  "Puyo Puyo (World).png": "789e9fc8d12bebf848f52f18e1afbf2b3ebe848b6b9279efca9892e5860e081d",
+  "Tetris (1988 Bullet-Proof Software) (Japan).png": "bab66070e8d921efa7e5b98fc37971d6db87d84f6982aee4967729f571a17940"
+ }
+}

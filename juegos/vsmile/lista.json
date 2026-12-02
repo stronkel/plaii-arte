@@ -1,0 +1,25 @@
+{
+ "banners": {
+  "Cars 2.jpg": "f883afbc06370548011947fe87a174b8c7116a35dad808aa3fd45a907035c77a",
+  "Disney Mickey Mouse Clubhouse.jpg": "3fbad1c43bdc36e23b18dab00048127bdff0a09867037fa110010ab047301a76"
+ },
+ "cajas": {
+  "Alphabet Park Adventure (World).jpg": "44d59a3442e81986669bafa819e74c7766c390b24e2e25ffbc4d889f745677a8",
+  "Cars 2 (World).png": "ef3253224f2e74a8b74d427f708e2c0ea0d2c5c36ea166a698ea2ad4892031d5",
+  "Disney Mickey Mouse Clubhouse (World).jpg": "d4f41db41e3785930275ae283f82d8414cc6ef823be3153b84d22c90fdc43680",
+  "Disney-Pixar Up (World).jpg": "40d181cc2936541b0155d520105ec5e1db76c16bdb656bb4c698b6c40dcd3959",
+  "Disney-Pixar WALL-E (World).jpg": "0efc2defaf6df323de14970d982c0b1a1e4842061e2ca54816b8dfacafefe759",
+  "Toy Story 3 (World).jpg": "3cb41f101334b77e6de2df53f1774f04de2571fc23d4e2ff098037bdb410b30a"
+ },
+ "iconos": {
+  "Toy Story 3 (World).jpg": "d3f6454a9d18ee703c352806d8952ac994f10cecf4cbb8f17bf472161ed41d85"
+ },
+ "logos": {
+  "Alphabet Park Adventure (World).png": "d7a8b3203c80023149964a844f811ab1b45069946dc9dc5f5e035050bdd0ab4f",
+  "Cars 2 (World).png": "60d3b8e45576b5de91216f50c72d85105adbf77dfec6534c8ff66022a155edb2",
+  "Disney Mickey Mouse Clubhouse (World).png": "362793356d3833117f4be60f6e5e2cb2e0d907099326ed852e8ced4b772a6407",
+  "Disney-Pixar Up (World).png": "1e4d06dd197ab8127ba7552ab409ccd98262a6dbf32e3791e7abd4b5d124fce7",
+  "Disney-Pixar WALL-E (World).png": "10a75c5bde9f0b56e9232bb02896ae602a15b00f3f44054a12b7b796e4605aa3",
+  "Toy Story 3 (World).png": "4df412db6409f8aeed87b321096a7b44ded683dd963445c649fb3183a2f7217d"
+ }
+}

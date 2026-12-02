@@ -1,0 +1,20 @@
+{
+ "banners": {
+  "SimCity.jpg": "e394fe1956ef46b032a7bdc34a9f14f709b9db47d300fea02b90e38145b9c573"
+ },
+ "cajas": {
+  "Lemmings (World).jpg": "da0974feea3a17b56a5ace7cee3706f846a9cf3aece1c1be084e69d2509e135b",
+  "Log!cal (World).jpg": "ceb9905633e4836c1693fc24cd39195f3af1560d28c0050de645b0aec257b0bc",
+  "SimCity (World).jpg": "17f70b15e4e1fa91d4d7227ae6da9a03b2a334931c16be88ceb182d6db6a614c",
+  "Snoopy - The Case of the Missing Blanket (World).jpg": "7dd386b8acb82638410d16de652a06d7f4a0f1acf29c0fb688d925a61d2ce788"
+ },
+ "iconos": {
+  "Lemmings (World).jpg": "c4fb96ac58294225825b76864352ca75dcc9aa1f6c13673738742b47737bf80f"
+ },
+ "logos": {
+  "Lemmings (World).png": "700c9bbf474577cb97d478feb99db20878099f4a51b89b7263fba8766564874b",
+  "Log!cal (World).png": "853e378f61da73ac6a3b35b07bd415ca977fa5c2ca6bf185d2c85aba0402f165",
+  "SimCity (World).png": "31654eb33e5137efcc907973bcc64693ceebc4d1a73b74e5b140b94f7dc80d53",
+  "Snoopy - The Case of the Missing Blanket (World).png": "38548a8c9407a2f09a45d25fa4945a6276af32025899c29f4d96a78718a42fed"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "banners": {
+  "Frogger.jpg": "ff6fe350d70c4a54065619573263acdb894473cee627c43ab230fd9e8036d491",
+  "Popeye.jpg": "f2273c89d2a53be6b2db984273f6aab40080b4b6b13144798a5cc0114ee58589"
+ },
+ "cajas": {
+  "Frogger (World).jpg": "7482b14c6513b412d6a55bba292a202a546332e4b8e1673b3ab0530b9ccfd119",
+  "Frogger.jpg": "8764590a0e56addc35dad136786466c26ca6361aa5676eecac0de996778f0fe4",
+  "Pinball (World).jpg": "db1f8da8067731594451ed8978c4c0ff051151ec19e2e3d62a951f3c42e095bb",
+  "Popeye (World).jpg": "0684007d53b1f8174fb0b3b85b3280951a35686e3b1032bfa0c9b62150e8efdb",
+  "Q_bert (World).jpg": "22e96be90deefb976f157e186610e3f6f61c9ab5655ea5a96046f6fbc2385c7f"
+ },
+ "iconos": {
+  "Frogger (World).jpg": "97ce7e2737fa674c1ee78fb935cb91eee2f99df0cd0919b586bc914af900bbe3",
+  "Golf (World).jpg": "35b2dae29e3a3747db2c24d29d9b9f8541c042467f2ccca17510fc66039bf2b3",
+  "Pinball (World).jpg": "10cdc41687a6c09f357479480414e660862b0708fd2ce9ddb7cd9045b4b4894b",
+  "Popeye (World).jpg": "9a26485c07634975454e0c5914a39cabc785cd4f468188a17f3c6409ff8f5617",
+  "Q_bert (World).png": "e4fa0f103796ea765addd54bca5e336f911898381ed4d40d8c3658422273defb",
+  "Volleyball (Japan).jpg": "f6d42b08fe2a940850e8e43529d4d8b0e3a8e2857ec8bc91298641af9db77144"
+ },
+ "logos": {
+  "Frogger (World).png": "76336f2d2eb4e5f8554269911489a50923e5f7d64d219a3600bf4e01d13b595e",
+  "Golf (World).png": "ee70c822852e6d64de14d2012ce3561f0cf7766f34d9368534954ee82e2ac83c",
+  "Pinball (World).png": "0fd90ac2cad2479780ea371343064110bd1368678b8c1a0939aa1694a20d909c",
+  "Popeye (World).png": "7358f04104e02c13efd20406099554a056a2f654e4056079421f50eb2ed497ab",
+  "Q_bert (World).png": "f3c271ed71f29ccb6ab6a9587a6af3e497cc66d0a1cec6af00e9342fa54e20d4",
+  "Volleyball (Japan).png": "d83469367195fa348ed8893c9da6b9c717170051f3dd0d32e52106f7c0ab2513",
+  "Volleyball (World).png": "4e744ea7bec8dfc3da9d6053f515c0b207c517b145f6f78fcb1e17e1a7cdf6bc"
+ }
+}

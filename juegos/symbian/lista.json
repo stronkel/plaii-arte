@@ -1,0 +1,27 @@
+{
+ "banners": {
+  "Bounce Touch.jpg": "3cc75355f2903f522e740a633dc7cd422bee3f1e863098fa8e21fdeee4af98f1",
+  "Bounce.jpg": "2e65befff84bf5c7a0306ba59ce9fef5d01c0ca2b0dd8f5b1cd43820a5bfcd4c"
+ },
+ "cajas": {
+  "Asphalt 5 (World).png": "9da4581b2e7a0661d010a5e5233c08382c991fec97907703e4757ef4db64cc25",
+  "Asphalt 6_ Adrenaline (World).jpg": "7ac01687edb8f41a373381696d2c04fb0547b682d4be03d7b77c15b960db7a3f",
+  "Asphalt_ Urban GT 2 (World).png": "8772b87b06b3cebc836ea2e70693ed894d306a72a017cc0c5d73663b101212e9",
+  "Bounce (World).jpg": "f2b0433501b189a2f174eabd2daa5dd66b1d48325c08f071184f53705d380278",
+  "Bounce Touch (World).png": "07281a63cfd9e352548e2f5f386f331036469c96669bcc96d9790fa373a9aff9",
+  "Crash Bandicoot Nitro Kart 3D (World).jpg": "c8a1ceb8270ac5282929ee924c52a09fbe688fc647e3c040ffaca9857a8996c4"
+ },
+ "iconos": {
+  "Asphalt 5 (World).jpg": "a160ac99b2c66fa54b5e48a6ad4ebef9529f8efa4ae250edc529f4cb4cbf5823",
+  "Asphalt 6_ Adrenaline (World).jpg": "c67e7cb06221393405225dbf19c085b5aab2cc64402bc717670667b398e69098",
+  "Asphalt_ Urban GT 2 (World).png": "aaac1adf7231873a7a1a02a6b93c4a7468513941472450337a7d663075c5f7a2",
+  "Bounce (World).jpg": "3d7d566dfedf0ff54b5607b5ad45dc10c5aee2529ddcdefb02c807ba187f95e6",
+  "Bounce Touch (World).jpg": "cefdcd3f661c04f12d74b55cf3120a26b8892315a6e9133b7a3b6c0066118723"
+ },
+ "logos": {
+  "Asphalt 5 (World).png": "5e8b782efc4f5b86b764ebb487b7fc57857ee9bbfdb73cbe81f2d8131e6e85d3",
+  "Asphalt 6_ Adrenaline (World).png": "51e58d422825138d027e1a8ae089efc39743ed8ec33e5f4c0bec482570fa741a",
+  "Asphalt_ Urban GT 2 (World).png": "8317eeec18092d7b44f62887552bbc6b952e08e266ba6dbc061079e2936a6b51",
+  "Bounce (World).png": "5f7c72ef7037562a5eeb4f5eec64240de12e86f1f8fdb69e35b868762acc213a"
+ }
+}

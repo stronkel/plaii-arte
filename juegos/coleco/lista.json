@@ -1,0 +1,57 @@
+{
+ "banners": {
+  "Donkey Kong.jpg": "7510a3eca23f283e99d7725f9afb1f51cd0f2e61d99fdb9f74e9579b09c868be",
+  "Frogger.jpg": "ff6fe350d70c4a54065619573263acdb894473cee627c43ab230fd9e8036d491",
+  "Joust.jpg": "2b216eae8afc7aea657347d7d34df3d3a27402d7f066035dd24bbb936c3180b7",
+  "Pac-Man.jpg": "3e1e6d091fc71e8d2dee14513a3fa2f5fc9778ab9327074261c1e29a16ad62ce",
+  "Popeye.jpg": "f2273c89d2a53be6b2db984273f6aab40080b4b6b13144798a5cc0114ee58589",
+  "Tapper.jpg": "e5f8b48585547535b62f41e7928e643eaa6e60b1913a42e7f1216070169e75a4"
+ },
+ "cajas": {
+  "Centipede (World).jpg": "bf1bf6ac7b5550d6932b4e6ae5301943d35706342ca1874c2861831f2298dd0b",
+  "Defender (Japan).jpg": "726c846ff8757023ac3e3e1d69d744c9c9646977f9b7cdf05938579ffa33bfba",
+  "Dig Dug (World).jpg": "cd2bf76322b517a22e2e084280ea36dbf355acf972867713bad32f2a2a6788a1",
+  "Donkey Kong (World).jpg": "4bc006fdd31dffb1dfa732fed6b235a20024781f5fc21a0ae538075b1e6ca33c",
+  "Donkey Kong Jr (World).jpg": "c71a549c59d6d65035d26fd60c70acef4ede19125dc8a195c547417ecc909410",
+  "Frogger (World).jpg": "7482b14c6513b412d6a55bba292a202a546332e4b8e1673b3ab0530b9ccfd119",
+  "Frogger.jpg": "8764590a0e56addc35dad136786466c26ca6361aa5676eecac0de996778f0fe4",
+  "Joust (World).jpg": "abdbab4b2b3baabf199b29b44e7972f43b4448e69991a34d72d02b6f601d29bd",
+  "Pac-Man (Japan).jpg": "81d8ecfb930674db08aae68ed2724a21442b6013f8c488dbb66dd53881fd59f3",
+  "Pac-Man (USA).jpg": "dc08a03264e09ed65d8348d36e8c9ad3d72332f0fb47d14bada8944dc3fd7d59",
+  "Pac-Man (World).jpg": "45a75b5e50c7e33e318064f680165a2262dccfc36c0c2f6ccd87ba1900d1af47",
+  "Popeye (World).jpg": "0684007d53b1f8174fb0b3b85b3280951a35686e3b1032bfa0c9b62150e8efdb",
+  "Q_bert (World).jpg": "22e96be90deefb976f157e186610e3f6f61c9ab5655ea5a96046f6fbc2385c7f",
+  "Spy Hunter (World).jpg": "aa744a501c02f99c337fa60b7c65e7e1b4238abc82a24136a7a35d844165d8db",
+  "Tapper (World).jpg": "26fbb42a12949c1f538af655df793fc7edca6a68503a2671a71c91baa1fa1ad1",
+  "Tarzan (World).jpg": "f7ec945a18388c6fa86f945c952ca6479e718998582bd65c6f4b56dab4b63409",
+  "Turbo (Japan).jpg": "c7d519bae096ee5fc6549747085e67034a8ae6aff7ba249b82a45cb718bc0e01",
+  "Zaxxon (World).jpg": "196e3796e76b7d39f8b670f6467140a693abc9b214f10455e8059e8dac6322be"
+ },
+ "iconos": {
+  "Dig Dug (World).jpg": "686d47fb42733413e922f523a6066a11c0bdf3b60d185ac063e1b27446fe4912",
+  "Donkey Kong (World).jpg": "4cdb566b93072d85edf91c0712a36b8101733951d8672f69b4c2701c812ce3f6",
+  "Donkey Kong Jr (World).jpg": "ccc3c2812e3587d3734c0b9a237faf035db7602e680e2c1cfcc119f4e06a1526",
+  "Frogger (World).jpg": "97ce7e2737fa674c1ee78fb935cb91eee2f99df0cd0919b586bc914af900bbe3",
+  "Pac-Man.jpg": "e040ddb82ab7204fe1b1fdb7c702a7d66aae1f781258082209a5fec079a9b499",
+  "Popeye (World).jpg": "9a26485c07634975454e0c5914a39cabc785cd4f468188a17f3c6409ff8f5617",
+  "Q_bert (World).png": "e4fa0f103796ea765addd54bca5e336f911898381ed4d40d8c3658422273defb",
+  "Tapper (World).jpg": "a446ef37c56a480f0516f9d22125fd723c75b6e6602af9d80c9e8ae9a415ac0d"
+ },
+ "logos": {
+  "Centipede (World).png": "60d6de6df5452f9684e9a62a3d325207f43d4a4d2eb2514d9ba52a6da276df8c",
+  "Defender (World).png": "bbe7973dabf2be4cd80394e3f7df8bc3e101348aad846a840699bee597d4cff5",
+  "Dig Dug (World).png": "1eec5f3f81eafa458b2d9a094a4e0d544af8d249d388be5da0e69d184567d1ea",
+  "Donkey Kong (World).png": "2680f25020c76a5bcd9761dd7e834411aea29c420ca68b150e6bfcdaa72b46ab",
+  "Donkey Kong Jr (World).png": "d09515034d16136baf364feb42271b5f9cb1477a2a2b58a2ad3b0a428ce293d6",
+  "Frogger (World).png": "76336f2d2eb4e5f8554269911489a50923e5f7d64d219a3600bf4e01d13b595e",
+  "Joust (World).png": "38f81de3ff632199164e9f17e54dddf8d8390b66e339b77a40db9d256039a246",
+  "Pac-Man (Japan).png": "8a38ef198b913ae09bafc6746dbcd4940611550dbd4e7a598a7f0a554a4c0fb0",
+  "Pac-Man (World).png": "0d94420b53686c4fc95f4ec880ad2d490fe37325df2d11538505f6c42dc0b4a8",
+  "Popeye (World).png": "7358f04104e02c13efd20406099554a056a2f654e4056079421f50eb2ed497ab",
+  "Q_bert (World).png": "f3c271ed71f29ccb6ab6a9587a6af3e497cc66d0a1cec6af00e9342fa54e20d4",
+  "Spy Hunter (World).png": "23daf605caad624ec3e6411a3134f7cf2daeb2f6fd963eb71090745f06c2485d",
+  "Tapper (World).png": "4a2fbcf0300ba44932aead1e60761506100653caf50a4507adc91a0f706dcdfe",
+  "Tarzan (World).png": "13929ed0b445770e218f37f285dc2e567eebce92e94d8427bd3ce4fe42c5bad4",
+  "Zaxxon (World).png": "dfae35eb7f2337b2ace0d320c993dc3f6dcf7463c09f8cd0ddb0f0c4ecd83ef2"
+ }
+}

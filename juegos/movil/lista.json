@@ -1,0 +1,24 @@
+{
+ "banners": {
+  "Aegis_ The First Mission.jpg": "ed73198f2d1868307c79ebd60911906e58ee1362cf07fd7deac92acce3cf1d85",
+  "Bounce Evolution.jpg": "6ea0082396447d3f3f60eec7e25a62060b7db73fe71955f2f6b07e3b847cfebe",
+  "Mr. Driller.jpg": "6ce5e8f2adcc9bc5f73c07294964da1763e1fc8c97fb5affd52614eb863267a7"
+ },
+ "cajas": {
+  "Aegis_ The First Mission (World).jpg": "8eb0f88f53a6ba08edc12905234d212b08189dcd4b022f870073083dc98edde0",
+  "Bounce Evolution (World).png": "c5d6a12e0b255c9d077f542eff7115ae4f7aa9339f6c7b7aa1fdb4bbde68f668",
+  "Mr. Driller (World).jpg": "d837c90ad20821dd8fe432a1189460ea270f2a3863bae925ef74e1f5bc257ae4"
+ },
+ "iconos": {
+  "Aegis_ The First Mission (World).jpg": "7b4f89d2b48e91d3269dd8d2ae9cf490b5d89b72a8ae023b09ce93da83b7b295",
+  "Bounce Evolution (World).jpg": "01beb661cfb3e1f1ad521f6ace277e74085afea782c15ea882c91eb07e80ec55",
+  "Mr. Driller (World).jpg": "3a3a8bd022d3ca13b5464cf005705d2be4eb863be748105cc8d60a40014a28d9"
+ },
+ "logos": {
+  "Aegis_ The First Mission (World).png": "737a1b7da88a35d0f174536310da2aa91f98650329e84182c76a95ccdc7b801a",
+  "Bounce Evolution (World).png": "cd575736739f18e39809fcf78dfc98ac013feab9b39e4c6f35f3a23eca1e05ba",
+  "Mr. Driller (Japan).png": "3b35c7e278a840d17286de5651f5b53c81f6530bb46592e6ec61869af0f8c8a8",
+  "Mr. Driller (World).png": "870ab4d4c73b0cc991c70e0bff1c525374e23ec2fe2b4be8979e93d09f3bcfc0",
+  "Shadow Shoot (World).png": "615c2398b328bcf685a93ba0283d1c994c4b98eceac859e675861198ce6f19ef"
+ }
+}

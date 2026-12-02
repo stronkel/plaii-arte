@@ -1,0 +1,15 @@
+{
+ "banners": {
+  "Tanks a Lot.jpg": "378754c12c3c1126059b6dfebc43996947ea53dc8959e1d453eefbba4e8bbeef"
+ },
+ "cajas": {
+  "Tanks a Lot (World).png": "b49df88e02a9ce248ae7e04868b233cfe105558ef2177d93ba885fa3f98c0f50"
+ },
+ "iconos": {
+  "Golf (World).jpg": "35b2dae29e3a3747db2c24d29d9b9f8541c042467f2ccca17510fc66039bf2b3"
+ },
+ "logos": {
+  "Golf (World).png": "ee70c822852e6d64de14d2012ce3561f0cf7766f34d9368534954ee82e2ac83c",
+  "Tanks a Lot (World).png": "11c02d1363ee5c03ae4139b5b92f95e3d39c0cbbef106ae0e494ea98ccce8815"
+ }
+}

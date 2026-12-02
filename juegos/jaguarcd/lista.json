@@ -1,0 +1,20 @@
+{
+ "banners": {
+  "Primal Rage.jpg": "b62d212756f77ef5fe4d90780255b3caedaa62cb9345e2bfda327436b99d72ef"
+ },
+ "cajas": {
+  "BrainDead 13 (World).jpg": "03aa8dc7996fbf896e9018e3e4ddc98ce94ec37937f44ab6d73fdcd776e3078e",
+  "Dragon's Lair.jpg": "c31e93cd8f1af2df2083d5fdf2820511171de7aae9d1db4834c880ab3f400e8f",
+  "Myst.jpg": "0d5ceee35512371dedd44da9b76934fdc9e3821943d8dd62c52bca46b9b074ba",
+  "Primal Rage (World).jpg": "93990f21743f918e165a666b830c839b0e9945a771cd89945267faf3d3fbf622",
+  "Space Ace.jpg": "1cb26eafe25dce426c0fb500280a27b43b8adac5f3d51113252f9b7d2d6191a9"
+ },
+ "iconos": {
+  "Klax (World).jpg": "6eabb90789496a7f38ca9256dd363af8a65a93a3a8f724e6e343a88c11983e17"
+ },
+ "logos": {
+  "BrainDead 13 (World).png": "a00e4c1ac270c268c19ef5a71a7a8ef56355bb2292928c4324c2d85e4b97238f",
+  "Dragon's Lair (World).png": "39354966c0e02b44839fef8463af9fd5b06129c94152d2458f7a24847f39ee7c",
+  "Space Ace (World).png": "31d9f871a6d3e1d00f7cf913362ab3d9322098936bda2324c8390e16d7e31df8"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "banners": {
+  "Doom.jpg": "e3284fae4d44d38bc5a03636c47ff20ed38a852b4de05c3a54519ad46e85ca5e",
+  "Knuckles' Chaotix.jpg": "ff31166e71cf392c3d8220769db408aee34deaefb45d66221a65f3fe73eb213e",
+  "Mortal Kombat II.jpg": "ede94997be5370132ab1b060d439af83e240bee2dab7fbfc74e48b2c7aaf1ae3",
+  "Primal Rage.jpg": "b62d212756f77ef5fe4d90780255b3caedaa62cb9345e2bfda327436b99d72ef"
+ },
+ "cajas": {
+  "Blackthorne (World).jpg": "8af3c455e772dfe5fa765a18d84faa091b17c660bb47172941e4830f667c898b",
+  "Doom (World).jpg": "3747d1bcc08f1e2796a18db4034f4c4a1a1c9ce11095e3257557c221c8353f31",
+  "Knuckles' Chaotix (World).jpg": "19ba8a3d47c7d50b28264674218f680ca317e4e431547eb3aa9368f400702a5f",
+  "Mortal Kombat II (World).jpg": "d02f1ec3bc2ae89741fef608f214dea8e48023439c819c68f186dd7b55ab98f6",
+  "NBA Jam - Tournament Edition (World).jpg": "128950395265589819506cd92c9790a398c4b855c581f91292f2f5741333cac8",
+  "Primal Rage (World).jpg": "93990f21743f918e165a666b830c839b0e9945a771cd89945267faf3d3fbf622",
+  "Space Harrier (World).jpg": "4f5bfdff6f60d95488b4a34e0621207960e68173eaa1f0d7a79aa43cf68931ef",
+  "Spot Goes to Hollywood (World).jpg": "a033fdf489c204b832aff8500b650bb47005c6e49f600646c0df5b7c700a891e",
+  "Tempo (World).jpg": "02e6b25e36cedca0dbc98344c4ac4558f207807e5c88683664ff6e3da2d2b846",
+  "The Amazing Spider-Man - Web of Fire (World).jpg": "f77f76ef1dda4477774dd18fbd4d2d8ff6d94319b414bcbfcd813c2c39a0b32a",
+  "Virtua Fighter (World).jpg": "87d5c0962c6356fcf09a69d195c21854820efa9fcee6d9033fc9de74b875b173"
+ },
+ "iconos": {
+  "Blackthorne (World).png": "2ee57f9542afa893245a30f872965ce2fd54e90777f8779a3b45c2224cee63ae",
+  "Doom (World).png": "2376df4ad143995f29e8a9c167784ad9b43a8b24c42e4decc5a3d7429aa1147e",
+  "Knuckles' Chaotix (World).png": "a6c70a4d21715a9624887151e815249a707d117f9f70ee4e502904c45646cd02",
+  "Mortal Kombat II.jpg": "2b89e182c90446e6e068115e843c8702e2549bb179ecb486085edd34b96392d2",
+  "Virtua Fighter (World).png": "62e9f40747158a83d1efaec18544bb0946e83cdf80dd29609a135477cd31726f"
+ },
+ "logos": {
+  "Blackthorne (World).png": "ca659679a2a10cd1632bc7fe5abb144b553f3a11126f03f3c584e9ade6faa480",
+  "Doom (World).png": "35c354e26790360cef211b46022bdf167807ebf2de65d5ef7c2d687606be636e",
+  "Knuckles' Chaotix (World).png": "2c0c9eaccb053281a1d8484f8776d8117e2e9a4756b758850d98b8326a254153",
+  "Mortal Kombat II (World).png": "e9d7c1d9eb01df2394075e5ca0039d39daf72d5dad592f1777d8e48dd272aa61",
+  "NBA Jam - Tournament Edition (World).png": "19ab6a2402271613c04a5e8facc84b1dd27928012eba4951b7e61759b6f84366",
+  "Spot Goes to Hollywood (World).png": "3eb5b9b52096e6d94fce55375a97e451b0dc1b7f2533e73090916a8845339913",
+  "Tempo (World).png": "c7463f5c53e90c802f749b786c42bb7f2d5c282c6e720024942eb0b899f9ce0f",
+  "Virtua Fighter (World).png": "d595db14c3b07fe93f896faabdf7f1979722b42a641b4b320bfe4feb87d7f651"
+ }
+}

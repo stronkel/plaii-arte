@@ -1,0 +1,28 @@
+{
+ "banners": {
+  "Pac-Mania.jpg": "687b5e9183ecd14e3b13518f5f19ccdcab60a0c1015737c90825d0f0cda14feb",
+  "SimCity.jpg": "e394fe1956ef46b032a7bdc34a9f14f709b9db47d300fea02b90e38145b9c573",
+  "Wolfenstein 3D.jpg": "179b6cb1f6408bb032772ba3ff006877984b4dc13020a8784b3f989fd9ee2ca4"
+ },
+ "cajas": {
+  "Cannon Fodder (World).jpg": "55ba321b9c9c8c851c1ee33736401ef576340a519a359e73ed8c12e1f9f037e5",
+  "Chuck Rock (World).jpg": "4fed4b559a1280f05c4a4dc83d98bf83946778b9208f61984f5c064fde45c6b4",
+  "Dune II - Battle for Arrakis (World).jpg": "a98cc68d0d61ec48a1fe8f3d13f202b1a5250e69af8a2959a680c49b5af10925",
+  "Lemmings (World).jpg": "da0974feea3a17b56a5ace7cee3706f846a9cf3aece1c1be084e69d2509e135b",
+  "Pac-Mania (World).jpg": "9ed9b2d55311d572928af2b5692a92b03e77ac3d06239fd069635e4372ae5f1f",
+  "SimCity (World).jpg": "17f70b15e4e1fa91d4d7227ae6da9a03b2a334931c16be88ceb182d6db6a614c",
+  "Wolfenstein 3D.jpg": "1f6055d179ee379826a36b558a953828687ba2b930cf3ec26f35946725daefae"
+ },
+ "iconos": {
+  "Lemmings (World).jpg": "c4fb96ac58294225825b76864352ca75dcc9aa1f6c13673738742b47737bf80f",
+  "Wolfenstein 3D.jpg": "0a4329d20faec372d08f8407b577657dfc84ac97caba596947903e647ae34147"
+ },
+ "logos": {
+  "Cannon Fodder (World).png": "2c640308f8a095a8d4e14f460cb1edd19590b7f2cf38b649582aad8321491231",
+  "Chuck Rock (World).png": "f3527d7c8c1c869bbe21dff1f4624ae66df1a7a4b726da8f6ef8b40cbda23bef",
+  "Lemmings (World).png": "700c9bbf474577cb97d478feb99db20878099f4a51b89b7263fba8766564874b",
+  "Pac-Mania (World).png": "554f4796f03a1e2199384aef0c172e8959139a73725b5b777f50ca95945cd6c2",
+  "SimCity (World).png": "31654eb33e5137efcc907973bcc64693ceebc4d1a73b74e5b140b94f7dc80d53",
+  "Wolfenstein 3D (World).png": "037995aa551aa361cc0554f4002b8ac0785b52bd0bef9662f3d49539e2b37b06"
+ }
+}

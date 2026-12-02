@@ -1,0 +1,49 @@
+{
+ "banners": {
+  "Balloon Fight.jpg": "e8ec956f2cff7aba875ab84a883457d5041e36ea6d9d9e0eab6c33425c89ea8f",
+  "Donkey Kong.jpg": "7510a3eca23f283e99d7725f9afb1f51cd0f2e61d99fdb9f74e9579b09c868be",
+  "Mario Bros.jpg": "fb1637c41e6a5cb2b87a78140356f5dbefc4ec47f9503f8d27064a21b3f4610b",
+  "Popeye.jpg": "f2273c89d2a53be6b2db984273f6aab40080b4b6b13144798a5cc0114ee58589"
+ },
+ "cajas": {
+  "Balloon Fight (USA).jpg": "e4471a552a44c5ddde7fb56970fb0a0f63c60b8aca1619b3b5b6ae929c01a724",
+  "Balloon Fight (World).jpg": "6ad1af6bc2bcde8f7dd0db1074f2945cd99726308506a04e2e5ab69ad1e9c86c",
+  "Donkey Kong (World).jpg": "4bc006fdd31dffb1dfa732fed6b235a20024781f5fc21a0ae538075b1e6ca33c",
+  "Donkey Kong 3 (World).jpg": "295a7e71430252df0127f553711ace79e1ddb32cd9d66d483b0410acef2eb09e",
+  "Donkey Kong 3.jpg": "6560c7dfff0538c090c56aa52163ef66c12bec91d266ddd2680d686593ec2107",
+  "Donkey Kong Jr (World).jpg": "c71a549c59d6d65035d26fd60c70acef4ede19125dc8a195c547417ecc909410",
+  "Mario Bros (World).jpg": "649c9cf8dba5789c66af7b391620659298eb9b68494c5fa6640f429e0fd9adec",
+  "Pinball (World).jpg": "db1f8da8067731594451ed8978c4c0ff051151ec19e2e3d62a951f3c42e095bb",
+  "Popeye (World).jpg": "0684007d53b1f8174fb0b3b85b3280951a35686e3b1032bfa0c9b62150e8efdb"
+ },
+ "iconos": {
+  "Ball (World).jpg": "44fefb4d099487ee5fea31a031593daae301e3af13b06c9890e106edd8708d0d",
+  "Balloon Fight (World).png": "387962f5064c5353f27d3af08a7af8a5b43713aff44337eebd7310b5c9546764",
+  "Chef (World).jpg": "76fae5ff7b043da23d68c3ccecd9fa03ca02ba9634a24c05a693987e492e9a10",
+  "Donkey Kong (World).jpg": "4cdb566b93072d85edf91c0712a36b8101733951d8672f69b4c2701c812ce3f6",
+  "Donkey Kong 3 (World).png": "7b26d8914537efc4ed456e06c477e62b91a9e1dfde7c21faf947b5ed6017bdd9",
+  "Donkey Kong Jr (World).jpg": "ccc3c2812e3587d3734c0b9a237faf035db7602e680e2c1cfcc119f4e06a1526",
+  "Flagman (World).jpg": "e2be825711510119b2d5fe4cd17dfa84e51c33f9ee0f7b38f0c9ff36dc9fc76d",
+  "Helmet (World).jpg": "292e8bc5fbe06c1fe1574ca73272cdf0f81894926c988fcbb393009fa759aeca",
+  "Judge (World).jpg": "2f88f1d1a4395fb5b29a9817116c5af3758b24e60afc01f79c2f3dcbec4da098",
+  "Manhole (World).jpg": "0c4370a3abeb1133a94ff7c925f6067f4ac3b10d84721c40b132617ccdf6fda3",
+  "Mario Bros (World).jpg": "b96d5db446b3a075f8cd9c2ba833b43f09f14cd6a55b5b1e45152df1c5a32bd0",
+  "Mario's Cement Factory (World).jpg": "babd0c6bfafa2c5cefbab22f84846bfed9bcc2c3698ef5b268673796b7db43bf",
+  "Pinball (World).jpg": "10cdc41687a6c09f357479480414e660862b0708fd2ce9ddb7cd9045b4b4894b",
+  "Popeye (World).jpg": "9a26485c07634975454e0c5914a39cabc785cd4f468188a17f3c6409ff8f5617",
+  "Vermin (World).jpg": "3b06e1e6133b3c108a4db6e049881b5b3045682f6a991ae65f12563e789cf50c"
+ },
+ "logos": {
+  "Ball (World).png": "79b577a83a9850ad264fee0788f414b77536d26abc88e4ac8d7211a88c979fef",
+  "Balloon Fight (World).png": "f79897a861c56e4ef7a94807a885185ee14bbe1d0fd4097a1dcb7077e3c24095",
+  "Black Jack (World).png": "64aff8917e4308061ec42e58a141c8340af1b9cba8f4bba34e04a8b18b940742",
+  "Donkey Kong (World).png": "2680f25020c76a5bcd9761dd7e834411aea29c420ca68b150e6bfcdaa72b46ab",
+  "Donkey Kong 3 (World).png": "e2bbf55aa27cfc11cb665591cda774a4479c2c02cdcc0b4656a3a04baa1a619c",
+  "Donkey Kong Hockey (World).png": "a08500125240d3f9fd8ae27f605375fc78e9e2e14c353e711acd1b8fe83e0de4",
+  "Donkey Kong Jr (World).png": "d09515034d16136baf364feb42271b5f9cb1477a2a2b58a2ad3b0a428ce293d6",
+  "Mario Bros (World).png": "cb55161c8ecbbca5a23caff0457ca80f03ba18b80ba5f42702a1fec4885c03f0",
+  "Mario's Bombs Away (World).png": "20283e3b84e5d52a80330e0465bf09faa0ac7a1f69429908d5f3344884a7361c",
+  "Pinball (World).png": "0fd90ac2cad2479780ea371343064110bd1368678b8c1a0939aa1694a20d909c",
+  "Popeye (World).png": "7358f04104e02c13efd20406099554a056a2f654e4056079421f50eb2ed497ab"
+ }
+}

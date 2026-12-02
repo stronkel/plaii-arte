@@ -1,0 +1,36 @@
+{
+ "banners": {
+  "Battletoads (NES).jpg": "2b65423238be9846e7e07542c6d3d168dbf05c37552f095cea86dba295af4f75",
+  "PGA European Tour.jpg": "7784bdfbb0f1a89f3ed50607b9e9a376fb0b54a83674b060530a7db5a75e5d26",
+  "Super Street Fighter II Turbo.jpg": "7c6a5a0160ead2e10e0e06faa90def20c52cdddcbdafab52cd000a1c483d9bf3",
+  "Worms.png": "2bbfa56facfa3daa9bd5514b9dfd0bfa076bb92b60e2213c794989ee253020d3"
+ },
+ "cajas": {
+  "Battletoads (NES) (World).jpg": "6ded7860e2b67dfff4745466f7dbdef340d8da73885435cb6c47fd28e68a7de1",
+  "Cannon Fodder (World).jpg": "55ba321b9c9c8c851c1ee33736401ef576340a519a359e73ed8c12e1f9f037e5",
+  "Chuck Rock (World).jpg": "4fed4b559a1280f05c4a4dc83d98bf83946778b9208f61984f5c064fde45c6b4",
+  "Litil Divil.jpg": "6c7525eeb851e25d06d91526ac225ef52fd38a402458b31a5164ccdc78208f67",
+  "Rise of the Robots.jpg": "9ad7e2e41742afbaad232fea784f07f7a693f8d9ba1e7c07c60abc24537efbed",
+  "Super Street Fighter II Turbo (World).jpg": "2d10970ed1698e71fe7b1a9f7f70d3209f1799d68dbda02e73202dc6be2efdc4",
+  "Super Street Fighter II Turbo.jpg": "35ed88d4ff28a56fe6005ee1762a4aea2c4997878bb44b7c7773ce7f0c40c962",
+  "The Lost Vikings (World).jpg": "9822d38df941877c4af1e857cf6eb37f7aa8d9d98ebab5f689eeb7fcda15d9f5",
+  "Theme Park (World).jpg": "77fe07a36a527e4244d2d5c2c7d407050efcd305c2a3744d167968d4a7348419",
+  "Worms (World).jpg": "3efdb180f54c2f58daa15727ab8b87bf024a5a98102f228a0fe3dac14f3f6c09"
+ },
+ "iconos": {
+  "Battletoads (NES) (World).png": "21d848272cf1e839fb999ded858283be9d8ee5a454dafac3d532f7dcf4225d65",
+  "Super Street Fighter II Turbo (World).jpg": "97c9de890e95c60c971837c45ebc05baffb7c977426bbb03f0911e78793e0607",
+  "Super Street Fighter II Turbo.jpg": "282221dd5bb37ab60f129344e3dca45667cbccdce988cacc88c0387428577046",
+  "The Lost Vikings (World).jpg": "157dcd02e15c4a225405a41b9fb3ced33d89ff0ac34e11fdc075736ee67dc950",
+  "Worms (World).png": "4fd8362d8d7d4e6200b70772e91b4cfce4cb82a7d05ba4d0a322f303bcf01478"
+ },
+ "logos": {
+  "Battletoads (NES) (World).png": "93e3d4f951d0b4acbe896d6a4e359c3949ebfed3fe7d167c125155584774a853",
+  "Cannon Fodder (World).png": "2c640308f8a095a8d4e14f460cb1edd19590b7f2cf38b649582aad8321491231",
+  "Chuck Rock (World).png": "f3527d7c8c1c869bbe21dff1f4624ae66df1a7a4b726da8f6ef8b40cbda23bef",
+  "Litil Divil (World).png": "7434e048ee9155214c067b33f04881b5edf94a3c5ff3d921bbf1b12ab3edc844",
+  "Super Street Fighter II Turbo (World).png": "0d96c2693053d59151c0f071197293fc5f3252ece0bc51e988b831df2848571a",
+  "The Lost Vikings (World).png": "db9b685db677f34efe6c0b207d36890d8cd6d3926269fe7890ec0f8a9d1fb988",
+  "Worms (World).png": "96819f18cd68cb8dfe59bb3bf827124c9ac6325ad99250bad01d315e5f618aed"
+ }
+}

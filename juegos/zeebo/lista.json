@@ -1,0 +1,52 @@
+{
+ "banners": {
+  "Bejeweled Twist.jpg": "2f3c4cde67943fad452f904d9f327ea8bad895683720ac5ff1e0f2c9a63e6ba5",
+  "Double Dragon.jpg": "c4a9034c41a7233ff6d38acb7208023afb1026751170492ae9312839a97358a5",
+  "FIFA 09.jpg": "d7bcd0a988a432f7433fa85141de753efe1edd4db0b3919e87eb232936ff97a3",
+  "Pac-Mania.jpg": "687b5e9183ecd14e3b13518f5f19ccdcab60a0c1015737c90825d0f0cda14feb",
+  "Peggle.jpg": "51753e819eb7c8c4cca377fda7d4c8f8e971405cf3c97b8b2c37c17dfbb2a850",
+  "Quake II.jpg": "0a8b3a6d46e3e1438e15845b89d027eb5c718f32eee60674c63578053a12d27f",
+  "Quake.jpg": "793a3023d2210e2db714b383ce64da5a3dd40bfce1edda3fea14dbba66d7e5aa",
+  "Resident Evil 4.jpg": "eda0b06877367c8b25ac73a192e39b7455ab671184867401730577244ad378d0",
+  "Tekken 2.jpg": "8eef4860985589877733672f639a8d3adc6463625419b6ab55f02d76976b3132"
+ },
+ "cajas": {
+  "Bejeweled Twist (World).jpg": "c5f202f526d7314d4a0b07c5aef8432eeb6191b9712ee9f26e3a7d61a8a64ed6",
+  "Crash Bandicoot Nitro Kart 3D (World).jpg": "c8a1ceb8270ac5282929ee924c52a09fbe688fc647e3c040ffaca9857a8996c4",
+  "Double Dragon (World).jpg": "a4272b7df1c171c43d5d6fcccc94bf3822b69838bf4d81b8b228051b6be8d138",
+  "FIFA 09 (World).jpg": "64d554336e1d1c573c66f837dc754bb59624387db2aab1f490d71db4db549211",
+  "Pac-Mania (World).jpg": "9ed9b2d55311d572928af2b5692a92b03e77ac3d06239fd069635e4372ae5f1f",
+  "Peggle (World).jpg": "20ecbe58088e7522659123e5cff61d4c9844b73c2776d684a22d5e306a1c9de9",
+  "Quake II (World).jpg": "1169b535ba11b75f71345a475677d71e4e40dda865f80cbf992aadfa012b969e",
+  "Quake.jpg": "ca97201ea0d1e4647f712f3fcee31e12962b5d954ad7b36181686ec3840cf912",
+  "Resident Evil 4 (World).jpg": "8c0472e2781c1ea496328772f31a6ef6fce5b4b6306fe3e4e2d5b8cb66aa352f",
+  "Resident Evil 4.jpg": "61f758aec299808dfe5b9ed7e4879780a9a5c365fe1a4bb0e6f57c4ddd03ade0",
+  "Tekken 2 (World).jpg": "cd79f9140a398dfbb437858273c4372d2f03fdfc6090249ec5b01bc225b16604",
+  "Turma da Monica em Vamos Brincar Vol. 1 (Brazil).png": "2b4bde959d62d4be303b486c58d90a64c6b7b5ccf20d781d4a222e43afe76827",
+  "Zeebo Extreme Rolima (Brazil).jpg": "ecb05d94726edcc70dbb6f9305eed507cc641739e690894f0dd42d91a75b0a6f"
+ },
+ "iconos": {
+  "Bejeweled Twist (World).png": "f66e18bc977d149d5626fcceda127523d6a6490d8438d887c1e2490ac59f04c8",
+  "Double Dragon (World).jpg": "dc112007a4dd917114a5b7be1d9336c079fda48ac5e54f92192e71d0041b4334",
+  "Magical Drop III (World).jpg": "fe692b7463025941db6f7444a19adbdfb0b67a163973f2c5805f0dece811e551",
+  "Peggle (World).jpg": "0f8ed3d968b8bd769c996db65a8be2d66852b3654c8e8be794b58270a7fecfa7",
+  "Quake II (World).jpg": "7f037398660fd6993213b8c625badcb368ad2749c5dd312ea8df89f90e1d2bc0",
+  "Quake.jpg": "af4279d46f1179808cfd8f218ffcfef6b0e7c89adbee533732c944b356517c53",
+  "Resident Evil 4.jpg": "2d0a6eccc0a8ae037cadb19b7a70ab97c821dcf83db5b159d7f7e34dc9ddff79",
+  "Tekken 2 (World).png": "de9dc65c779557bf43880e43bb985d978da64bbc77c52e4ae6beb255484f9124"
+ },
+ "logos": {
+  "Bejeweled Twist (World).png": "a49b68878794a8147fce1ec46ad51b88f01db768f5953e5369782f6203dc92b5",
+  "Double Dragon (World).png": "3c3810fb33f4926d508a0d4542e8d955ee754ae66002540b14d3e075c7b42e97",
+  "FIFA 09 (World).png": "b3b2ac142f108cf7d7f426560b0399d93fa71f997de44f76d7f5eb9b28df4711",
+  "Pac-Mania (World).png": "554f4796f03a1e2199384aef0c172e8959139a73725b5b777f50ca95945cd6c2",
+  "Peggle (USA).png": "f7586d606d1c57f9ee081b7420290161f132e53c9bcc9529f9de404fc5023768",
+  "Peggle (World).png": "d8f900bd9aadec515afcaafe5e6aa11067f84dedb0cb5813ba490173f0b7fa32",
+  "Quake (World).png": "afb5c94802b7c2839e9329be77869aad61f8c6ca3a4f28e796f7dd16fccc7b0f",
+  "Quake II (World).png": "d68a775755b5c4e7bf04495465045d300ec76be7f22c437ad0bf2db8158649b4",
+  "Resident Evil 4 (World).png": "e144bbe823c3ae6a86f96e10e8d80156f8ba4dc54d2c0f7b4daf74508707b6d0",
+  "Tekken 2 (World).png": "f74c093959b5f0b578d29158b5c3da67593bb209c45dbe934443bfce86a8a639",
+  "Turma da Monica em Vamos Brincar Vol. 1 (World).png": "f08a12ce7038d29674544f1fa87c9ddc6d4a75e77f9bf1a250012f4d9a10ef52",
+  "Zeebo Extreme Rolima (Brazil).png": "ae52b772815e53574f5a84c13a15b475e559d29999ac752df69713cc835c4aea"
+ }
+}

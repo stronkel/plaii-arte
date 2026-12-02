@@ -1,0 +1,53 @@
+{
+ "banners": {
+  "Donkey Kong.jpg": "7510a3eca23f283e99d7725f9afb1f51cd0f2e61d99fdb9f74e9579b09c868be",
+  "Double Dragon.jpg": "c4a9034c41a7233ff6d38acb7208023afb1026751170492ae9312839a97358a5",
+  "Joust.jpg": "2b216eae8afc7aea657347d7d34df3d3a27402d7f066035dd24bbb936c3180b7",
+  "Mario Bros.jpg": "fb1637c41e6a5cb2b87a78140356f5dbefc4ec47f9503f8d27064a21b3f4610b",
+  "Ms. Pac-Man.jpg": "1b723cd9ffc3a15080898d133945547bd8ca5912f874257375ac9b4a5b96f3db",
+  "Xevious.jpg": "e3f19861e5f71b69a9b648aa6e584154ca067d43ffa173da8dcdaa5b9962987b"
+ },
+ "cajas": {
+  "Asteroids (World).jpg": "558569556d62f5ec6683b5c812bf56c8ecaa16c71bf5f458be39d4121f235806",
+  "Centipede (World).jpg": "bf1bf6ac7b5550d6932b4e6ae5301943d35706342ca1874c2861831f2298dd0b",
+  "Dig Dug (World).jpg": "cd2bf76322b517a22e2e084280ea36dbf355acf972867713bad32f2a2a6788a1",
+  "Donkey Kong (World).jpg": "4bc006fdd31dffb1dfa732fed6b235a20024781f5fc21a0ae538075b1e6ca33c",
+  "Donkey Kong Jr (World).jpg": "c71a549c59d6d65035d26fd60c70acef4ede19125dc8a195c547417ecc909410",
+  "Double Dragon (World).jpg": "a4272b7df1c171c43d5d6fcccc94bf3822b69838bf4d81b8b228051b6be8d138",
+  "Galaga (World).jpg": "86dc82ba19b70ad5a4d3ceeb23fa1ac170a9546d6bed5a0014f563f182b4f876",
+  "Joust (World).jpg": "abdbab4b2b3baabf199b29b44e7972f43b4448e69991a34d72d02b6f601d29bd",
+  "Mario Bros (World).jpg": "649c9cf8dba5789c66af7b391620659298eb9b68494c5fa6640f429e0fd9adec",
+  "Ms. Pac-Man (World).jpg": "154a61050109ecdceb022f916a9ee727e9b6cc93ba69e7bf13425f1db1933459",
+  "Rampart (Japan).jpg": "77ef9205127ce99b893fc75b93be8ccd8043d759fabc7be5fdb50a59f3358a50",
+  "Rampart (World).jpg": "190823102e3bb243f28e7a111bb1b0ed58795083e5db8e2ed7575360235335b4",
+  "Xevious (World).jpg": "300a0e770f32d45d3c7af03c726f1c5063d88f7d052ed9c5a996a1dc43598d96"
+ },
+ "iconos": {
+  "Dig Dug (World).jpg": "686d47fb42733413e922f523a6066a11c0bdf3b60d185ac063e1b27446fe4912",
+  "Donkey Kong (World).jpg": "4cdb566b93072d85edf91c0712a36b8101733951d8672f69b4c2701c812ce3f6",
+  "Donkey Kong Jr (World).jpg": "ccc3c2812e3587d3734c0b9a237faf035db7602e680e2c1cfcc119f4e06a1526",
+  "Double Dragon (World).jpg": "dc112007a4dd917114a5b7be1d9336c079fda48ac5e54f92192e71d0041b4334",
+  "Galaga (World).jpg": "f9a0fc8417ffa7812f1f58e5808539197d5aa94a88a03b97fab61b65fcddec80",
+  "Ikari Warriors (Japan).jpg": "a77d7ec3634ac6250e7303467932ce2802632ae91f1ee2c612287d45999b4e0d",
+  "Ikari Warriors (USA).jpg": "3cc5bf98d5ac46d8759d3101bae842d24a96bf8b5d35a247829a714ce2a24ec4",
+  "Klax (World).jpg": "6eabb90789496a7f38ca9256dd363af8a65a93a3a8f724e6e343a88c11983e17",
+  "Mario Bros (World).jpg": "b96d5db446b3a075f8cd9c2ba833b43f09f14cd6a55b5b1e45152df1c5a32bd0",
+  "Ms. Pac-Man (World).png": "481e3fd6c3039012a35e4881377a3ec65fb29d31a9bb6db0f084a293c78b4312",
+  "Xevious (World).png": "000fe79ef90287c9e1e37b4093932a13c21e26e451491543f9676483b052cacc"
+ },
+ "logos": {
+  "Centipede (World).png": "60d6de6df5452f9684e9a62a3d325207f43d4a4d2eb2514d9ba52a6da276df8c",
+  "Dig Dug (World).png": "1eec5f3f81eafa458b2d9a094a4e0d544af8d249d388be5da0e69d184567d1ea",
+  "Donkey Kong (World).png": "2680f25020c76a5bcd9761dd7e834411aea29c420ca68b150e6bfcdaa72b46ab",
+  "Donkey Kong Jr (World).png": "d09515034d16136baf364feb42271b5f9cb1477a2a2b58a2ad3b0a428ce293d6",
+  "Double Dragon (World).png": "3c3810fb33f4926d508a0d4542e8d955ee754ae66002540b14d3e075c7b42e97",
+  "Galaga (World).png": "12d5b3362acc22c16483cc6ad624323df408dd01f6000c0ea1eaa5d430db8d27",
+  "Ikari Warriors (Japan).png": "71f5d97d6963cc796aca7b567ac1b7691f532d22a72f1d0d50b434f45e52f6ca",
+  "Ikari Warriors (USA).png": "8b88789834bc045709a3819d06dfb20af2594be1d4ed753f6cc7d59afbf6ddea",
+  "Joust (World).png": "38f81de3ff632199164e9f17e54dddf8d8390b66e339b77a40db9d256039a246",
+  "Mario Bros (World).png": "cb55161c8ecbbca5a23caff0457ca80f03ba18b80ba5f42702a1fec4885c03f0",
+  "Ms. Pac-Man (World).png": "9197579428ab3ea402a4fd9e99e16ffe89f5129bd8858513f958787ccfcc7c0f",
+  "Rampart (World).png": "36a83464c1ad4619173b549520237a3a18c37239900635188459ffa5cafa2ffb",
+  "Xevious (World).png": "cf43726c6575f39f29acc08cff7704950bbb08d4f0038fa84bddfbc7c394b249"
+ }
+}

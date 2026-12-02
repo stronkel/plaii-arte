@@ -1,0 +1,48 @@
+{
+ "banners": {
+  "Castlevania - Symphony of the Night.jpg": "e128036deb8e378dbc940b4522acb83d07b76ab51792675a880eb0303db0d5b7",
+  "Frogger.jpg": "ff6fe350d70c4a54065619573263acdb894473cee627c43ab230fd9e8036d491",
+  "Monopoly.jpg": "6048db9e7f2bb37cc2c634fb50202a14593ce27e5a8d3e51a379dd04a023f8d0",
+  "Mortal Kombat Trilogy.jpg": "dbe8bcdf8ddcc0af4537e05bb9b97b261befbc292f0eb690613691e2e650ee1f",
+  "Resident Evil 2.jpg": "49207b6487949fa25da5c2d481a6e12845146376e093dc688ee8609804963154",
+  "Wheel of Fortune.jpg": "c5863066e37873d8968d077a8d3248a4eba01dbb4ebdfe8c8ca909c77dfda856"
+ },
+ "cajas": {
+  "Batman _ Robin (World).jpg": "fe5d5f61afd985402a348ba4a6879bbdba90892124e9f7f99d818a95ba757399",
+  "Castlevania - Symphony of the Night (World).jpg": "eb2241e6e4cc4571747f0b532b17d86c5f7a2a8f361456c8e943b32dc8a1667e",
+  "Centipede (World).jpg": "bf1bf6ac7b5550d6932b4e6ae5301943d35706342ca1874c2861831f2298dd0b",
+  "Duke Nukem 3D (World).jpg": "7c67cd4e6ecc0b5fb566c0fa985294d3033e6385b95c50e9493141d9dddfbac9",
+  "Fighters Megamix.jpg": "93d60a42d09040fd9241c2e7280dd4b5140deba82b90340587585e58cfa8de0f",
+  "Frogger (World).jpg": "7482b14c6513b412d6a55bba292a202a546332e4b8e1673b3ab0530b9ccfd119",
+  "Frogger.jpg": "8764590a0e56addc35dad136786466c26ca6361aa5676eecac0de996778f0fe4",
+  "Jeopardy! (World).jpg": "8c0890a88771300a3f0c55c8eec126059b45f49e06b908b3e60370fb94f9efae",
+  "Monopoly (World).jpg": "ec70beecd7b31a38710c3045d11d011fa4b37b7cb4464c30c4dd5e4d002d66a9",
+  "Mortal Kombat Trilogy (World).jpg": "55d406385ada6de99e504a31aca8c819fa7cf3a005f0e51df6df3cb182bd37ec",
+  "Resident Evil 2 (World).jpg": "6d790cf7d73aa3d884f8dbb0a56b6bcec827223ef2b2ae0ab8b7ad7d5069714b",
+  "Resident Evil 2.jpg": "38f8059275de80c0bc50aa9f1aac0f571ae244e276f7f32b24016b1e5e63e2a3",
+  "Sonic Jam (World).jpg": "ee2caaecc2c86e51b8061fa471a965dcb2ebc1fc0b50ccac0d53500e9534469b",
+  "Wheel of Fortune (World).jpg": "98d18c3aab13d624bc29200a4b5b19621b2efd93b8aa4a032d050bef44103810"
+ },
+ "iconos": {
+  "Castlevania - Symphony of the Night (World).jpg": "fe0741aa55b81892b46cb48d554ad8f453e6785664d399d82bc078b7c434835c",
+  "Duke Nukem 3D (World).png": "32ba2d91486edea0afb4297af35191aeaba1187b282fdb44c0ac7eb81075b540",
+  "Frogger (World).jpg": "97ce7e2737fa674c1ee78fb935cb91eee2f99df0cd0919b586bc914af900bbe3",
+  "Jeopardy! (World).jpg": "74b3da9a832dd21cc8c72e9a64dc87739622f19323636552aaa61d83e2c03c40",
+  "Monopoly (World).jpg": "59657ac7d6cdda66238d4c556e95d3ca073f6dde1690962c168cecb94b3ed2f8",
+  "Mortal Kombat Trilogy (World).png": "f28a914ff0c2c4759818cc8bf7e88297dded55938fb0646575328ca31f778e63",
+  "Resident Evil 2.jpg": "672ab3157984478488eec5fb2729bc5e6020d103b7e6821afffcb7af1e17ae6b"
+ },
+ "logos": {
+  "Batman _ Robin (World).png": "b2e7c9b544c61c43ed32083784f9b7ffef64a7da38e56cb21f1206561fa657f7",
+  "Castlevania - Symphony of the Night (World).png": "c01cd5012f3250da4be032e5ba8774a765fd841e4ed01a3908153b8b87ae2f86",
+  "Centipede (World).png": "60d6de6df5452f9684e9a62a3d325207f43d4a4d2eb2514d9ba52a6da276df8c",
+  "Duke Nukem 3D (World).png": "1ab2984ee72b7d1bcd4fce155752af573224d511ffccde21bfee61ccd5a62a24",
+  "Frogger (World).png": "76336f2d2eb4e5f8554269911489a50923e5f7d64d219a3600bf4e01d13b595e",
+  "Jeopardy! (World).png": "e46cfff793033f79e4311c51521982990b6761de0454326d29f8ea6ecb374520",
+  "Monopoly (World).png": "43ebb3392cc75b9665ad224aa92eebad5416800f57ae3b6356ad9ed9168be934",
+  "Mortal Kombat Trilogy (World).png": "744bbcd4dc2fe69121b3f59d8c1ab25792dacefc035f9d7e88ab8cacbeaf6d13",
+  "Resident Evil 2 (World).png": "14eba690b90c9d35aa2c8354a4add59677b2d843ef9d5d7438bb4b4e17e681f4",
+  "Sonic Jam (World).png": "d0fad719cf6735589de7e0f49d28812ae3af62671f9a31f671a617034b8dcc15",
+  "Wheel of Fortune (World).png": "656a0992f04e6efb42bfe83d376188eabf8d26d6a8bbe6b29c0d758fd4007491"
+ }
+}

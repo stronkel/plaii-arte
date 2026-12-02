@@ -1,0 +1,47 @@
+{
+ "banners": {
+  "Brandish.jpg": "3e57f60dcaebe83d2f26daff22e7326b1ba1e99d986dadf001278015792457e3",
+  "Cotton_ Fantastic Night Dreams.jpg": "4f612d6ab8bae2d2bcc0f31d6393c0a089702ce5261e59590bf8341dae7375f1",
+  "Edge.jpg": "df78e790d49df5a667a5ba5f34f8c11801c65256eb05def37ae65924195428f5",
+  "Gimmick!.jpg": "23db438a6b1bfb82959f6750c684816fe4f1b6c3fdaf82ad618b2656b3efdf8a",
+  "Journey to Silius.jpg": "b272d84e549bf4bd725491a5b5f4f6bd09712b2892053999119c15ce63de6a31",
+  "Super Bowling.jpg": "8ab87978d1d67385098a10bbb98d6168788a48ee9c592fecab870ed447725d55",
+  "Waku Waku 7.jpg": "90381a52f814ab4dcc390489355b465ea0b50d96002aa7800b4a259e7edcb3c4"
+ },
+ "cajas": {
+  "Brandish (Japan).jpg": "e9b87c99d3272032d1db5aa1488b2d326f3d53b48d6e7610415c9c041b6bbfcd",
+  "Brandish (World).jpg": "6e99ecf34f585081e735adef9cc7f2702a390821c5b5b3e495e05681e3fdc895",
+  "Clock Tower (World).jpg": "4ad34b9483966a5cc98cd386a9111ab29cb38eff239d9d8fd9232a0168de8025",
+  "Cotton_ Fantastic Night Dreams (World).jpg": "76ea5cbad94ab925c383b47376326f3249cce1ee3ad3d23e081c9ea9687b726e",
+  "Gimmick! (Japan).jpg": "9c22181721d561e79e19fe8826c8e2c72ad5b6973f41f369c26bc317e3a6bbb7",
+  "Journey to Silius (World).jpg": "de63d10eb7e3470e0ed4e2d51eeb01599a8992496e9f28bd075bd25d07114818",
+  "Pac-Land (World).jpg": "b10ffcfd87b8fa40ea1ba8951fb08f51af90a8471ed4d76dbef346f6a6f67d64",
+  "Pulstar.jpg": "ba0e0a543f812aab63e8e254f1251507b7662422e584b7cf9bd0011df6015b8f",
+  "Shock Troopers.jpg": "5b46fd217eed609a061100b725577964b51dce068da82b45edc5ddb3a05c7719",
+  "Silpheed.jpg": "158c1456d3de7d61b7917e5baf8d28d7f344aaa0b2c18f73a04c6287e1b96a7a",
+  "Waku Waku 7 (World).jpg": "c03d7b381c4414d22b20e53d9c7bee3cedff7cec4290c551e6fba91c5216e9e8"
+ },
+ "iconos": {
+  "Brandish (World).jpg": "39f65796f101f2eb65264581a70df8c590382a02cce16d3ced6bb1b6a82320f9",
+  "Cotton_ Fantastic Night Dreams (Japan).jpg": "f1b030d87ca4927ab31c4c7b0b0beaaca7781b353539ba6f89ed9176e6631e3e",
+  "Edge (World).jpg": "582af61ea05a5e7cc465cbbb28ef99c9a44414918c7926b33a673311e31dfd84",
+  "Gimmick! (World).png": "43891a4c9adfe149a2e50f01dc95474bf2b3a26febb1ced2f644aa683cbb89b6",
+  "Magical Drop III (World).jpg": "fe692b7463025941db6f7444a19adbdfb0b67a163973f2c5805f0dece811e551",
+  "Pac-Land (World).png": "b4bead9c4c4c4846fe8060405d1d43b3e969d750017827cf037b1f5c51a867a8"
+ },
+ "logos": {
+  "Brandish (Japan).png": "880b3ed5fd94cbc0c6ec0a12ba685318751a36b3e12400151e79cf7fe7058e85",
+  "Brandish (USA).png": "3a1489aeb81c9c75a828f89155b7196967b4ecc1e86201a89b6a948e573443c4",
+  "Clock Tower (World).png": "76c7385bb4e3e4bb2a3c523bc2ad985f71c7cd3d0aa2f79e30d37942cb382db0",
+  "Cotton_ Fantastic Night Dreams (Japan).png": "04128887def706107c2124bb22444917c7e745dce5a4c263a32ed95d876f5bc2",
+  "Edge (World).png": "67fe33a4021646fb36888ee5993818849231f54162ca6355c995d88debf62dd5",
+  "Gimmick! (Japan).png": "6fd93683f2ce3ebea69f0b03ce8e0fddc5620157848d46de4d3b4d34bfbc8e89",
+  "Journey to Silius (Japan).png": "4792f1ea2241466b3f889f1dddee51713046a555ae3185d2efa999fd4bc391bd",
+  "Journey to Silius (USA).png": "8902421a4cd89b77a2e942aab53354979d952af81a870b14df96136a6de52f3d",
+  "Pac-Land (World).png": "0915838f41e0ac583411ae690ba5feea3e249130ca57c9b6bfd8235b69367413",
+  "Shock Troopers (World).png": "989b9ff90fc649224081c364ef63bd961e367fbe897782ce210b582b751da937",
+  "Spelunker (World).png": "01aad10fba3cabf63b925a8f4eada2506d8324b29e7a8c5ae0e6a72601c7658f",
+  "Waku Waku 7 (Japan).png": "a79bb4825278c0af6690c2805c2cec9180df983736f0f88dca9eb9da735bd998",
+  "Waku Waku 7 (World).png": "4a174feb01880a15997d884c82210f123a1da33abbc93c9f39f31157bebb2444"
+ }
+}

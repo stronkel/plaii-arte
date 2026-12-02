@@ -1,0 +1,25 @@
+{
+ "banners": {
+  "F-Zero X.jpg": "0348b4fdac3a834bb1937a664638ff719afb0830cf9bc6425bb97247e41aa717"
+ },
+ "cajas": {
+  "Dezaemon DD (World).jpg": "49d23ef9600f72feb17d73984d20e44ae5d2b788b3ea021a5ddc75927d023868",
+  "F-Zero X.jpg": "08e155f71a4cbfbf14e32c4f55dba85170c2236ef38fb47da050e4ff288bcd75",
+  "Mario Artist - Communication Kit (World).jpg": "5a33e1b9cd1019d913a0e45bcdbc0fdae9246b5735932111ba62a6cb897ef9bd",
+  "Mario Artist - Paint Studio (World).jpg": "6ead6a6c2ce81ad941e8a5d0577e03c57ca259f22330a3f142a7b6d33ccf6a2d",
+  "Mario Artist - Polygon Studio (Japan).jpg": "7f29b8c8c36b949bb9ff087bb55c33b53433a17d97da98a21f19925cf682ee67",
+  "Mario Artist - Talent Studio (Japan).jpg": "9a88284944c282103052cb0cc2eafb2e6d1878eb027d1f8e264a217ee2a4a311"
+ },
+ "iconos": {
+  "F-Zero X (World).png": "e1b48297ae77edd90a1773c7cc97fe22228039447cd7c0792320a5489c0c90bf"
+ },
+ "logos": {
+  "Dezaemon DD (World).png": "253657d4ee6eee72611ade1b92fe13601224a1ca906608fc059ce26199ae8479",
+  "F-Zero X (World).png": "8b3dab07ed920021e443c9d2933ceb403e68fbec3212e63316213d3c782ceb84",
+  "Mario Artist - Communication Kit (World).png": "ae324d0bce69c8140e200bf61d593603e28dc8c1c530717b2298e9898eb1718e",
+  "Mario Artist - Paint Studio (World).png": "dc88c1d90900b83f77580452597f547866d20d6973b4d9e797e0f10472b64690",
+  "Mario Artist - Polygon Studio (World).png": "88872bd61f4caf1b979edb7378656c93e8d208d195c5e265ece02253bb53e2fd",
+  "Mario Artist - Talent Studio (World).png": "45fd02fe20d860a946768f0861a52c3f21944138e922d6f593e2605027dc0059",
+  "SimCity 64 (Japan).png": "faa71a104af2a510a17b753b9c7a4e9edcd395ca8cb8516d375c68d52f2587d3"
+ }
+}

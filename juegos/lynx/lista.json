@@ -1,0 +1,52 @@
+{
+ "banners": {
+  "Alien vs Predator.jpg": "3b3fb844be8ceaf28d7eed18edb037d2ee623e293fd459d3042b6099c2a550d7",
+  "Batman Returns.jpg": "38d25d57c2a0ff935f9aa69a0c75a4c6240da82b4531b026ab290ed6f2551644",
+  "Double Dragon.jpg": "c4a9034c41a7233ff6d38acb7208023afb1026751170492ae9312839a97358a5",
+  "Joust.jpg": "2b216eae8afc7aea657347d7d34df3d3a27402d7f066035dd24bbb936c3180b7",
+  "Kung Food.jpg": "66d62ccf898bbe82f9caf5c5bc7b7336cb206bd27aa76b762c7c34c84e601fe0",
+  "Ms. Pac-Man.jpg": "1b723cd9ffc3a15080898d133945547bd8ca5912f874257375ac9b4a5b96f3db",
+  "Ninja Gaiden III - The Ancient Ship of Doom.jpg": "ebcc450ef1771c81714e23e2c460db8745a061d38f215efbab337a2b356adcf2"
+ },
+ "cajas": {
+  "Alien vs Predator (World).jpg": "59a5fa2ce733d0e266e50d40d229d14c3969b938dc4ee2b89696edfc20d306e4",
+  "Batman Returns (World).jpg": "89d168fdb089bac04653252187dedef26f15ce6f8431086048ab120b84d39549",
+  "Double Dragon (World).jpg": "a4272b7df1c171c43d5d6fcccc94bf3822b69838bf4d81b8b228051b6be8d138",
+  "Joust (World).jpg": "abdbab4b2b3baabf199b29b44e7972f43b4448e69991a34d72d02b6f601d29bd",
+  "Lemmings (World).jpg": "da0974feea3a17b56a5ace7cee3706f846a9cf3aece1c1be084e69d2509e135b",
+  "Ms. Pac-Man (World).jpg": "154a61050109ecdceb022f916a9ee727e9b6cc93ba69e7bf13425f1db1933459",
+  "Ninja Gaiden III - The Ancient Ship of Doom (World).jpg": "ef1bed848d5cee6adbb504c2d45425ca92116684094cb4a7f5cdc569ae2209a2",
+  "Pac-Land (World).jpg": "b10ffcfd87b8fa40ea1ba8951fb08f51af90a8471ed4d76dbef346f6a6f67d64",
+  "Paperboy (World).jpg": "e8330acd749ad9e2558d1be7a31388a6ca454ba42411b257ebb1a3a71f3cc442",
+  "QIX (World).jpg": "3f313affad61bb57bbbe35b95b2ae0a694ce448982ed514145b81630be05d711",
+  "Rampart (Japan).jpg": "77ef9205127ce99b893fc75b93be8ccd8043d759fabc7be5fdb50a59f3358a50",
+  "Rampart (World).jpg": "190823102e3bb243f28e7a111bb1b0ed58795083e5db8e2ed7575360235335b4",
+  "Rygar (Japan).jpg": "dad47bdf641a944f6b4d280a88e84412c9167c45652d154f46d674a581851ed9",
+  "Rygar (World).jpg": "b27672a7b82099b3bd1d3c40dcf4e9e3ba2321b01eb7e043c800260fddb9ddee"
+ },
+ "iconos": {
+  "Alien vs Predator (World).jpg": "1b3c51593e7c9f51d4e58c95bbecda9769a54477646577d4e68b353eec896524",
+  "Batman Returns (World).png": "2d15c100ea4efe7e9e96de4f1e78ec4ae8807f7b20f563ccebd1c1021eb64415",
+  "Double Dragon (World).jpg": "dc112007a4dd917114a5b7be1d9336c079fda48ac5e54f92192e71d0041b4334",
+  "Klax (World).jpg": "6eabb90789496a7f38ca9256dd363af8a65a93a3a8f724e6e343a88c11983e17",
+  "Lemmings (World).jpg": "c4fb96ac58294225825b76864352ca75dcc9aa1f6c13673738742b47737bf80f",
+  "Ms. Pac-Man (World).png": "481e3fd6c3039012a35e4881377a3ec65fb29d31a9bb6db0f084a293c78b4312",
+  "Ninja Gaiden III - The Ancient Ship of Doom (World).jpg": "707c8eaa8f3dddd8b66d1248989ea6ff46912fc615cfc9d0acd0774557a30829",
+  "Pac-Land (World).png": "b4bead9c4c4c4846fe8060405d1d43b3e969d750017827cf037b1f5c51a867a8",
+  "Paperboy (World).png": "0961b1af78857c8439ef8bfb3d2097d636b146149e4015dbb2516e9d50f170c2"
+ },
+ "logos": {
+  "Alien vs Predator (World).png": "d8175f86c1371162ebe1417e1ec519bb4939342f8fd6ccf8fb1f69855347d706",
+  "Batman Returns (World).png": "bf85ac342d731e192ff3db2cf2745a74348926efe4025c484cdf8d54510555b6",
+  "Double Dragon (World).png": "3c3810fb33f4926d508a0d4542e8d955ee754ae66002540b14d3e075c7b42e97",
+  "European Soccer Challenge (World).png": "4a713665d617940f7468212ee0e4bc55b211f30c091443df780c993edbce31ab",
+  "Joust (World).png": "38f81de3ff632199164e9f17e54dddf8d8390b66e339b77a40db9d256039a246",
+  "Lemmings (World).png": "700c9bbf474577cb97d478feb99db20878099f4a51b89b7263fba8766564874b",
+  "Ms. Pac-Man (World).png": "9197579428ab3ea402a4fd9e99e16ffe89f5129bd8858513f958787ccfcc7c0f",
+  "Ninja Gaiden III - The Ancient Ship of Doom (World).png": "6d0572eb846ca394fe46c6445cef57f4caf93d6a423e482f023a781c28215e1a",
+  "Pac-Land (World).png": "0915838f41e0ac583411ae690ba5feea3e249130ca57c9b6bfd8235b69367413",
+  "Paperboy (World).png": "8002306cf4316a5a760a23a2c8f3c622539ee20dc5d78a5aadc27e15cf6bec2d",
+  "QIX (World).png": "a0e5e1bab7d3087fe9fe1103d6702d250bbce9efa5a22dc0178d6df88a613f03",
+  "Rampart (World).png": "36a83464c1ad4619173b549520237a3a18c37239900635188459ffa5cafa2ffb"
+ }
+}

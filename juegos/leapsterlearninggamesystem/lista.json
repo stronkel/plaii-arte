@@ -1,0 +1,30 @@
+{
+ "banners": {
+  "Cars 2.jpg": "f883afbc06370548011947fe87a174b8c7116a35dad808aa3fd45a907035c77a",
+  "Cars.jpg": "f772a300c5fbcc06a5d1c0400096ace2825b1afad1ee672111a99423f7d9f9f0",
+  "Finding Nemo.jpg": "e50544be1e105f8b3a082c7b65c117f83fc275265c6736604e82f91402786bba"
+ },
+ "cajas": {
+  "Cars (World).jpg": "23da34389c0cb10884c885dae9d24147359379c6ee19f08438d82724595c6ea9",
+  "Cars 2 (World).png": "ef3253224f2e74a8b74d427f708e2c0ea0d2c5c36ea166a698ea2ad4892031d5",
+  "Disney Princess (World).jpg": "e0145770f91fc718e0e5d3611d74b6e9d1fcc81e84a1e173c19dbf34ae2717b9",
+  "Disney-Pixar Up (World).jpg": "40d181cc2936541b0155d520105ec5e1db76c16bdb656bb4c698b6c40dcd3959",
+  "Finding Nemo (World).jpg": "60d2ab00aa189505078b33eef4f7ce50eb9b435d0e989cd740c16e7b812ad372",
+  "Sonic X (World).jpg": "aa944d2463122e70be5b8a4cb9aec79d5059fe0c8c61a9a4750e9ee9a83db4bd",
+  "Spongebob Squarepants - Saves the Day (World).jpg": "f3fde27ba3a7432a0eefeec8a6749adf28dea532284d794306874f32a71a0221"
+ },
+ "iconos": {
+  "Cars (World).jpg": "9bf93c68f91bf3c9b0835dd74e56ae055dc15b5680fb2e5f42660938448c95c9",
+  "Disney Princess (World).png": "4eaa2479a42535503fe56a8285ee7bcc2bcb2e12fdade16174e3057ca00e66b3",
+  "Finding Nemo (World).jpg": "210ff036c331246e60e30d4991cd0c0aac4af7a7d310b46fcaff5f462220849a",
+  "Sonic X (World).jpg": "c7fce0c282c8e339d8ca7f9df604568614a092b59c83a1c10837fea52d522aef"
+ },
+ "logos": {
+  "Cars (World).png": "55673fc5f393c86c183a2aa2e248b6aa4b077f226be6f70bf7985b4e18f1e4ac",
+  "Cars 2 (World).png": "60d3b8e45576b5de91216f50c72d85105adbf77dfec6534c8ff66022a155edb2",
+  "Disney Princess (World).png": "c8d68e483549793d7e06318a4e195b352a9ea9392ce89717730b9ec2fae9d700",
+  "Disney-Pixar Up (World).png": "1e4d06dd197ab8127ba7552ab409ccd98262a6dbf32e3791e7abd4b5d124fce7",
+  "Finding Nemo (World).png": "804f7bbda29d0743da62094492f3ecd79ece1419c73de8442fafc828e512b025",
+  "Sonic X (World).png": "575e911fec63a65ebc72d1cd238b4a9dbb6f284ca966ac19023c008d0fe90997"
+ }
+}

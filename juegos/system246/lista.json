@@ -1,0 +1,21 @@
+{
+ "banners": {
+  "Soulcalibur II.jpg": "80bafded226622f0e2720e969adc9af1a2ef032706ede8a31816dfcce788b5f7",
+  "Tekken 4.jpg": "200dc4b732dcc047004b7536c47b90db5045aae9271e292c1a1e11163c93f38f",
+  "Tekken 5.jpg": "4722f224aaec474afbf9a1e80966d2fef940cacd6d4785d7ed40df5fcaab529b"
+ },
+ "cajas": {
+  "Soulcalibur II (World).jpg": "5514181a99820a702e24616acf5efb34225175230fdda9f8dc59b12554baddaa",
+  "Tekken 4 (World).png": "b11b4b8cf820c43e6e33ffd01662579bf310580ad76b864173eeb4aef192a401",
+  "Tekken 5 (World).jpg": "3c4df5c82546c29d7a79dd71768865967a3084ace3cfdd201021d2dbc1fd122c"
+ },
+ "iconos": {
+  "Soulcalibur II (World).jpg": "9de3c060d496b0fced2e2ecfbde36d060b65dc8e723f9722246ec5872fbb345b",
+  "Tekken 4 (World).jpg": "44e56d4814b2c26e02a6eaf83237dcf434fc6b6ab7d3d7a2cf2ccf3faf3bc829",
+  "Tekken 5 (World).jpg": "2d87991fd1ed5eecd8799cfe0bfd25dd5a64b638dd88e30bb47c46f3f712f6f1"
+ },
+ "logos": {
+  "Soulcalibur II (World).png": "d3d3c6df0f9757f6230a135c8cf24ec334e97734876cf24635f6f56914260988",
+  "Tekken 5 (World).png": "f9f553167fe7284b35d4980d4bc241bf63acaee8b6592780d0764e37b71eb17f"
+ }
+}

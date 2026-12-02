@@ -1,0 +1,25 @@
+{
+ "banners": {
+  "Space Invaders.jpg": "a9b84592c52604c0442bf92e3db745cf74cdf94099a72d44725f35d29de24f6d"
+ },
+ "cajas": {
+  "Donkey Kong Jr (World).jpg": "c71a549c59d6d65035d26fd60c70acef4ede19125dc8a195c547417ecc909410",
+  "Pocket Fighter (World).jpg": "c845a75bb016a15e817a989bb40c2d87d39fef4307574976bc238b5f4d5c8ff4",
+  "Space Invaders (World).jpg": "c716406b5ee0284a9d6c84b937e4ac275830925545fbe5ef010c2d269e62fd3e",
+  "Space Invaders.jpg": "19180e899eeafe109178211c420993d085f86771f964e582379e3f52cfb5181a",
+  "Tetris (Arduboy) (World).jpg": "a2668a270238d4dad7fe134c24df9da1e771b97df3b21fe91774fe1abcf6c14b"
+ },
+ "iconos": {
+  "Donkey Kong Jr (World).jpg": "ccc3c2812e3587d3734c0b9a237faf035db7602e680e2c1cfcc119f4e06a1526",
+  "Pocket Fighter (World).png": "7de56e5d157e4f7d34901e69b71105f14289b8b925b4a8756f00e0f957a68052",
+  "Space Invaders (World).jpg": "02c339c22f7f7cda315a911e631464297ac491a56f5b0fbb3a71fb6e6a28075b"
+ },
+ "logos": {
+  "Donkey Kong Jr (World).png": "d09515034d16136baf364feb42271b5f9cb1477a2a2b58a2ad3b0a428ce293d6",
+  "Lode Runner (Japan).png": "c9e568a47ea7d67dd120fec5bfaddd763cc428fa65e39b0ede0a553d20e65934",
+  "Lode Runner (World).png": "4498bbe1fb1f3de3bf6ff0d6d5d139ce2a7f8ec2c8aa9dc7779bf22a02e7a339",
+  "Pocket Fighter (World).png": "73181b55b93063e1df37701c765c7b4862df0fcc194120793f6b9e764f991194",
+  "Space Invaders (World).png": "faa1911ebdf9595c508861411e85db5cb04c91aaea0def08cef503961914872a",
+  "Tetris (Arduboy) (World).png": "e1357850af5829a24005889c6c644fcdad7ec59592410c169e37c2f6317f438f"
+ }
+}

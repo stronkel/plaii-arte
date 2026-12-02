@@ -1,0 +1,42 @@
+{
+ "banners": {
+  "Alien vs Predator.jpg": "3b3fb844be8ceaf28d7eed18edb037d2ee623e293fd459d3042b6099c2a550d7",
+  "Doom.jpg": "e3284fae4d44d38bc5a03636c47ff20ed38a852b4de05c3a54519ad46e85ca5e",
+  "Flashback_ The Quest for Identity.jpg": "ef4b5e2ced3a8d839ae369f8d01c53552e91020c03886b412a36f157b3388b55",
+  "Rayman.jpg": "1277890c3559cefa03303afe6b7ced4e456b13aa96690dc710e087d1ab1149a9",
+  "Wolfenstein 3D.jpg": "179b6cb1f6408bb032772ba3ff006877984b4dc13020a8784b3f989fd9ee2ca4"
+ },
+ "cajas": {
+  "Alien vs Predator (World).jpg": "59a5fa2ce733d0e266e50d40d229d14c3969b938dc4ee2b89696edfc20d306e4",
+  "Atari Karts (World).jpg": "48a606ba31918ddd3cd91c884ede8de723c84bf0d07feb66f3d2163efbed7029",
+  "Cannon Fodder (World).jpg": "55ba321b9c9c8c851c1ee33736401ef576340a519a359e73ed8c12e1f9f037e5",
+  "Doom (World).jpg": "3747d1bcc08f1e2796a18db4034f4c4a1a1c9ce11095e3257557c221c8353f31",
+  "Flashback_ The Quest for Identity (World).jpg": "8eafbcc2c3d11c63cf49876d57314ee40a80b4bc41ccf42852f6591934e43da9",
+  "NBA Jam - Tournament Edition (World).jpg": "128950395265589819506cd92c9790a398c4b855c581f91292f2f5741333cac8",
+  "Rayman (World).jpg": "16f6dab75f483728f732a314c62c901d0da8b5762682a238a654f4f8d16c3d9f",
+  "Tempest 2000 (World).jpg": "984b78303720aad50433f2ada0a99b3a9e9869afdd8d096849a698840a410679",
+  "Theme Park (World).jpg": "77fe07a36a527e4244d2d5c2c7d407050efcd305c2a3744d167968d4a7348419",
+  "Tiny Toon Adventures (World).jpg": "c6f28116295be492b4bd390adfbb904beaf30a4873feb83bc3d02ab6f2bf01ad",
+  "Wolfenstein 3D.jpg": "1f6055d179ee379826a36b558a953828687ba2b930cf3ec26f35946725daefae"
+ },
+ "iconos": {
+  "Alien vs Predator (World).jpg": "1b3c51593e7c9f51d4e58c95bbecda9769a54477646577d4e68b353eec896524",
+  "Doom (World).png": "2376df4ad143995f29e8a9c167784ad9b43a8b24c42e4decc5a3d7429aa1147e",
+  "Flashback_ The Quest for Identity (World).jpg": "49c370863a0e18a8301a90194cab9aa31c3a22f9cd69bbd6ec7c8bb6be17699d",
+  "Rayman (World).jpg": "6c6d9c250508fe41d0b75be0c9af2d99ebc67bd8651d2c01ed194f3a3cd76d49",
+  "Tempest 2000 (World).png": "f5b7fbf94f6a0fc71e0d5011dcbcee848b6fd655435261dc5b923dd358056120",
+  "Wolfenstein 3D.jpg": "0a4329d20faec372d08f8407b577657dfc84ac97caba596947903e647ae34147"
+ },
+ "logos": {
+  "Alien vs Predator (World).png": "d8175f86c1371162ebe1417e1ec519bb4939342f8fd6ccf8fb1f69855347d706",
+  "Atari Karts (World).png": "b247f10baf2b6362727b7c699be17deff8e1e0d7febf92793e7925c3aee75678",
+  "Cannon Fodder (World).png": "2c640308f8a095a8d4e14f460cb1edd19590b7f2cf38b649582aad8321491231",
+  "Doom (World).png": "35c354e26790360cef211b46022bdf167807ebf2de65d5ef7c2d687606be636e",
+  "Flashback_ The Quest for Identity (World).png": "9335d782a43b084660f7fb5f515d2322ccaad1c74864bc56c66d721aada05e69",
+  "NBA Jam - Tournament Edition (World).png": "19ab6a2402271613c04a5e8facc84b1dd27928012eba4951b7e61759b6f84366",
+  "Rayman (World).png": "d7105dd5a93223038bcb85f3800220e44d31594d2b8bf90ecd211f0e04f623b9",
+  "Tempest 2000 (World).png": "237e1c2690f9920b08d87ed72ce3aa52fa2a8468dda2c0efc96295a49d9fc8e5",
+  "Tiny Toon Adventures (World).png": "68f3dad74282f69cc4ca32ba7c7c3b0b75ce3a0a49a311dfedfacfcc428084e5",
+  "Wolfenstein 3D (World).png": "037995aa551aa361cc0554f4002b8ac0785b52bd0bef9662f3d49539e2b37b06"
+ }
+}

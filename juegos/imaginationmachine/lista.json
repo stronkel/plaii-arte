@@ -1,0 +1,19 @@
+{
+ "banners": {
+  "Frogger.jpg": "ff6fe350d70c4a54065619573263acdb894473cee627c43ab230fd9e8036d491"
+ },
+ "cajas": {
+  "Asteroids (World).jpg": "558569556d62f5ec6683b5c812bf56c8ecaa16c71bf5f458be39d4121f235806",
+  "Defender (Japan).jpg": "726c846ff8757023ac3e3e1d69d744c9c9646977f9b7cdf05938579ffa33bfba",
+  "Frogger (World).jpg": "7482b14c6513b412d6a55bba292a202a546332e4b8e1673b3ab0530b9ccfd119",
+  "Frogger.jpg": "8764590a0e56addc35dad136786466c26ca6361aa5676eecac0de996778f0fe4",
+  "Turbo (Japan).jpg": "c7d519bae096ee5fc6549747085e67034a8ae6aff7ba249b82a45cb718bc0e01"
+ },
+ "iconos": {
+  "Frogger (World).jpg": "97ce7e2737fa674c1ee78fb935cb91eee2f99df0cd0919b586bc914af900bbe3"
+ },
+ "logos": {
+  "Defender (World).png": "bbe7973dabf2be4cd80394e3f7df8bc3e101348aad846a840699bee597d4cff5",
+  "Frogger (World).png": "76336f2d2eb4e5f8554269911489a50923e5f7d64d219a3600bf4e01d13b595e"
+ }
+}

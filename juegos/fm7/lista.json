@@ -1,0 +1,25 @@
+{
+ "banners": {
+  "Xevious.jpg": "e3f19861e5f71b69a9b648aa6e584154ca067d43ffa173da8dcdaa5b9962987b"
+ },
+ "cajas": {
+  "1942 (World).jpg": "582eb140f9fac410180b6047fcdc1664bfb2c0cb68acc2ed5d92e54004ea2683",
+  "Digital Devil Story - Megami Tensei (Japan).jpg": "880d02fc7da135da3a800ca6c89cab5ba8df54749fb40a0b20c29ccbc701c950",
+  "Silpheed.jpg": "158c1456d3de7d61b7917e5baf8d28d7f344aaa0b2c18f73a04c6287e1b96a7a",
+  "Space Harrier (World).jpg": "4f5bfdff6f60d95488b4a34e0621207960e68173eaa1f0d7a79aa43cf68931ef",
+  "Tetris (1988 Bullet-Proof Software) (Japan).jpg": "bf71de393e2f60778f0921674bfa1afb978f9aba90ab74856db64eb857b43e3b",
+  "Xevious (World).jpg": "300a0e770f32d45d3c7af03c726f1c5063d88f7d052ed9c5a996a1dc43598d96"
+ },
+ "iconos": {
+  "Flicky (World).png": "2514c53f743b75773e173a0bf5bc5b5d5fb440991707386eb25808137ffb124c",
+  "Tetris (1988 Bullet-Proof Software) (World).jpg": "1fdfc34075a045a1472e2212f9731446a8c4780d0fd63143ceddfd5eefa087c7",
+  "Xevious (World).png": "000fe79ef90287c9e1e37b4093932a13c21e26e451491543f9676483b052cacc"
+ },
+ "logos": {
+  "1942 (World).png": "746ac15a577d8289531124bfc9d0b70e4e2fe2e9cf2ec5bf31f25255c7453c7d",
+  "Lode Runner (Japan).png": "c9e568a47ea7d67dd120fec5bfaddd763cc428fa65e39b0ede0a553d20e65934",
+  "Lode Runner (World).png": "4498bbe1fb1f3de3bf6ff0d6d5d139ce2a7f8ec2c8aa9dc7779bf22a02e7a339",
+  "Tetris (1988 Bullet-Proof Software) (Japan).png": "bab66070e8d921efa7e5b98fc37971d6db87d84f6982aee4967729f571a17940",
+  "Xevious (World).png": "cf43726c6575f39f29acc08cff7704950bbb08d4f0038fa84bddfbc7c394b249"
+ }
+}

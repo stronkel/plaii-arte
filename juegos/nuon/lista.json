@@ -1,0 +1,21 @@
+{
+ "banners": {
+  "Pac-Man.jpg": "3e1e6d091fc71e8d2dee14513a3fa2f5fc9778ab9327074261c1e29a16ad62ce"
+ },
+ "cajas": {
+  "Bomb (World).jpg": "595fbaeef78940424bfb6f8cb6927fdb07e70bce71be700613181617f6f027e0",
+  "Pac-Man (Japan).jpg": "81d8ecfb930674db08aae68ed2724a21442b6013f8c488dbb66dd53881fd59f3",
+  "Pac-Man (USA).jpg": "dc08a03264e09ed65d8348d36e8c9ad3d72332f0fb47d14bada8944dc3fd7d59",
+  "Pac-Man (World).jpg": "45a75b5e50c7e33e318064f680165a2262dccfc36c0c2f6ccd87ba1900d1af47",
+  "Tempest 3000 (World).jpg": "23161014f4bd3ae0b64741278dd1ee711a291bc19b2563e20a9b92719b5d3a93"
+ },
+ "iconos": {
+  "Pac-Man.jpg": "e040ddb82ab7204fe1b1fdb7c702a7d66aae1f781258082209a5fec079a9b499"
+ },
+ "logos": {
+  "Ballistic (World).png": "d23a1482c83ba19540338ebf5af952ba1ec36d236355939d4b0142ad87e9df3e",
+  "Pac-Man (Japan).png": "8a38ef198b913ae09bafc6746dbcd4940611550dbd4e7a598a7f0a554a4c0fb0",
+  "Pac-Man (World).png": "0d94420b53686c4fc95f4ec880ad2d490fe37325df2d11538505f6c42dc0b4a8",
+  "The Next Tetris (World).png": "d477f02e8452822c8b389460ed81da8e77fd9fdbfa76c7b23c1b9bf699e236ca"
+ }
+}

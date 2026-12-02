@@ -1,0 +1,18 @@
+{
+ "banners": {
+  "Daytona USA.jpg": "31b3945ccc54728cae225d55b3ddf7615c770a198775d2fe8dea9f1ce9ede80f",
+  "Sonic The Fighters.jpg": "b73bdaccb710401afecc4c508d96ebb86a8f4fbd140592f4b8a08cb5eeee9446"
+ },
+ "cajas": {
+  "Daytona USA (World).jpg": "8930e79b8f06ab256e5cd0d1e5285ba8d6a05ad1f697558294b11495e54bf210",
+  "Sonic The Fighters (World).jpg": "d594b3502b8ec309a90d06485df3c6fa940ca81e25092450d59260d2e853fbf4"
+ },
+ "iconos": {
+  "Daytona USA.jpg": "1554267585433727638e3581633eb178b77f31cfca2364d373358aab02fe1b70",
+  "Sonic The Fighters (World).jpg": "5b5057772d1d01f9c1bc3872b32f0394984f96d325ec99a6e670b7b77f322a6c"
+ },
+ "logos": {
+  "Daytona USA (World).png": "880a14eeaea4926e33fb07f8ccd5f5ae951fa4b23e4525718bd9378a4f0057cb",
+  "Sonic The Fighters (World).png": "5df843888785b318ef631fd8a22a4fb8d578b3467a2d759fb4fb90660ffd10c6"
+ }
+}

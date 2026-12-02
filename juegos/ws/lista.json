@@ -1,0 +1,25 @@
+{
+ "banners": {
+  "Puyo Puyo Tsuu.jpg": "821edf6b119e6051be2ee6da397c7c35df5dd79dcad81ff9f40a02f91b82c7b2",
+  "Space Invaders.jpg": "a9b84592c52604c0442bf92e3db745cf74cdf94099a72d44725f35d29de24f6d"
+ },
+ "cajas": {
+  "Kaze no Klonoa - Moonlight Museum (World).jpg": "2685db31fed3edc80c98c1e60747efc048825804f36ba821d95a1ed2527acbf2",
+  "Pocket Fighter (World).jpg": "c845a75bb016a15e817a989bb40c2d87d39fef4307574976bc238b5f4d5c8ff4",
+  "Puyo Puyo Tsuu (World).png": "126dad2f8abcd1ee81eb913fc2fca1b23e177e176280934c0f93bf70b231faf9",
+  "Space Invaders (World).jpg": "c716406b5ee0284a9d6c84b937e4ac275830925545fbe5ef010c2d269e62fd3e",
+  "Space Invaders.jpg": "19180e899eeafe109178211c420993d085f86771f964e582379e3f52cfb5181a"
+ },
+ "iconos": {
+  "Pocket Fighter (World).png": "7de56e5d157e4f7d34901e69b71105f14289b8b925b4a8756f00e0f957a68052",
+  "Space Invaders (World).jpg": "02c339c22f7f7cda315a911e631464297ac491a56f5b0fbb3a71fb6e6a28075b"
+ },
+ "logos": {
+  "Kaze no Klonoa - Moonlight Museum (Japan).png": "a302ccbcd3815bebd027b88d7545c8c0a25ef121a57654e4865720a00a747c89",
+  "Kaze no Klonoa - Moonlight Museum (World).png": "e8b565bb07e7dd8a79335e2c091cea37f73078305b4b6f085d4ef05dafa60a62",
+  "Pocket Fighter (World).png": "73181b55b93063e1df37701c765c7b4862df0fcc194120793f6b9e764f991194",
+  "Puyo Puyo Tsuu (Japan).png": "7581bc9e757c68fa1d688bd6c616a6d957b9ce60ea3ba9e8b3c4360a7a6472f0",
+  "Puyo Puyo Tsuu (World).png": "35f45b91cefff3aaf5b0162fda14a64ad805f95479f772a8f79c6cf4bfa3b7b9",
+  "Space Invaders (World).png": "faa1911ebdf9595c508861411e85db5cb04c91aaea0def08cef503961914872a"
+ }
+}

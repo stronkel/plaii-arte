@@ -1,0 +1,34 @@
+{
+ "banners": {
+  "Cotton_ Fantastic Night Dreams.jpg": "4f612d6ab8bae2d2bcc0f31d6393c0a089702ce5261e59590bf8341dae7375f1",
+  "King of Fighters R-2 - Pocket Fighting Series.jpg": "bb648eb41ee8383bba490b8654a95b4403776218c1c30785de21c4a49d56fb99",
+  "Pac-Man.jpg": "3e1e6d091fc71e8d2dee14513a3fa2f5fc9778ab9327074261c1e29a16ad62ce",
+  "SNK vs. Capcom - The Match of the Millennium.jpg": "d42633f52dcda2ecf0bccd15ea8aebbb608abade261a94baf6f1efe515bd18f7",
+  "Sonic The Hedgehog - Pocket Adventure.jpg": "df3b03cef368df924f94f8f234d480ce76fcda485e53333f27afe85394592331"
+ },
+ "cajas": {
+  "Bust-A-Move Pocket (USA).png": "c072c95df9822c04716ae67311c92ce8d0bbcdcbdfb6d46b7392db4f0e122070",
+  "Cotton_ Fantastic Night Dreams (World).jpg": "76ea5cbad94ab925c383b47376326f3249cce1ee3ad3d23e081c9ea9687b726e",
+  "Mega Man_ Battle _ Fighters (World).png": "bd8b66be523ff2cd423c1cd60e044080139c369a5c6f71ebb1e33099c11ea554",
+  "Metal Slug - 1st Mission (World).jpg": "c8ca3df15f0cc49b34d1689074ef2ffffad9446834808d71a6fed9e830d521b6",
+  "Metal Slug - 2nd Mission (World).jpg": "8ddcee8ef2c3a15cdd48bd36f3c084300c353c7e42d6b6ed3f09952545ba4ef7",
+  "Pac-Man (Japan).jpg": "81d8ecfb930674db08aae68ed2724a21442b6013f8c488dbb66dd53881fd59f3",
+  "Pac-Man (USA).jpg": "dc08a03264e09ed65d8348d36e8c9ad3d72332f0fb47d14bada8944dc3fd7d59",
+  "Pac-Man (World).jpg": "45a75b5e50c7e33e318064f680165a2262dccfc36c0c2f6ccd87ba1900d1af47",
+  "Sonic The Hedgehog - Pocket Adventure (World).jpg": "a076b424a9127a1a097fa6cf1cd940587a54306a1e0d5299f8ae96912d933b39"
+ },
+ "iconos": {
+  "Cotton_ Fantastic Night Dreams (Japan).jpg": "f1b030d87ca4927ab31c4c7b0b0beaaca7781b353539ba6f89ed9176e6631e3e",
+  "Neo Turf Masters (World).jpg": "ffec1f6c6c35960ec255cdb275c61a89063b9d4fec23ced8ae15105f8c4858a4",
+  "Pac-Man.jpg": "e040ddb82ab7204fe1b1fdb7c702a7d66aae1f781258082209a5fec079a9b499",
+  "Sonic The Hedgehog - Pocket Adventure (World).png": "be0616499b665296717156b392343787be8ec85fd2098d4c64a5a1db79d8c0be"
+ },
+ "logos": {
+  "Bust-A-Move Pocket (World).png": "aee0f2ca19faa3fafa59afc5d1c45d188de08d902e1aa30f62a213cc8d1f91c1",
+  "Cotton_ Fantastic Night Dreams (Japan).png": "04128887def706107c2124bb22444917c7e745dce5a4c263a32ed95d876f5bc2",
+  "Neo Turf Masters (World).png": "ade77ed51810365a5385b80f1475b7ff0ca0a370662859b69e9795af7e60f5f4",
+  "Pac-Man (Japan).png": "8a38ef198b913ae09bafc6746dbcd4940611550dbd4e7a598a7f0a554a4c0fb0",
+  "Pac-Man (World).png": "0d94420b53686c4fc95f4ec880ad2d490fe37325df2d11538505f6c42dc0b4a8",
+  "Sonic The Hedgehog - Pocket Adventure (World).png": "4ee853c5d81ac806025a8d3d331277ff574f7f1ccca0b6899d4cb143cf1ee53e"
+ }
+}

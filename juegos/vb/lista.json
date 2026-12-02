@@ -1,0 +1,61 @@
+{
+ "banners": {
+  "3-D Tetris.jpg": "f120012b98914aea5e2d26fd03ec7cafa5b3e05fce55e4598ceafadb41a0a9eb",
+  "Dragon Hopper.jpg": "017ba6505e16df29ee7886905117f9c19a2b05b3bc63cc1984bf6a987633ec7a",
+  "Mario's Tennis.jpg": "d7b9459f3f66be137fc2114729168712ec62b8ab3dd37a88d43e575411fb60cc",
+  "Panic Bomber.jpg": "5eb0c38d00dddadb37adbc0ed34752072e7f75790bbca9bc05731656ebf765bc",
+  "Teleroboxer.jpg": "441bafabf63f1eb1a8d0612c30716336cb534563ca66f5160ed2f31bfbc57b23",
+  "V-Tetris.jpg": "fb45328d013327873530d89297924368bfefff91e128be730f0fe366b25c6f01",
+  "Virtual Bowling.jpg": "384d20243bfed858699f3af0b31b9b9332c10ea31347e855b6cd6bc77955f6bb",
+  "Virtual Fishing.jpg": "cb3a6b07fdab96ea8ebcc77f27e39d452bf2f22e05ed8ceb95c9f7e0136542e7"
+ },
+ "cajas": {
+  "3-D Tetris (World).jpg": "d186feb7c417a22297791d9c73705d389962cced259c277e4a954446a2f929ca",
+  "Galactic Pinball (World).jpg": "7ccfbcdb43f4b9427435249744a2f8850bb7a9c9903a1e259a3d83c31bcec023",
+  "Golf (1995) (World).jpg": "16501b8a930f44ff82f38051f0554b7f961b3c6486c2c9b8154b0a4321b3be1a",
+  "Jack Bros (USA).jpg": "885e621532140ef2d1d1df8e8c73a8f214862dd2ddeba32c771518d80ef000b8",
+  "Mario Clash (World).jpg": "785ca2000e5f8614331510d6e2d7a404175173d2bb819cab047d8e64b3615a10",
+  "Mario's Tennis (World).jpg": "ba470808a1ae55c5236eb0224a6eeb75f1b86d5dcaded1eb021744f136e33761",
+  "Panic Bomber (World).jpg": "c34bed1ff668fe3bedf5c6502bc785cde6f7059d80d69159852bc62915a434ea",
+  "Virtual Boy Wario Land (World).jpg": "ebe00bdbf117f8712802eb1712d162351372be15e59213da9edd4537a9eb573f",
+  "Virtual League Baseball (World).png": "7e590861d4853c49814d867232483c4cdc7e5f11402d98b6d4aff3a2a3a33b4b"
+ },
+ "iconos": {
+  "Bound High (World).png": "5d33964463d103ccce19656bb5d9077b438b142d0e6d1ad9999b742f063bec63",
+  "Jack Bros (World).jpg": "9dc1912386f984a64424a58c8e4537a7a4de9d1eac1b9511f9ea5a5ff6e55fc6",
+  "Mario Clash (World).png": "33367db9a2eb8ce9364ed7af157e39b6668ad49e66bfb069473b82a2eafcd0f2",
+  "Mario's Tennis (World).png": "ed74ebbbedb5241537c70be64e2c1c1a0e4e17587bd5a9e9bd397a25b19d3d8c",
+  "SD Gundam - Dimension War (World).jpg": "ffd4191c10b653dda8362473405c3be0e61b99dc83a9b4f7ea8da7f66eb203c6",
+  "Space Squash (World).png": "ca73184e27db13cefc17573f6736a5c424f74e15fe0b960091ba495a754d36c1",
+  "Teleroboxer (World).png": "518095a2018733b90e0b292bac6fe61afec97955dafa689243390a110b0c4ac6",
+  "Virtual Boy Wario Land (World).png": "7d729d3794c4a790f1aa7292a7683c8bc15b39bb01e8d78b0e202b16f785eae2"
+ },
+ "logos": {
+  "3-D Tetris (World).png": "81d7dc660a0a6e53194d3362adc5e0c5d86c35a2a06e2a77144b885eec3a3067",
+  "Bound High (World).png": "9444b0d32f952e25a29db3eb9716a533439626137bcdcb2e0ff34d00c69db502",
+  "Dragon Hopper (World).png": "a6de0824f4e7e7be41023eb065f59cfd8061056e85647de53b04ff3b5ff81bfe",
+  "Galactic Pinball (World).png": "2ce54223246b394609a38c5cfdda2d5045c5846ced3ea1297dff181ba2b7eaaa",
+  "Golf (1995) (Japan).png": "828bd7165374e3d7a24ef758622985f63bbd6fe5068590f967308514794d11bd",
+  "Golf (1995) (World).png": "3dba4974a3065c5e57e1de38bac0e4be39ea25fdd58ffb0f719a92644168ee32",
+  "Insmouth no Yakata (World).png": "89e05242816872e826df2ce6e8911822c9b3cf742a1f9707fe5a2f8ca9ef7b9b",
+  "Jack Bros (Japan).png": "9854783bb06df970eb68700b293306b999162d612c422a2523b55c156df066e8",
+  "Jack Bros (USA).png": "7a0bb51734bb7106dc64d2b03d6298252a92680f999879311fda888ec66847b5",
+  "Mario Clash (World).png": "d5c8eeb1cb240b1325a2fbf7eeed29e69399908018ec976cdca625f076e1a97f",
+  "Mario's Tennis (World).png": "2853ecedd7ce6539ceea36be6529dcc7fe7cec81a022ce967377d0d45e5ef01d",
+  "Nester's Funky Bowling (World).png": "9e756e52f78c1b86750a172547522b970bdd1268948a3ea34f90f03d6ab9b4fb",
+  "Niko-chan Battle (World).png": "18bea0c6a77ca28b550bc64207807565948dbe2017e485f9eab83c1e02213040",
+  "Panic Bomber (World).png": "96c610d6afa626c37d333b38ea2e9fc759ab4ddb4b9052154de15730315466a8",
+  "Red Alarm (World).png": "bd77b11f06551371f0ea07823eecac759ca956c23e8ff9d0d87233aa3fe685d8",
+  "SD Gundam - Dimension War (World).png": "9c16492de60e2bbe3d99e2d321d5871040b21eaae5f651c34a2bff4210f00b8b",
+  "Space Invaders - Virtual Collection (World).png": "1d95c8b07ad701880d3dd6eb509aca55caf93c3617e3c24831f9fbadd8924465",
+  "Teleroboxer (World).png": "d3a06f35833569674c759f662b18acf6167544c28f075e6368d4d3698556252e",
+  "V-Tetris (Japan).png": "e794d254f1edf09a6c744cc36bb033af70d817681c58a9142e90cd3fd81481f0",
+  "Vertical Force (World).png": "390125923c75c1d92d6735e4f17d7e87b2b536a0735515d23e81e20a3c306c73",
+  "Virtual Bowling (World).png": "f385d0de7904330a538b370e65a95f15967336b4fa5389cafaa1cb580c73c2a7",
+  "Virtual Boy Wario Land (World).png": "eca8518dfa757601d360924e0038ff341a8049c980c3da9ad5282a591a42f100",
+  "Virtual Fishing (Japan).png": "5accd727ce08efbde184a5451eb1587beb96ef06bf48b1053001773332b1efa8",
+  "Virtual League Baseball (Japan).png": "c87df6fbf17bd2f649753e15c291c4bb1080964ca92636acb64f17cb9e6a9d4b",
+  "Virtual League Baseball (World).png": "ba35ded87a47296ab5c88920b11bde3c571a8cb1dab4c4447b604f313e910ea0",
+  "Waterworld (World).png": "2951a320387fee60bf6ab94076cb9322b48b651111ed0440e553c1d819578c51"
+ }
+}

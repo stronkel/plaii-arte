@@ -1,0 +1,63 @@
+{
+ "banners": {
+  "Alone in the Dark 2.jpg": "bb369ee76f8bd7796f39b8c5c9f8d63306c08ca50edcd8ef38c00a057ffcaed4",
+  "Bubble Bobble.jpg": "37f9c96300454fc902ee764ee36f29f0b56aced7003cde5b1893a53bd86c964b",
+  "Flashback_ The Quest for Identity.jpg": "ef4b5e2ced3a8d839ae369f8d01c53552e91020c03886b412a36f157b3388b55",
+  "Prince of Persia.jpg": "95ea61906693360aea192cbca5a09243fb5cbba4f58ef0004b0fda1e0948e4ee",
+  "Puyo Puyo.jpg": "574b86e379176d8bf593a380be2f9df7819f581a553527442c820b68150fba67",
+  "SimCity 2000.jpg": "9585c57a20640bc75548285537bbc527c34aaf9c854db715c8c4c593fbb11e98",
+  "SimCity.jpg": "e394fe1956ef46b032a7bdc34a9f14f709b9db47d300fea02b90e38145b9c573"
+ },
+ "cajas": {
+  "Alone in the Dark 2 (Europe).jpg": "f871b21c6cd409011318a18bd3832fe71ac9b826d0fb101d9cc05cf0508e562e",
+  "Alone in the Dark 2 (USA).jpg": "bb3ff7c6dbdd11957673ab87bdefae0cd6fea880d2bf15a41f3d603b3f67161f",
+  "Alone in the Dark 2 (World).jpg": "48571a7b0b63a490eb9d6bc828324a4e9f6b224fe289160998529288ee1a3e84",
+  "America Oudan Ultra Quiz (World).jpg": "cb18506d89daf775f87b55d087ff1e68c73f2ec59983104250aa2b0367940977",
+  "Bomberman - Panic Bomber (World).png": "4fa6dbb423b46b83bcbfe823aedd09ff9a7426ae611b1d1fb0eb6bc92680dc2d",
+  "Bubble Bobble (World).jpg": "43a1f955d1c7768e8e622523c9ed448cf174d56826aab26313e919954b6ccf45",
+  "Flashback_ The Quest for Identity (World).jpg": "8eafbcc2c3d11c63cf49876d57314ee40a80b4bc41ccf42852f6591934e43da9",
+  "Kid Pix (World).jpg": "7c92e23ba0fc044e7f24c924f47d13df7d18e2060213b21b2891b33c58d87123",
+  "Lemmings (World).jpg": "da0974feea3a17b56a5ace7cee3706f846a9cf3aece1c1be084e69d2509e135b",
+  "Loom (World).jpg": "125b09cf35becbf5574155ec20f881ea2809afe64fc51a78896f422efdef38b4",
+  "Marble Madness (World).jpg": "dd54590bcd195bb4fc91a6ec238d9758c7da042bf86f63170883af73c3832e7d",
+  "Monkey Island 2 - LeChuck's Revenge.jpg": "bedee9fee7b3f64856c4b7cb6366d85c93a11439c7de94a3f9c7a163fab57f52",
+  "Prince of Persia (World).jpg": "825c02af056d5143f262d60b1a7225f1aa7ea6c9edc8fcb3a2f8bfba5e1a89d5",
+  "SimCity (World).jpg": "17f70b15e4e1fa91d4d7227ae6da9a03b2a334931c16be88ceb182d6db6a614c",
+  "SimCity 2000.jpg": "7a9f0917f9f067aad796e70b74b0017564ae5f5f7a6be285b1708ad449920c92",
+  "SimEarth - The Living Planet (World).jpg": "20257198493f77d29a9abf389b2017e69a4c255a7d13e1ed64ddb246447fa9da",
+  "Splatterhouse (World).jpg": "e0bb1246afeac9b58cacd2b462e107dc0b4e13b9395140fa37a38e93bb820405",
+  "Theme Park (World).jpg": "77fe07a36a527e4244d2d5c2c7d407050efcd305c2a3744d167968d4a7348419"
+ },
+ "iconos": {
+  "Alone in the Dark 2 (World).jpg": "0a1707f8cce5af1af644fbb1938af729c5dc0da5d6a8e76fc913d4e0b3b97ce3",
+  "Ballade for Maria - Maria ni Sasageru Ballade (Japan).jpg": "97932e810ec0b6d81cf1a7b6c204d311c27845412093ff21fb4665abc8872408",
+  "Bubble Bobble (World).jpg": "778a579f6f802f949229207f6d37a649ed4597af026d1f01e347537f6a7d3780",
+  "Flashback_ The Quest for Identity (World).jpg": "49c370863a0e18a8301a90194cab9aa31c3a22f9cd69bbd6ec7c8bb6be17699d",
+  "Kid Pix (World).png": "3acd4aeae88d19d148381a422f6eae539ce7cef84b81e04c6fca5b0242861ca8",
+  "Lemmings (World).jpg": "c4fb96ac58294225825b76864352ca75dcc9aa1f6c13673738742b47737bf80f",
+  "Marble Madness (World).jpg": "5d99794a83b98329d6067ecea4d36759342aba4b7eb155cca9e2c37db20ad6c3",
+  "Prince of Persia (World).jpg": "0535b84e66d3759db833bcfffa719c630d32ee8db85b9a0d6268eb55ac13cbac",
+  "Puyo Puyo (World).jpg": "9337d56de9480839944fe3fbefd45d2f9367976b0b037cfb73f5b5fd7209c2d5",
+  "Splatterhouse (World).png": "952437706311e3af1aa76ba1f6eca3bd20c9253d2f7590c506b9266a19c61f8d"
+ },
+ "logos": {
+  "Alone in the Dark 2 (Europe).png": "d163760acb8530ea451299ed9f77ac162bc87dd81c791959aec024030ebd8f56",
+  "Alone in the Dark 2 (USA).png": "1deffa0d16a7008787cde370f97dc7c98d0cd3e8fdac3585593a7cac56fd83ae",
+  "Alone in the Dark 2 (World).png": "2d9d8662a8298fe0d4b0e077c3dc01e3b38b3deb6b75ae6486f7c8b7c59292c5",
+  "America Oudan Ultra Quiz (World).png": "52a5efb6792292a4887440cf99da23b0cc09f5679aac18c894ea44f813eae69f",
+  "Bubble Bobble (World).png": "50a54eb3f2c32587793e375dae23608d3fba91a0922218f5a51529f0f987002e",
+  "Flashback_ The Quest for Identity (World).png": "9335d782a43b084660f7fb5f515d2322ccaad1c74864bc56c66d721aada05e69",
+  "Kid Pix (World).png": "dfc6893a65aaa049a8dcb52cc9aab2a211f7eaa8d4c928a07db8e6d4084f67ea",
+  "Lemmings (World).png": "700c9bbf474577cb97d478feb99db20878099f4a51b89b7263fba8766564874b",
+  "Loom (World).png": "bcb25ec94422a34a928a1e51a521cb7ac2ace0a60d54f49b3864133ab799db8f",
+  "Marble Madness (World).png": "48d34d24f781d0269ba2ed465422c18dbf91f6de5abf535d20a4c45db5aa4435",
+  "Monkey Island 2 - LeChuck's Revenge (World).png": "4064030de0810918199f0c8e88235913756364feca92abd9bb756eafdb93cc21",
+  "Prince of Persia (World).png": "407dc972e4152699d2efa41c124db4485d37a93ba7b6337cb774403b4e28df53",
+  "Puyo Puyo (Japan).png": "445fc83caef20461c9fed313f8a8b39e32e9dcaf2fac0e5d403d4374e212b059",
+  "Puyo Puyo (World).png": "789e9fc8d12bebf848f52f18e1afbf2b3ebe848b6b9279efca9892e5860e081d",
+  "SimCity (World).png": "31654eb33e5137efcc907973bcc64693ceebc4d1a73b74e5b140b94f7dc80d53",
+  "SimCity 2000 (World).png": "e4ad1d65d1819f8053193a7b29cbbca804abe35f3b7e65aae98dd8a9bc9ea14f",
+  "SimEarth - The Living Planet (World).png": "61c524330669f889d9cd5d24acb7b305aae6be10daf8af03921ced7750ef3b15",
+  "Splatterhouse (World).png": "b2421075c12e1ae8d8108d9b0c767ba11a6ff2858b704519c5ed57173ee77c33"
+ }
+}

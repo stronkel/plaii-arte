@@ -1,0 +1,39 @@
+{
+ "banners": {
+  "Bubble Bobble.jpg": "37f9c96300454fc902ee764ee36f29f0b56aced7003cde5b1893a53bd86c964b",
+  "Contra.jpg": "c03f2d7902cc7c00f773ade84b735f0c959165f0d872ebdd5276da56a85ba9b2",
+  "Metal Gear (MSX2).jpg": "5738d5f9cfe0799926d1edb81f9926a9e8c2c0b1f9b86149638b5a6177ced71a",
+  "Metal Gear 2 - Solid Snake.jpg": "630593fdfd388778ccde479764574582802900ee3e476351e9ad1bb39689e56d",
+  "Pac-Mania.jpg": "687b5e9183ecd14e3b13518f5f19ccdcab60a0c1015737c90825d0f0cda14feb",
+  "Puyo Puyo.jpg": "574b86e379176d8bf593a380be2f9df7819f581a553527442c820b68150fba67"
+ },
+ "cajas": {
+  "1942 (World).jpg": "582eb140f9fac410180b6047fcdc1664bfb2c0cb68acc2ed5d92e54004ea2683",
+  "Bubble Bobble (World).jpg": "43a1f955d1c7768e8e622523c9ed448cf174d56826aab26313e919954b6ccf45",
+  "Contra.jpg": "551be191598d7f056b67f6f09644c905e13983bd6341815ea39e02eb63ae2dd2",
+  "Metal Gear (MSX2) (World).jpg": "bbac0ad2961883d7f2a84ada9a77a095d4793294cfce1e5d1ab5453ebbf69c89",
+  "Metal Gear 2 - Solid Snake (World).png": "e6bd6be8f060a912877261d051025d6bb07a7c052865fa38bc60a512f778a821",
+  "Pac-Mania (World).jpg": "9ed9b2d55311d572928af2b5692a92b03e77ac3d06239fd069635e4372ae5f1f",
+  "Tetris (1988 Bullet-Proof Software) (Japan).jpg": "bf71de393e2f60778f0921674bfa1afb978f9aba90ab74856db64eb857b43e3b"
+ },
+ "iconos": {
+  "Bubble Bobble (World).jpg": "778a579f6f802f949229207f6d37a649ed4597af026d1f01e347537f6a7d3780",
+  "Contra.jpg": "91493e7153310d22fcd0fd4221219fe8998619b0eb79ce622c09d4769c6ad6be",
+  "Metal Gear (MSX2) (World).jpg": "656cdf51c39d8a3e5141e9bc30011bacc80012c2687d293075fa43401122d1b2",
+  "Metal Gear 2 - Solid Snake (World).jpg": "8ed21119d2ad0a954286d38857806150e1a43110600a253df5cfb3359206aed7",
+  "Puyo Puyo (World).jpg": "9337d56de9480839944fe3fbefd45d2f9367976b0b037cfb73f5b5fd7209c2d5",
+  "Tetris (1988 Bullet-Proof Software) (World).jpg": "1fdfc34075a045a1472e2212f9731446a8c4780d0fd63143ceddfd5eefa087c7"
+ },
+ "logos": {
+  "1942 (World).png": "746ac15a577d8289531124bfc9d0b70e4e2fe2e9cf2ec5bf31f25255c7453c7d",
+  "Bubble Bobble (World).png": "50a54eb3f2c32587793e375dae23608d3fba91a0922218f5a51529f0f987002e",
+  "Contra (USA).png": "387186398d465b6ef598ef3b55c75c8ff3614618a5d93922abc608ffc77697e2",
+  "Contra (World).png": "c4eda6399181d1a1357e581a64519483b97301d21281a962a8bc4f2af052ec25",
+  "Metal Gear (MSX2) (World).png": "2e05de729c7abe7fb05165b5f04394aa9a03a1bf8363fd240469ceddc0893323",
+  "Metal Gear 2 - Solid Snake (World).png": "4ddbf4dfa844a5ec793e2e4dbc8f544bc282f4365e991b1bf4b6b536fb6262e4",
+  "Pac-Mania (World).png": "554f4796f03a1e2199384aef0c172e8959139a73725b5b777f50ca95945cd6c2",
+  "Puyo Puyo (Japan).png": "445fc83caef20461c9fed313f8a8b39e32e9dcaf2fac0e5d403d4374e212b059",
+  "Puyo Puyo (World).png": "789e9fc8d12bebf848f52f18e1afbf2b3ebe848b6b9279efca9892e5860e081d",
+  "Tetris (1988 Bullet-Proof Software) (Japan).png": "bab66070e8d921efa7e5b98fc37971d6db87d84f6982aee4967729f571a17940"
+ }
+}

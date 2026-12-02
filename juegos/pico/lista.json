@@ -1,0 +1,18 @@
+{
+ "cajas": {
+  "A Bug's Life (World).jpg": "58ba9e5d7e42d0befbc28a42c6fa6a6da9477c0bcb816d452a832775660406eb",
+  "Pocahontas (World).jpg": "ee0cc0f74e515ca7473d38dde64b736ec73ebd3ce01edc17c0266d1b8c8d5e56",
+  "Sonic the Hedgehog's Gameworld (World).jpg": "20db3964a2a380fdcf27cee4d4c9a5adbb88b8e55076e7956cdb306554789657",
+  "Tails and the Music Maker (World).jpg": "0cfd29ed6f6a28b12f77199c2641989937cb1b37b944393bd58999210b197c10"
+ },
+ "iconos": {
+  "Sonic the Hedgehog's Gameworld (World).png": "9af8725a67b875af9ce0311baf977ec1d0950aed91e6bf9d8092722f2120667d",
+  "Tails and the Music Maker (World).jpg": "26dee8148267d33db8ed1d276a87b1c988c7a7bba8d6dc5418b4d25f3a8afa7d"
+ },
+ "logos": {
+  "A Bug's Life (World).png": "83bcd0ffcc2f05372411bb9fa1eaceb3396ff9e1dd5646bfbc72eda0f72a7ab9",
+  "Pocahontas (World).png": "247f118b778d2c7d90c965db4dc13276d20d2f338e328520e8d2243ce7b98c13",
+  "Sonic the Hedgehog's Gameworld (World).png": "1471eb350f663c85b3caa7c96d977f9b009e08c2ffc4c606f64e6ebaf17bbd27",
+  "Tails and the Music Maker (World).png": "f1993eb5b5aa6490c773992bdcdc1454d6af74b49d089108c99ec72e8b578e1e"
+ }
+}

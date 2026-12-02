@@ -1,0 +1,44 @@
+{
+ "banners": {
+  "Dicing Knight.jpg": "b1eedd612febfebbec70644142690da6f7a3f84c8e100c0efe91578aa0a8754f",
+  "Final Fantasy II.jpg": "e19dddf8495f3b3668eed2e9f392b17b16681ce1d04abde0f4190613632b3e02",
+  "Final Fantasy IV.jpg": "26ee8ce3f36853db2c183e776bfef2a11692a4e92fe588fb16efd360a92e0654",
+  "Final Fantasy.jpg": "d513439a5faaaf7211b3b363b0ae251394816dc42e1dc8458be69362d364664d",
+  "Mega Man Battle Chip Challenge.jpg": "0b1e283a6e3816f9b7575609490a3ff3861717b47c3d6a369f9bff3e5470cfe1",
+  "Mega Man Battle Network WS.png": "ba698cc2dac18fa7f082d80a63592ccbba3be56076d98f8e2876199e741d93dc",
+  "Mr. Driller.jpg": "6ce5e8f2adcc9bc5f73c07294964da1763e1fc8c97fb5affd52614eb863267a7"
+ },
+ "cajas": {
+  "Dragon Ball (World).jpg": "28c8fb8d0989a0702e194fe6e96d505bd837a66788a73616d691e114f804378e",
+  "Final Fantasy (World).jpg": "2bd49e48a8d6d139da50762d19ad30e23a9b0681edc1c5aeecfa58f66d3d991a",
+  "Final Fantasy II (World).jpg": "55f8f97a9c4b72dd270554c3ca9f7bf196f7fbb48b2e4f9997c2cdadbc528615",
+  "Final Fantasy IV (World).jpg": "e477f486a410b6cabffc81b25f211f0c12eb85f3c1152569c1d81a9a16f7a987",
+  "Golden Axe.jpg": "7e84d215e676834d0e4b495b486deff52b57a30a7bc17c29ec8b81c3dbf61a6c",
+  "Mega Man Battle Chip Challenge (World).jpg": "52cd1a791a27be9ffc0937da35ec2510fd5e1fbeefca07745d799c4a288406ac",
+  "Mega Man Battle Network WS (World).jpg": "db54c1c0df97b2a7bc23194917576c2d7872efcc801fd23cf690cf03b4491eb9",
+  "Mr. Driller (World).jpg": "d837c90ad20821dd8fe432a1189460ea270f2a3863bae925ef74e1f5bc257ae4",
+  "Tetris (2002) (Japan).jpg": "7fdc00e97f6e1f448d20aa2e374509efbb6dae3b67376a57524714fdeab33ec7"
+ },
+ "iconos": {
+  "Final Fantasy (World).jpg": "6c8c5cdb9573a5d5eadc4e44598a996bfb6215c3bd9ff9eb4ea7cbc5d7814900",
+  "Final Fantasy II.jpg": "1a7eb071a12e0b4a1c4f647e80d8aed38d63b6685fa1448afa0fc285fc5883d0",
+  "Final Fantasy IV (World).png": "2bc967c241f249a08c03cc50c7d55d480efc30292771be53b51831225e1c4fe1",
+  "Golden Axe.jpg": "20448cbf684a4a549a96f4efdc2a177d66b25ad0809995d6c9ef5a24e59b2d48",
+  "Mega Man Battle Network WS (World).jpg": "0f8622b11b54826fb918e125f5ec82478158c7b634beca78ca0509fa606a3a2a",
+  "Mr. Driller (World).jpg": "3a3a8bd022d3ca13b5464cf005705d2be4eb863be748105cc8d60a40014a28d9"
+ },
+ "logos": {
+  "Dicing Knight (World).png": "21ec2c721d40c88c54dc2f097c674a9feeb3a9fb636cbe011b579184bee5855d",
+  "Final Fantasy (World).png": "e198976c2c2fe673a6151843b1a95680396868dd610fa6af263a82c3675f9cdc",
+  "Final Fantasy II (World).png": "083e0cf67edb129da221428bc9ad3e6553c32cd504bbd84a43a9f5b1d84ae20e",
+  "Final Fantasy IV (USA).png": "f959bd7349b8d4854d8b88ac6f35be0f516570d680509256b5eb8b2ed8f76ac1",
+  "Final Fantasy IV (World).png": "81441fb62d7d07806878b7198997b18a0f3942219a7071284a154c18866aa601",
+  "Golden Axe (World).png": "e3ccca3b6a2a8d218efc5bf1bcca5ea25d1114c76d4458980fd4ff92ee26d6b7",
+  "Mega Man Battle Network WS (World).png": "6affca763485367ad735549fd88d13ca5738264823b653949ccc06def3d82274",
+  "Mr. Driller (Japan).png": "3b35c7e278a840d17286de5651f5b53c81f6530bb46592e6ec61869af0f8c8a8",
+  "Mr. Driller (World).png": "870ab4d4c73b0cc991c70e0bff1c525374e23ec2fe2b4be8979e93d09f3bcfc0",
+  "Tetris (2002) (Japan).png": "1dcc39a31bdcb85ff03dc041c8f119da80f4057424dedb0d7bbbcf4d41edcd80",
+  "Wonder Classic (Japan).png": "44fdddfda6db8fe72bc827781bef61c8e802ce19846cae32af8f0c5cde7acfbb",
+  "XI Little (Japan).png": "64add4d8599a6b045881aef56c7e7c27c8686861c0984a075d77de1c188a1772"
+ }
+}

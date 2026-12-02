@@ -1,0 +1,32 @@
+{
+ "banners": {
+  "Pac-Man.jpg": "3e1e6d091fc71e8d2dee14513a3fa2f5fc9778ab9327074261c1e29a16ad62ce",
+  "Tapper.jpg": "e5f8b48585547535b62f41e7928e643eaa6e60b1913a42e7f1216070169e75a4"
+ },
+ "cajas": {
+  "Dig Dug (World).jpg": "cd2bf76322b517a22e2e084280ea36dbf355acf972867713bad32f2a2a6788a1",
+  "Fine Artist (World).jpg": "3eb6e813160b5dff108fe0fa461e460bffe4084f7b8ab7cd00e1b59d4f605d06",
+  "Jeopardy! (World).jpg": "8c0890a88771300a3f0c55c8eec126059b45f49e06b908b3e60370fb94f9efae",
+  "Pac-Man (Japan).jpg": "81d8ecfb930674db08aae68ed2724a21442b6013f8c488dbb66dd53881fd59f3",
+  "Pac-Man (USA).jpg": "dc08a03264e09ed65d8348d36e8c9ad3d72332f0fb47d14bada8944dc3fd7d59",
+  "Pac-Man (World).jpg": "45a75b5e50c7e33e318064f680165a2262dccfc36c0c2f6ccd87ba1900d1af47",
+  "Tapper (World).jpg": "26fbb42a12949c1f538af655df793fc7edca6a68503a2671a71c91baa1fa1ad1",
+  "Tetris (1988 Spectrum HoloByte) (World).jpg": "291ab15c4dda6f4157d869aa98cd6513a6649476e0160ea812a5739467aa43dd",
+  "Zaxxon (World).jpg": "196e3796e76b7d39f8b670f6467140a693abc9b214f10455e8059e8dac6322be"
+ },
+ "iconos": {
+  "Dig Dug (World).jpg": "686d47fb42733413e922f523a6066a11c0bdf3b60d185ac063e1b27446fe4912",
+  "Jeopardy! (World).jpg": "74b3da9a832dd21cc8c72e9a64dc87739622f19323636552aaa61d83e2c03c40",
+  "Pac-Man.jpg": "e040ddb82ab7204fe1b1fdb7c702a7d66aae1f781258082209a5fec079a9b499",
+  "Tapper (World).jpg": "a446ef37c56a480f0516f9d22125fd723c75b6e6602af9d80c9e8ae9a415ac0d"
+ },
+ "logos": {
+  "Dig Dug (World).png": "1eec5f3f81eafa458b2d9a094a4e0d544af8d249d388be5da0e69d184567d1ea",
+  "Jeopardy! (World).png": "e46cfff793033f79e4311c51521982990b6761de0454326d29f8ea6ecb374520",
+  "Pac-Man (Japan).png": "8a38ef198b913ae09bafc6746dbcd4940611550dbd4e7a598a7f0a554a4c0fb0",
+  "Pac-Man (World).png": "0d94420b53686c4fc95f4ec880ad2d490fe37325df2d11538505f6c42dc0b4a8",
+  "Tapper (World).png": "4a2fbcf0300ba44932aead1e60761506100653caf50a4507adc91a0f706dcdfe",
+  "Tetris (1988 Spectrum HoloByte) (World).png": "11a5cc5c02b6d421c79a78fe07ffe46bad34dd5e27ed2304d0d2e44afe770120",
+  "Zaxxon (World).png": "dfae35eb7f2337b2ace0d320c993dc3f6dcf7463c09f8cd0ddb0f0c4ecd83ef2"
+ }
+}
