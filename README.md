@@ -1,6 +1,6 @@
 # Arte de consolas y juegos para Plaii
 
-Imágenes que [Plaii](https://stronkel.github.io/plaii-versiones) descarga al usarse, igual que las carátulas de libretro-thumbnails. Plaii no lleva nada de esto dentro: cada equipo lo baja a su caché. Con esto no hacen falta claves de ninguna otra plataforma; lo que no esté aquí se busca en libretro.
+Imágenes que [Plaii](https://stronkel.github.io/plaii-versiones) descarga al usarse, igual que las carátulas de libretro-thumbnails. Plaii no lleva nada de esto dentro: cada equipo lo baja a su caché. Con esto no hacen falta claves de iiDB ni de SteamGridDB; lo que no esté aquí se busca en libretro.
 
 ## Estructura
 
@@ -14,7 +14,8 @@ juegos/<consola>/cajas/<Juego>.png    carátula (caja)
 juegos/<consola>/iconos/<Juego>.png   icono cuadrado del juego (sirve también de foto de perfil)
 juegos/<consola>/logos/<Juego>.png    logo del juego, fondo transparente
 juegos/<consola>/banners/<Juego>.jpg  fondo ancho del juego (16:9)
-juegos/todas/cajas|iconos|logos|banners/   lo mismo sin separar por consola (se busca por nombre)
+juegos/<consola>/sonidos/<Juego>.ogg  clip de audio del juego (soundbite de iiDB, hasta 15 s, Ogg Vorbis)
+juegos/todas/cajas|iconos|logos|banners|sonidos/   lo mismo sin separar por consola (se busca por nombre)
 
 colecciones/colecciones.json         sagas: qué juegos van juntos (de las colecciones de iiDB)
 colecciones/<slug>.png               portada de la carpeta de cada saga
@@ -54,7 +55,7 @@ Plaii prueba primero el nombre exacto del archivo del juego. Si no está, compar
 ## Prioridad en Plaii
 
 - **Consolas:** lo del usuario en su biblioteca (`temas/…`) → paquete completo (versiones privadas) → **este repositorio** → marcos incluidos en la versión pública.
-- **Juegos:** lo elegido a mano en Plaii → **este repositorio** → libretro → otra plataforma con clave (solo si alguien puso su clave).
+- **Juegos:** lo elegido a mano en Plaii → **este repositorio** → libretro → iiDB / SteamGridDB (solo si alguien puso su clave).
 - **Icono del juego:** si aquí hay icono, se usa tal cual (estilo «automático» e «icono»); si no, la caja recortada.
 
 Se puede apagar en Ajustes → Pantalla → «Iconos y fondos de consola del repositorio de arte de Plaii».
